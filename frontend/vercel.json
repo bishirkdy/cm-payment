@@ -1,0 +1,12 @@
+{
+  "rewrites": [
+    {
+      "source": "/api/(.*)",
+      "destination": "https://cm-payment.onrender.com/api/$1"
+    },
+    {
+      "source": "/health",
+      "destination": "https://cm-payment.onrender.com/health"
+    }
+  ]
+}
