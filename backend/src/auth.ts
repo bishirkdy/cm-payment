@@ -19,6 +19,14 @@ type LegacyAccount = {_id: string; username: string; role: string; active: boole
 const scrypt = promisify(crypto.scrypt);
 export function tokenHash(token: string) { return crypto.createHash('sha256').update(token).digest('hex'); }
 export function newToken() { return crypto.randomBytes(32).toString('hex'); }
+
+export function actorObjectId(user: any) {
+  const raw = user?._id ?? user?.id;
+  const str = String(raw ?? '');
+  if (/^[a-f0-9]{24}$/i.test(str)) return new mongoose.Types.ObjectId(str);
+  return new mongoose.Types.ObjectId(crypto.createHash('sha1').update('actor:' + str).digest('hex').slice(0, 24));
+}
+export const actorId = actorObjectId;
 export function createLegacySession(token: string, userId: string, kind: 'email' | 'username' = 'email') {
   for (const [key, session] of legacySessions) if (session.expiresAt <= Date.now()) legacySessions.delete(key);
   const key = tokenHash(token);

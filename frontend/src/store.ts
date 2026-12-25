@@ -1,5 +1,6 @@
 import {configureStore} from '@reduxjs/toolkit';
 import {createApi, fetchBaseQuery} from '@reduxjs/toolkit/query/react';
+import {notificationMiddleware, notificationsReducer} from './notifications';
 
 export interface Profile {id: string; legacyId?: string | null; name: string; mobile: string; status: string; advancePaise: number; version: number; legacyDepartmentLabel?: string | null; departmentId?: string | null; periods?: number[]}
 export interface Payment {id: string; date: string; name: string; amountPaise: number; totalAdvancePaise: number; note: string}
@@ -14,6 +15,9 @@ export interface DepartmentLabelMapping {label: string; departmentId: string; de
 export interface AdminDepartments {departments: Department[]; mappings: DepartmentLabelMapping[]; labels: LabelCount[]; unmappedLabels: LabelCount[]}
 export interface PermissionGrant {nodeId: string; level: 'none' | 'view' | 'full' | 'custom'; scope: 'ownProfile' | 'ownDepartment' | 'selectedDepartments' | 'allApplicable'; selectedDepartmentIds: string[]; functions: string[]}
 export interface AdminUser {id: string; name: string; role: string; profileId: string | null; departmentIds: string[]; activeDepartmentId: string | null}
+export interface AdminProfile {legacyId: string; name: string; mobile: string; departmentId: string | null}
+export interface ProvisionUserInput {username: string; email?: string; password: string; departmentIds: string[];
+  profile: {kind: 'existing'; legacyId: string} | {kind: 'new'; name: string; mobile: string; departmentId: string}}
 export interface Permissions {activeDepartmentId: string | null; profileId: string | null; category?: string | null; restrictedProfileOnly: boolean; isAdmin?: boolean; visible: string[]; operable: string[]}
 export interface ProfileSection {key: string; label: string; legacySection: string; capability: string; data: unknown}
 export interface ProfileSectionsResponse {profile: Profile; sections: ProfileSection[]; visibleCapabilities: string[]}
@@ -158,8 +162,11 @@ export const api = createApi({
     departments: builder.query<Department[], void>({query: () => '/departments', providesTags: ['Departments']}),
     adminDepartments: builder.query<AdminDepartments, void>({query: () => '/admin/departments', providesTags: ['Departments']}),
     adminUsers: builder.query<AdminUser[], void>({query: () => '/admin/users', providesTags: ['Access']}),
+    adminProfiles: builder.query<AdminProfile[], string>({query: search => `/admin/profiles?search=${encodeURIComponent(search)}`, providesTags: ['Profiles']}),
+    provisionUser: builder.mutation<{id: string; username: string; profileId: string}, ProvisionUserInput>({
+      query: body => ({url: '/admin/users', method: 'POST', body}), invalidatesTags: ['Access', 'Profiles', 'History']}),
     createDepartment: builder.mutation<Department, {name: string; category: string}>({query: body => ({url: '/admin/departments', method: 'POST', body}), invalidatesTags: ['Departments', 'History']}),
-    renameDepartment: builder.mutation<Department, {id: string; name: string; version: number}>({query: ({id, ...body}) => ({url: `/admin/departments/${id}`, method: 'PATCH', body}), invalidatesTags: ['Departments', 'History']}),
+    renameDepartment: builder.mutation<Department, {id: string; name: string; category?: string; version: number}>({query: ({id, ...body}) => ({url: `/admin/departments/${id}`, method: 'PATCH', body}), invalidatesTags: ['Departments', 'History']}),
     assignDepartments: builder.mutation<void, {userId: string; departmentIds: string[]; activeDepartmentId: string | null; profileId?: string | null}>({query: ({userId, ...body}) => ({url: `/admin/users/${userId}/departments`, method: 'PUT', body}), invalidatesTags: ['Access', 'History', 'Session']}),
     switchDepartment: builder.mutation<void, string>({query: departmentId => ({url: '/auth/active-department', method: 'POST', body: {departmentId}}), invalidatesTags: ['Session', 'Access', 'Departments', 'Profiles', 'Payments', 'ProfileSections', 'Slr', 'Boxes', 'BoxCustomers', 'BoxOrders', 'BoxCollections']}),
     permissions: builder.query<Permissions, void>({query: () => '/auth/permissions', providesTags: ['Access']}),
@@ -283,7 +290,7 @@ export const api = createApi({
   }),
 });
 export const {useMeQuery, useLoginMutation, useLogoutMutation, useProfilesQuery, useProfileCountQuery, useCreateProfileMutation, usePaymentsQuery, useReceiveMutation, useLegacySummaryQuery, useLegacyRecordsQuery, useLegacySearchQuery,
-  useDepartmentsQuery, useAdminDepartmentsQuery, useAdminUsersQuery, useCreateDepartmentMutation, useRenameDepartmentMutation, useAssignDepartmentsMutation, useSwitchDepartmentMutation,
+  useDepartmentsQuery, useAdminDepartmentsQuery, useAdminUsersQuery, useAdminProfilesQuery, useProvisionUserMutation, useCreateDepartmentMutation, useRenameDepartmentMutation, useAssignDepartmentsMutation, useSwitchDepartmentMutation,
   usePermissionsQuery, useCapabilityCatalogQuery, useUserAccessQuery, useSaveUserAccessMutation, useApplicabilityQuery, useSaveApplicabilityMutation, useAccessTemplateQuery, useSaveAccessTemplateMutation, useAdminHistoryQuery,
   useMapDepartmentLabelMutation, useUnmapDepartmentLabelMutation, useProfileSectionsQuery, useAttendanceExportMutation, useBoxHistoryQuery, useBoxHistoryExportMutation,
   useCollectionsQuery, useCollectionExportMutation, useBoxUnitsQuery, useBoxProfilesQuery, useIssuedBoxesQuery, useBoxCustomersQuery, useBoxCustomerCollectionsQuery,
@@ -300,4 +307,5 @@ export const {useMeQuery, useLoginMutation, useLogoutMutation, useProfilesQuery,
    useDigitalHomeQuery, useDigitalBooksQuery, useDigitalInventoryQuery, useDigitalCustomersQuery, useDigitalPurposesQuery, useDigitalPurposeConfigQuery, useDigitalReceiptsQuery,
    useDigitalCollectionsQuery, useDigitalHandoverQuery, useHandoverProfilesQuery, useDigitalHandoverViewQuery, useAdminHandoverViewQuery, useCompleteDigitalHandoverMutation, useCompleteAdminHandoverMutation, useGenerateDigitalBooksMutation, useMoveDigitalBooksMutation,
    useCreateDigitalCustomerMutation, useCreateDigitalPurposeMutation, useCreateDigitalReceiptMutation} = api;
-export const store = configureStore({reducer: {[api.reducerPath]: api.reducer}, middleware: getDefault => getDefault().concat(api.middleware)});
+export const store = configureStore({reducer: {[api.reducerPath]: api.reducer, notifications: notificationsReducer},
+  middleware: getDefault => getDefault().concat(api.middleware, notificationMiddleware)});

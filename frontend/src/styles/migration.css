@@ -22,3 +22,8 @@
 .bx-workspace .bx-stock-summary{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}.bx-workspace .bx-stock-summary>*{border:1px solid #cbd5e1;border-radius:8px;background:#f8fafc;padding:6px 10px}
 .bx-workspace .pl-table-wrap{overflow:auto;max-width:100%}
 @media(max-width:600px){.bx-workspace .prof-form-grid{grid-template-columns:minmax(0,1fr)}.bx-workspace .bx-inline-form>*{width:100%}}
+.cm-toast-stack{position:fixed;top:16px;right:16px;z-index:10000;display:grid;gap:10px;width:min(380px,calc(100vw - 32px));pointer-events:none}
+.cm-toast{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;padding:12px 14px;border:1px solid;border-radius:9px;box-shadow:0 8px 24px #0002;background:#fff;overflow-wrap:anywhere;pointer-events:auto;font-weight:600}
+.cm-toast--success{border-color:#4b9568;color:#16572e;background:#edfff2}.cm-toast--error{border-color:#db6871;color:#84242a;background:#fff1f2}
+.cm-toast button{border:0;background:transparent;color:inherit;font-size:21px;line-height:1;cursor:pointer;padding:0 2px}
+@media(max-width:600px){.cm-toast-stack{top:8px;right:8px;width:calc(100vw - 16px)}}

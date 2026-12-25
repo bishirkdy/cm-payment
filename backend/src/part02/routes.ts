@@ -1,7 +1,7 @@
 import {Router, type Request} from 'express';
 import mongoose, {Types} from 'mongoose';
 import {z} from 'zod';
-import {adminOnly, authenticate, isLegacyReadOnly} from '../auth.js';
+import {adminOnly, authenticate, isLegacyReadOnly, actorId } from '../auth.js';
 import {
   AdminHistory, CashPosition, Department, DepartmentLabelMapping, PartnerLedgerEntry, Profile, SlrAgreement, SlrPayment,
 } from '../models.js';
@@ -389,26 +389,26 @@ part02Routes.post('/slr/agreements/:id/payments', authenticate, async (req, res)
         receiptId, date: legacyDate, capturedAt: today, cashPaise, voucherPaise, transferPaise, totalPaise: computation.totalReceivedPaise,
         appliedPaise: computation.appliedPaise, excessPaise: computation.excessPaise, principalPaise: agreement.principalPaise,
         outstandingPaise: computation.remainingPaise, duePaiseBefore: computation.duePaiseBefore, installmentPaise: agreement.installmentPaise,
-        scheduleLabel: computation.previousNext, nextPayment: computation.nextPayment, note: '', actorId: res.locals.user._id, rawJson: JSON.stringify(receipt),
+        scheduleLabel: computation.previousNext, nextPayment: computation.nextPayment, note: '', actorId: actorId(res.locals.user), rawJson: JSON.stringify(receipt),
       };
       const agreementUpdate = await SlrAgreement.updateOne({_id: agreement._id, version: agreement.version}, {$set: {
         remainingPaise: computation.remainingPaise, partialPaise: computation.partialPaise, cycle: computation.cycle, next: computation.next,
       }, $push: {history: historyEntry}, $inc: {version: 1}}, {session});
       if (!agreementUpdate.modifiedCount) throw fail(409, 'CONCURRENT_UPDATE', 'SLR agreement changed during payment; reload and try again.');
       if (transferPaise > 0) {
-        await PartnerLedgerEntry.create([{profileId: profile._id, kind: 'slrTransfer', slrAgreementId: agreement._id, actorId: res.locals.user._id,
+        await PartnerLedgerEntry.create([{profileId: profile._id, kind: 'slrTransfer', slrAgreementId: agreement._id, actorId: actorId(res.locals.user),
           date: legacyDate, advancePaise: profile.advancePaise - transferPaise, adjustmentPaise: transferPaise, balancePaise: 0,
           note: `Transferred to SLR Advance — Agreement ${agreement.serial} — ₹${formatPaise(transferPaise)}`}], {session});
       }
       if (computation.excessPaise > 0) {
-        await PartnerLedgerEntry.create([{profileId: profile._id, kind: 'slrExcess', slrAgreementId: agreement._id, actorId: res.locals.user._id,
+        await PartnerLedgerEntry.create([{profileId: profile._id, kind: 'slrExcess', slrAgreementId: agreement._id, actorId: actorId(res.locals.user),
           date: legacyDate, advancePaise: newAdvancePaise, adjustmentPaise: computation.excessPaise, balancePaise: 0,
           note: `By Agreement No. ${agreement.serial} — ₹${formatPaise(computation.excessPaise)}`}], {session});
       }
       await SlrPayment.create([{_id: paymentId, operationId: input.operationId, agreementId: agreement._id, profileId: profile._id, receiptId,
         date: legacyDate, capturedAt: today, cashPaise, voucherPaise, transferPaise, totalPaise: computation.totalReceivedPaise,
         appliedPaise: computation.appliedPaise, excessPaise: computation.excessPaise, duePaiseBefore: computation.duePaiseBefore,
-        outstandingAfterPaise: computation.remainingPaise, actorId: res.locals.user._id, rawJson: JSON.stringify(receipt)}], {session});
+        outstandingAfterPaise: computation.remainingPaise, actorId: actorId(res.locals.user), rawJson: JSON.stringify(receipt)}], {session});
       const updatedAgreement = {...agreement.toObject(), remainingPaise: computation.remainingPaise, partialPaise: computation.partialPaise,
         cycle: computation.cycle, next: computation.next, version: (agreement.version ?? 0) + 1, history: [...(agreement.history ?? []), historyEntry]};
       createdBody = {agreement: serializeSlrAgreement(updatedAgreement as LeanDoc, profile.name, today), receipt};
@@ -447,10 +447,10 @@ part02Routes.put('/admin/department-label-mappings', authenticate, adminOnly, as
     let result: unknown;
     await session.withTransaction(async () => {
       const before = await DepartmentLabelMapping.findOne({label: input.label}).session(session).lean();
-      await DepartmentLabelMapping.updateOne({label: input.label}, {$set: {departmentId: new Types.ObjectId(input.departmentId), mappedBy: res.locals.user._id}}, {upsert: true, session});
+      await DepartmentLabelMapping.updateOne({label: input.label}, {$set: {departmentId: new Types.ObjectId(input.departmentId), mappedBy: actorId(res.locals.user)}}, {upsert: true, session});
       const updated = await Profile.updateMany({legacyDepartmentLabel: input.label}, {$set: {departmentId: new Types.ObjectId(input.departmentId)}}, {session});
       const department = await Department.findById(input.departmentId, {name: 1, category: 1}).session(session).lean();
-      await AdminHistory.create([{actorId: res.locals.user._id, action: 'department.label.map', targetId: input.label,
+      await AdminHistory.create([{actorId: actorId(res.locals.user), action: 'department.label.map', targetId: input.label,
         before: before ? {label: before.label, departmentId: String(before.departmentId)} : null,
         after: {label: input.label, departmentId: input.departmentId, updatedProfiles: updated.modifiedCount}}], {session});
       result = {label: input.label, departmentId: input.departmentId, department: department ? {id: String(department._id), name: department.name, category: department.category} : null,
@@ -470,7 +470,7 @@ part02Routes.delete('/admin/department-label-mappings', authenticate, adminOnly,
       if (!mapping) throw fail(404, 'NOT_FOUND', 'Department label mapping not found.');
       await DepartmentLabelMapping.deleteOne({_id: mapping._id}, {session});
       await Profile.updateMany({legacyDepartmentLabel: label, departmentId: mapping.departmentId}, {$unset: {departmentId: ''}}, {session});
-      await AdminHistory.create([{actorId: res.locals.user._id, action: 'department.label.unmap', targetId: label,
+      await AdminHistory.create([{actorId: actorId(res.locals.user), action: 'department.label.unmap', targetId: label,
         before: {label, departmentId: String(mapping.departmentId)}, after: null}], {session});
     });
     res.json({label, mapped: false});

@@ -155,6 +155,14 @@ try {
     if (deniedField.status !== 403 || await foundation.collection('profiles').countDocuments({}) !== 0) throw Error('Part 02 restricted Field Executive Profile creation was not denied');
     const office = await request(app).post('/api/v1/admin/departments').set('Origin', process.env.WEB_ORIGIN).set('Cookie', adminCookie).send({name: 'Office', category: 'office'});
     if (office.status !== 201) throw Error('Second Department was not created by an explicit Admin action');
+    const duplicateCategory = await request(app).post('/api/v1/admin/departments').set('Origin', process.env.WEB_ORIGIN).set('Cookie', adminCookie).send({name: 'Another Office', category: 'office'});
+    const duplicateName = await request(app).post('/api/v1/admin/departments').set('Origin', process.env.WEB_ORIGIN).set('Cookie', adminCookie).send({name: 'OFFICE', category: 'other'});
+    const duplicateOnUpdate = await request(app).patch(`/api/v1/admin/departments/${departmentId}`).set('Origin', process.env.WEB_ORIGIN).set('Cookie', adminCookie)
+      .send({name: 'Field Operations', category: 'office', version: 1});
+    if (duplicateCategory.status !== 409 || duplicateCategory.body.code !== 'DEPARTMENT_CATEGORY_EXISTS' || !duplicateCategory.body.message?.includes('Office')
+      || duplicateName.status !== 409 || duplicateName.body.code !== 'DEPARTMENT_NAME_EXISTS' || duplicateOnUpdate.status !== 409
+      || duplicateOnUpdate.body.code !== 'DEPARTMENT_CATEGORY_EXISTS' || await foundation.collection('departments').countDocuments({}) !== 2)
+      throw Error('Duplicate Department name/category did not return an actionable conflict without writing');
     const both = await request(app).put(`/api/v1/admin/users/${adminId}/departments`).set('Origin', process.env.WEB_ORIGIN).set('Cookie', adminCookie)
       .send({departmentIds: [departmentId, office.body.id], activeDepartmentId: departmentId});
     if (both.status !== 200) throw Error('Multiple Department assignments were not preserved');
@@ -174,6 +182,38 @@ try {
       throw Error(`Office own-profile restrictions were not applied: profiles HTTP ${scoped.status} ${JSON.stringify(scoped.body)}, permissions HTTP ${permissions.status} ${JSON.stringify(permissions.body)}`);
     const denied = await request(app).post('/api/v1/profiles').set('Origin', process.env.WEB_ORIGIN).set('Cookie', adminCookie).send({name: 'Must Not Save', mobile: '321', departmentId});
     if (denied.status !== 403 || await foundation.collection('profiles').countDocuments({}) !== 0) throw Error('Switched Department inherited unauthorized rights');
+    const staffInput = {username: 'setup-staff', password: 'sample-staff-password', departmentIds: [departmentId, office.body.id],
+      profile: {kind: 'new', name: 'Setup Staff', mobile: '9876543210', departmentId: office.body.id}};
+    const provisioned = await request(app).post('/api/v1/admin/users').set('Origin', process.env.WEB_ORIGIN).set('Cookie', adminCookie).send(staffInput);
+    if (provisioned.status !== 201 || provisioned.body.activeDepartmentId !== null || provisioned.body.profileId === undefined || JSON.stringify(provisioned.body).includes('password'))
+      throw Error(`Admin staff/Profile setup failed: HTTP ${provisioned.status}: ${JSON.stringify(provisioned.body)}`);
+    const staffDoc = await foundation.collection('users').findOne({_id: new ObjectId(provisioned.body.id)});
+    if (!staffDoc?.passwordHash?.startsWith('$2') || staffDoc.passwordHash === staffInput.password || staffDoc.profileId !== provisioned.body.profileId
+      || await foundation.collection('profiles').countDocuments({legacyId: provisioned.body.profileId}) !== 1) throw Error('Provisioning did not persist a hashed login and one linked Profile');
+    const {checkPassword, newToken, tokenHash} = await import('../../dist/auth.js');
+    if (!await checkPassword('setup-staff', staffInput.password) || await checkPassword('setup-staff', 'incorrect-password')) throw Error('Provisioned username/password could not authenticate');
+    const duplicateProfile = await request(app).post('/api/v1/admin/users').set('Origin', process.env.WEB_ORIGIN).set('Cookie', adminCookie)
+      .send({username: 'duplicate-profile-user', password: 'sample-staff-password', departmentIds: [office.body.id], profile: {kind: 'existing', legacyId: provisioned.body.profileId}});
+    if (duplicateProfile.status !== 409 || await foundation.collection('users').countDocuments({username: 'duplicate-profile-user'}) !== 0)
+      throw Error('Existing linked Profile was duplicated');
+    const existingId = new ObjectId();
+    await foundation.collection('profiles').insertOne({_id: existingId, name: 'Existing Person', mobile: '9876543211',
+      departmentId: new ObjectId(office.body.id), status: 'Active', advancePaise: 0, version: 0});
+    const linked = await request(app).post('/api/v1/admin/users').set('Origin', process.env.WEB_ORIGIN).set('Cookie', adminCookie)
+      .send({username: 'existing-person', password: 'sample-staff-password', departmentIds: [office.body.id],
+        profile: {kind: 'existing', legacyId: String(existingId)}});
+    if (linked.status !== 201 || linked.body.profileId !== String(existingId)
+      || await foundation.collection('profiles').countDocuments({_id: existingId, legacyId: String(existingId)}) !== 1)
+      throw Error(`Existing Profile was not linked without duplication: HTTP ${linked.status}: ${JSON.stringify(linked.body)}`);
+    const staffToken = newToken();
+    await foundation.collection('sessions').insertOne({tokenHash: tokenHash(staffToken), userId: staffDoc._id, expiresAt: new Date(Date.now() + 3600000)});
+    const setupCookie = `cm_session=${staffToken}`;
+    const withoutDepartment = await request(app).get('/api/v1/auth/permissions').set('Cookie', setupCookie);
+    const unauthorizedProvision = await request(app).post('/api/v1/admin/users').set('Origin', process.env.WEB_ORIGIN).set('Cookie', setupCookie).send(staffInput);
+    const chooseDepartment = await request(app).post('/api/v1/auth/active-department').set('Origin', process.env.WEB_ORIGIN).set('Cookie', setupCookie).send({departmentId: office.body.id});
+    const selectedUser = await request(app).get('/api/v1/auth/me').set('Cookie', setupCookie);
+    if (withoutDepartment.status !== 200 || withoutDepartment.body.visible?.length !== 0 || unauthorizedProvision.status !== 403
+      || chooseDepartment.status !== 200 || selectedUser.body.activeDepartmentId !== office.body.id) throw Error('Staff Department selection or Admin-only provisioning failed');
     const back = await request(app).post('/api/v1/auth/active-department').set('Origin', process.env.WEB_ORIGIN).set('Cookie', adminCookie).send({departmentId});
     if (back.status !== 200) throw Error('Original active Department was not restored');
     const feProfileId = new ObjectId();
@@ -851,6 +891,13 @@ try {
           throw Error(`Migrated production server did not create required unique index ${name}.${indexName}`);
       }
     } finally {migratedServer.kill();}
+    const oldDepartmentId = new ObjectId();
+    await foundation.collection('departments').insertOne({_id: oldDepartmentId, name: 'Uncategorized Fixture', normalizedName: 'uncategorized fixture', version: 0});
+    const configuredLegacyDepartment = await request(app).patch(`/api/v1/admin/departments/${oldDepartmentId}`).set('Origin', process.env.WEB_ORIGIN)
+      .set('Cookie', adminCookie).send({name: 'Uncategorized Fixture', category: 'other', version: 0});
+    if (configuredLegacyDepartment.status !== 200 || configuredLegacyDepartment.body.category !== 'other'
+      || await foundation.collection('departments').countDocuments({_id: oldDepartmentId, category: 'other'}) !== 1)
+      throw Error(`Configuring an existing uncategorized Department failed: HTTP ${configuredLegacyDepartment.status}: ${JSON.stringify(configuredLegacyDepartment.body)}`);
     if (await original.collection('users').countDocuments({}) !== 1 || await original.listCollections({name: 'sessions'}).hasNext()) throw Error('Original database was modified during isolated configuration tests');
     console.log('Isolated archive and selected Parts 01–07 stock, receipts, Customer, Purpose, Collection, Handover, rollback, idempotency, permissions and indexes passed; original source unchanged.');
   } finally {await mongoose.disconnect();}

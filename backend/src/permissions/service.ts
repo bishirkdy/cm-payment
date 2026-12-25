@@ -1,4 +1,5 @@
 import {Types} from 'mongoose';
+import {actorId as toActorId} from '../auth.js';
 import {Department, DepartmentAccessTemplate, DepartmentApplicability, UserAccessPermission} from '../models.js';
 import {authorize, capabilityKeys, isOwnProfileOnlyCategory, type Actor, type Applicability, type Capability, type DepartmentCategory, type Grant, type RecordTarget} from './policy.js';
 
@@ -17,7 +18,7 @@ export async function policyFor(user: UserIdentity) {
   const category = active?.category as DepartmentCategory | undefined;
   const templateCategory = category === 'pro' ? 'field-executive' : category === 'other' || category === 'management' ? 'office' : category;
   const [access, applicability, template, cashierDepartments] = active ? await Promise.all([
-    UserAccessPermission.findOne({userId: new Types.ObjectId(actor.userId), departmentId: active._id}).lean(),
+    UserAccessPermission.findOne({userId: toActorId({ _id: actor.userId }), departmentId: active._id}).lean(),
     DepartmentApplicability.find({departmentId: active._id}).lean(),
     templateCategory ? DepartmentAccessTemplate.findOne({category: templateCategory as 'field-executive' | 'office' | 'cashier'}).lean() : Promise.resolve(null),
     Department.find({category: 'cashier'}, {_id: 1}).lean(),

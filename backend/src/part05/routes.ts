@@ -2,7 +2,7 @@ import crypto from 'node:crypto';
 import {Router, type Request, type Response} from 'express';
 import mongoose, {Types, type ClientSession} from 'mongoose';
 import {z} from 'zod';
-import {adminOnly, authenticate, isLegacyReadOnly} from '../auth.js';
+import {adminOnly, authenticate, isLegacyReadOnly, actorId as toActorId} from '../auth.js';
 import {BoxCollection, BoxCustomer, BoxInventoryConfig, BoxMove, BoxOperation, BoxOrder, BoxType, BoxUnit, Profile} from '../models.js';
 import {BoxInventoryError, moveBoxUnit, type BoxCondition, type BoxMovement, type BoxUnitState} from '../domain/boxInventory.js';
 import {todayIso, validIsoDate} from '../domain/dates.js';
@@ -61,7 +61,7 @@ async function operation<T>(identity: ReturnType<typeof actor>, key: string, kin
   const replay = async () => {
     const previous = await BoxOperation.findOne({operationId: key}).lean();
     if (!previous) return null;
-    if (previous.kind !== kind || previous.fingerprint !== fingerprint || String(previous.actorId) !== identity.userId)
+    if (previous.kind !== kind || previous.fingerprint !== fingerprint || String(previous.actorId) !== String(toActorId(identity.user)) && String(previous.actorId) !== identity.userId)
       throw boxFail(409, 'IDEMPOTENCY_CONFLICT', 'Operation ID was already used for a different Box operation.');
     return {data: JSON.parse(previous.responseJson) as T, replay: true};
   };
@@ -74,13 +74,13 @@ async function operation<T>(identity: ReturnType<typeof actor>, key: string, kin
     await session.withTransaction(async () => {
       const previous = await BoxOperation.findOne({operationId: key}).session(session).lean();
       if (previous) {
-        if (previous.kind !== kind || previous.fingerprint !== fingerprint || String(previous.actorId) !== identity.userId)
+        if (previous.kind !== kind || previous.fingerprint !== fingerprint || String(previous.actorId) !== String(toActorId(identity.user)) && String(previous.actorId) !== identity.userId)
           throw boxFail(409, 'IDEMPOTENCY_CONFLICT', 'Operation ID was already used for a different Box operation.');
         result = JSON.parse(previous.responseJson) as T; found = true; return;
       }
       result = await write(session);
       await BoxOperation.create([{operationId: key, kind, fingerprint, responseJson: JSON.stringify(result),
-        actorId: new Types.ObjectId(identity.userId), departmentId: new Types.ObjectId(identity.departmentId)}], {session});
+        actorId: toActorId(identity.user), departmentId: new Types.ObjectId(identity.departmentId)}], {session});
     });
     if (result === undefined) throw Error('Box operation completed without a result');
     return {data: result, replay: found};
@@ -232,7 +232,7 @@ part05Routes.post('/boxes/customers', authenticate, async (req, res) => {
     if (prior) throw boxFail(409, 'CUSTOMER_EXISTS', `Customer already exists as ${prior.legacyId}; select the existing Customer.`);
     const legacyId = `C_${crypto.randomUUID()}`;
     const [customer] = await BoxCustomer.create([{legacyId, profileLegacyId: ctx.profile.legacyId, profileId: ctx.profile._id,
-      originalOwnerLegacyId: ctx.profile.legacyId, createdByProfileLegacyId: ctx.profile.legacyId, createdByUserId: new Types.ObjectId(ctx.userId),
+      originalOwnerLegacyId: ctx.profile.legacyId, createdByProfileLegacyId: ctx.profile.legacyId, createdByUserId: toActorId(ctx.user),
       identityKey: key, name: input.name, mobile: input.mobile, address: input.address, landmark: input.landmark,
       date: todayIso(), stockStored: {}, rawJson: JSON.stringify({...input, id: legacyId, pid: ctx.profile.legacyId})}], {session});
     return {customerId: String(customer._id), legacyId, ownerProfileLegacyId: ctx.profile.legacyId};
@@ -297,7 +297,7 @@ async function handleMovement(req: Request, res: Response, mode: BoxMovement) {
     const [move] = await BoxMove.create([{legacyId, operationId: input.operationId, profileLegacyId: currentProfile!.legacyId,
       profileId: currentProfile!._id, customerLegacyId: chosenCustomer?.customer.legacyId ?? null,
       customerOwnerLegacyId: chosenCustomer?.owner.legacyId ?? null, customerName: chosenCustomer?.customer.name ?? '',
-      date, action, changes, hasUnitChanges: true, unitChanges, reason: input.reason || '', actorId: new Types.ObjectId(ctx.userId),
+      date, action, changes, hasUnitChanges: true, unitChanges, reason: input.reason || '', actorId: toActorId(ctx.user),
       departmentId: new Types.ObjectId(ctx.departmentId), occurredAt: new Date(), rawJson: JSON.stringify({unitChanges, date, action, reason: input.reason || ''})}], {session});
     return {moveId: String(move._id), legacyId, action, date, profile: profileSummary(currentProfile as LeanDoc),
       customerId: chosenCustomer?.customer.legacyId ?? null, units: unitChanges.map(change => ({id: change.after.uid, condition: change.after.condition,
@@ -330,7 +330,7 @@ part05Routes.post('/boxes/collections', authenticate, async (req, res) => {
     const [entry] = await BoxCollection.create([{legacyId, operationId: input.operationId, profileLegacyId: owner.legacyId,
       profileId: owner._id, sheetLegacyId: `BXS_${owner.legacyId}`, customerLegacyId: customer.legacyId, customerId: customer._id,
       date, amountStored: amountPaise / 100, amountPaise, collectedByLegacyId: collecting.legacyId, collectedByName: collecting.name,
-      collectedByProfileId: collecting._id, actorId: new Types.ObjectId(ctx.userId), departmentId: new Types.ObjectId(ctx.departmentId),
+      collectedByProfileId: collecting._id, actorId: toActorId(ctx.user), departmentId: new Types.ObjectId(ctx.departmentId),
       occurredAt: now, rawJson: JSON.stringify({id: legacyId, customerId: customer.legacyId, amount: amountPaise / 100,
         profileId: owner.legacyId, collectedByProfileId: collecting.legacyId, date, occurredAt: now.toISOString()})}], {session});
     return {id: String(entry._id), legacyId, customerId: customer.legacyId, ownerProfileLegacyId: owner.legacyId,
@@ -473,7 +473,7 @@ part05Routes.delete('/boxes/orders/:orderId', authenticate, async (req, res) => 
     if (order.version !== input.version) throw boxFail(409, 'CONCURRENT_UPDATE', 'Box Order changed; reload before cancelling.');
     const now = new Date();
     const updated = await BoxOrder.updateOne({_id: order._id, version: order.version, receivedDate: null, cancelledAt: null},
-      {$set: {cancelledAt: now, cancelledBy: new Types.ObjectId(identity.userId)},
+      {$set: {cancelledAt: now, cancelledBy: toActorId(identity.user)},
         $push: {editHistory: {kind: 'Cancelled', date: order.date, vendor: order.vendor, items: order.items,
           editedAt: now.toISOString(), actorId: identity.userId}}, $inc: {version: 1}}, {session});
     if (updated.modifiedCount !== 1) throw boxFail(409, 'CONCURRENT_UPDATE', 'Box Order changed during cancellation.');
@@ -508,7 +508,7 @@ part05Routes.post('/boxes/orders/:orderId/receive', authenticate, async (req, re
       const legacyId = `BXM_${crypto.randomUUID()}`;
       await BoxMove.create([{legacyId, date: input.date, action: 'Purchase', profileLegacyId: null,
         changes: [{type: item.type, condition: 'Fresh', count: item.count}], hasUnitChanges: false, unitChanges: [],
-        actorId: new Types.ObjectId(identity.userId), departmentId: new Types.ObjectId(identity.departmentId), occurredAt: now,
+        actorId: toActorId(identity.user), departmentId: new Types.ObjectId(identity.departmentId), occurredAt: now,
         rawJson: JSON.stringify({action: 'Purchase', date: input.date, vendor: order.vendor, orderId: order.legacyId, item})}], {session});
     }
     return {orderId: String(order._id), legacyId: order.legacyId, receivedDate: input.date, receivedAt: now.toISOString(), unitsCreated: units.length};

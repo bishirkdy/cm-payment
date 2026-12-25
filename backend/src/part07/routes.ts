@@ -2,7 +2,7 @@ import crypto from 'node:crypto';
 import {Router, type Response} from 'express';
 import mongoose, {Types, type ClientSession} from 'mongoose';
 import {z} from 'zod';
-import {authenticate, isLegacyReadOnly} from '../auth.js';
+import {authenticate, isLegacyReadOnly, actorId as toActorId} from '../auth.js';
 import {DigitalBook, DigitalBookMovement, DigitalCustomer, DigitalHandover, DigitalOperation, DigitalPurpose, DigitalReceipt, Profile, Sequence} from '../models.js';
 import {bookRange, customerIdentity, digitalError, receiptAmounts} from '../domain/digitalReceipts.js';
 import {validIsoDate} from '../domain/dates.js';
@@ -69,13 +69,13 @@ async function operate<T>(res: Response, operationId: string, kind: string, inpu
       await session.withTransaction(async () => {
         const prior = await DigitalOperation.findOne({operationId}).session(session).lean();
         if (prior) {
-          if (prior.kind !== kind || prior.fingerprint !== hash || String(prior.actorId) !== actor.actorId)
+          if (prior.kind !== kind || prior.fingerprint !== hash || String(prior.actorId) !== String(toActorId({ _id: actor.actorId })) && String(prior.actorId) !== actor.actorId)
             throw digitalError(409, 'IDEMPOTENCY_CONFLICT', 'Operation ID was already used for a different Digital Payment action.');
           data = JSON.parse(prior.responseJson) as T; return;
         }
         data = await action(session);
         await DigitalOperation.create([{operationId, kind, fingerprint: hash, responseJson: JSON.stringify(data),
-          actorId: new Types.ObjectId(actor.actorId), departmentId: new Types.ObjectId(actor.departmentId)}], {session});
+          actorId: toActorId({ _id: actor.actorId }), departmentId: new Types.ObjectId(actor.departmentId)}], {session});
         created = true;
       });
     } catch (error) {
@@ -224,7 +224,7 @@ for (const kind of ['Issue', 'Return'] as const) {
       const after = await DigitalBook.find({_id: {$in: books.map(book => book._id)}}).session(session).lean();
       await DigitalBookMovement.create([{operationId: input.operationId, kind, bookIds: books.map(book => book._id),
         profileId: profile._id, profileLegacyId: profile.legacyId, departmentId: new Types.ObjectId(actor.departmentId),
-        actorId: new Types.ObjectId(actor.actorId), date: input.date, fingerprint: fingerprint(`book.${kind}`, input, actor.actorId),
+        actorId: toActorId({ _id: actor.actorId }), date: input.date, fingerprint: fingerprint(`book.${kind}`, input, actor.actorId),
         beforeJson: JSON.stringify(before), afterJson: JSON.stringify(after.map(bookView)), rawJson: '{}'}], {session});
       return {books: after.map(bookView), profileLegacyId: profile.legacyId};
     });
@@ -260,7 +260,7 @@ part07Routes.post('/digital-payments/customers', authenticate, async (req, res) 
       place: existing.place, ownerProfileLegacyId: existing.ownerProfileLegacyId}, existing: true};
     const [created] = await DigitalCustomer.create([{legacyId: `DCUST_${new Types.ObjectId().toHexString()}`, identityKey: key,
       name: input.name, mobile: input.mobile, place: input.place, ownerProfileLegacyId: profile.legacyId, ownerProfileId: profile._id,
-      createdByUserId: new Types.ObjectId(actor.actorId), rawJson: JSON.stringify({name: input.name, mobile: input.mobile, place: input.place})}], {session});
+      createdByUserId: toActorId({ _id: actor.actorId }), rawJson: JSON.stringify({name: input.name, mobile: input.mobile, place: input.place})}], {session});
     return {customer: {id: String(created._id), name: created.name, mobile: created.mobile,
       place: created.place, ownerProfileLegacyId: created.ownerProfileLegacyId}, existing: false};
   });
@@ -306,7 +306,7 @@ part07Routes.post('/digital-payments/purposes', authenticate, async (req, res) =
     const existing = await DigitalPurpose.findOne({normalizedName, ownerProfileLegacyId: profile?.legacyId ?? null}).session(session).lean();
     if (existing) throw digitalError(409, 'PURPOSE_EXISTS', 'A Purpose with this name already exists.');
     const [created] = await DigitalPurpose.create([{legacyId: `DPURPOSE_${new Types.ObjectId().toHexString()}`, name: input.name,
-      normalizedName, ownerProfileLegacyId: profile?.legacyId ?? null, actorId: new Types.ObjectId(actor.actorId),
+      normalizedName, ownerProfileLegacyId: profile?.legacyId ?? null, actorId: toActorId({ _id: actor.actorId }),
       rawJson: JSON.stringify({name: input.name, ownerId: profile?.legacyId ?? null})}], {session});
     return {id: String(created._id), name: created.name, ownerProfileLegacyId: created.ownerProfileLegacyId ?? null};
   });
@@ -354,7 +354,7 @@ part07Routes.post('/digital-payments/receipts', authenticate, async (req, res) =
       receiptNumber: `${book.bookNo}/${input.leaf}`, customerId: customer._id, customerLegacyId: customer.legacyId,
       customerName: customer.name, customerMobile: customer.mobile, customerPlace: customer.place,
       ownerProfileLegacyId: customer.ownerProfileLegacyId, profileId: profile._id, profileLegacyId: profile.legacyId,
-      actorId: new Types.ObjectId(actor.actorId), departmentId: new Types.ObjectId(actor.departmentId),
+      actorId: toActorId({ _id: actor.actorId }), departmentId: new Types.ObjectId(actor.departmentId),
       date: input.date, occurredAt: new Date(), cashPaise: amounts.cashPaise, bankPaise: amounts.bankPaise,
       totalPaise: amounts.totalPaise, purposes: snapshots,
       description: input.description, receiverName: String((actor.user as LeanDoc).name ?? ''),

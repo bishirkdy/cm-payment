@@ -100,12 +100,98 @@ it('lets a migrated Admin explicitly create a Department rather than auto-seedin
   await waitFor(() => expect(postBodies).toEqual([{name: 'Field Executive', category: 'field-executive'}]));
 });
 
+it('explains a Department category conflict before sending a duplicate create request', async () => {
+  let createCalls = 0;
+  vi.stubGlobal('fetch', vi.fn(async (request: Request) => {
+    const path = new URL(request.url).pathname;
+    const headers = {'Content-Type': 'application/json'};
+    if (path === '/api/v1/auth/me') return new Response(JSON.stringify({username: 'admin', role: 'admin', mode: 'standard', departmentIds: [], activeDepartmentId: null}), {status: 200, headers});
+    if (path === '/api/v1/auth/permissions') return new Response(JSON.stringify({visible: [], operable: []}), {status: 200, headers});
+    if (path === '/api/v1/admin/departments') {
+      if (request.method === 'POST') createCalls++;
+      return new Response(JSON.stringify({departments: [{id: '507f1f77bcf86cd799439012', name: 'Office', category: 'office', version: 0}], unmappedLabels: []}), {status: 200, headers});
+    }
+    if (path === '/api/v1/admin/users' || path === '/api/v1/admin/history' || path === '/api/v1/admin/profiles' || path === '/api/v1/permissions/catalog')
+      return new Response(JSON.stringify([]), {status: 200, headers});
+    if (path.startsWith('/api/v1/admin/access-templates/')) return new Response(JSON.stringify({grants: []}), {status: 200, headers});
+    return new Response(JSON.stringify([]), {status: 200, headers});
+  }));
+  render(<Provider store={store()}><App/></Provider>);
+  await waitFor(() => expect(screen.getByRole('cell', {name: 'Office'})).toBeTruthy());
+  fireEvent.change(screen.getByLabelText('Name'), {target: {value: 'Another Office'}});
+  fireEvent.change(screen.getByLabelText('Category'), {target: {value: 'office'}});
+  expect(screen.getByRole('alert').textContent).toContain('already assigned to Office');
+  expect((screen.getByRole('button', {name: 'Create Department'}) as HTMLButtonElement).disabled).toBe(true);
+  expect(createCalls).toBe(0);
+});
+
+it('creates a staff login linked to a new personal Profile and assigned Department', async () => {
+  const departmentId = '507f1f77bcf86cd799439012';
+  let requestBody: any;
+  vi.stubGlobal('fetch', vi.fn(async (request: Request) => {
+    const path = new URL(request.url).pathname;
+    const headers = {'Content-Type': 'application/json'};
+    if (path === '/api/v1/auth/me') return new Response(JSON.stringify({username: 'admin', role: 'admin', mode: 'standard', departmentIds: [], activeDepartmentId: null}), {status: 200, headers});
+    if (path === '/api/v1/auth/permissions') return new Response(JSON.stringify({visible: [], operable: []}), {status: 200, headers});
+    if (path === '/api/v1/admin/departments') return new Response(JSON.stringify({departments: [{id: departmentId, name: 'Office', category: 'office'}], unmappedLabels: []}), {status: 200, headers});
+    if (path === '/api/v1/admin/users' && request.method === 'POST') {
+      requestBody = await request.json();
+      return new Response(JSON.stringify({id: '507f1f77bcf86cd799439013', username: 'staff-user', profileId: '507f1f77bcf86cd799439014'}), {status: 201, headers});
+    }
+    if (path === '/api/v1/admin/users' || path === '/api/v1/admin/history' || path === '/api/v1/admin/profiles' || path === '/api/v1/permissions/catalog')
+      return new Response(JSON.stringify([]), {status: 200, headers});
+    if (path.startsWith('/api/v1/admin/access-templates/')) return new Response(JSON.stringify({grants: []}), {status: 200, headers});
+    return new Response(JSON.stringify({code: 'NOT_FOUND'}), {status: 404, headers});
+  }));
+  render(<Provider store={store()}><App/></Provider>);
+  await waitFor(() => expect(screen.getByRole('button', {name: 'Create staff account'})).toBeTruthy());
+  fireEvent.change(screen.getByLabelText('Username'), {target: {value: 'staff-user'}});
+  fireEvent.change(screen.getByLabelText('New password'), {target: {value: 'fixture-staff-password'}});
+  await waitFor(() => expect((screen.getByLabelText('Assigned Departments') as HTMLSelectElement).options.length).toBe(1));
+  const assigned = screen.getByLabelText('Assigned Departments') as HTMLSelectElement;
+  assigned.options[0].selected = true;
+  fireEvent.change(assigned);
+  fireEvent.change(screen.getByLabelText('Personal Profile'), {target: {value: 'new'}});
+  fireEvent.change(screen.getByLabelText('Profile name'), {target: {value: 'Staff Person'}});
+  fireEvent.change(screen.getByLabelText('Mobile'), {target: {value: '1234567890'}});
+  await waitFor(() => expect((screen.getByLabelText('Profile Department') as HTMLSelectElement).options.length).toBe(2));
+  fireEvent.change(screen.getByLabelText('Profile Department'), {target: {value: departmentId}});
+  fireEvent.click(screen.getByRole('button', {name: 'Create staff account'}));
+  await waitFor(() => expect(requestBody).toEqual({username: 'staff-user', password: 'fixture-staff-password', departmentIds: [departmentId],
+    profile: {kind: 'new', name: 'Staff Person', mobile: '1234567890', departmentId}}));
+  expect(screen.getByText('Account staff-user created. Configure its Department access below.')).toBeTruthy();
+});
+
+it('requires a Department choice for a multi-Department staff login', async () => {
+  const departmentIds = ['507f1f77bcf86cd799439012', '507f1f77bcf86cd799439013'];
+  let selectedId: string | undefined;
+  vi.stubGlobal('fetch', vi.fn(async (request: Request) => {
+    const path = new URL(request.url).pathname;
+    const headers = {'Content-Type': 'application/json'};
+    if (path === '/api/v1/auth/me') return new Response(JSON.stringify({username: 'staff-user', role: 'staff', mode: 'standard', departmentIds,
+      activeDepartmentId: selectedId ?? null}), {status: 200, headers});
+    if (path === '/api/v1/departments') return new Response(JSON.stringify(departmentIds.map((id, index) => ({id, name: index ? 'Cashier' : 'Office', category: index ? 'cashier' : 'office'}))), {status: 200, headers});
+    if (path === '/api/v1/auth/active-department') {selectedId = (await request.json()).departmentId; return new Response(JSON.stringify({activeDepartmentId: selectedId}), {status: 200, headers});}
+    if (path === '/api/v1/auth/permissions') return new Response(JSON.stringify({activeDepartmentId: selectedId, category: 'office', visible: ['overview'], operable: []}), {status: 200, headers});
+    if (path === '/api/v1/profiles/count') return new Response(JSON.stringify({count: 0}), {status: 200, headers});
+    return new Response(JSON.stringify([]), {status: 200, headers});
+  }));
+  render(<Provider store={store()}><App/></Provider>);
+  await waitFor(() => expect(screen.getByLabelText('Select Department')).toBeTruthy());
+  fireEvent.change(screen.getByLabelText('Select Department'), {target: {value: departmentIds[0]}});
+  fireEvent.click(screen.getByRole('button', {name: 'Open Department'}));
+  await waitFor(() => expect(selectedId).toBe(departmentIds[0]));
+  await waitFor(() => expect(screen.getByRole('button', {name: 'Overview'})).toBeTruthy());
+});
+
 it.each([{isAdmin: true, expected: true}, {isAdmin: false, expected: false}])(
   'shows the administrative Non-Field Bill action only to an authorized Admin ($isAdmin)', async ({isAdmin, expected}) => {
     vi.stubGlobal('fetch', vi.fn(async (request: Request) => {
       const path = new URL(request.url).pathname;
       const data = path === '/api/v1/auth/me'
-        ? {id: '507f1f77bcf86cd799439011', username: 'fixture@example.org', role: isAdmin ? 'admin' : 'staff', mode: 'standard', departmentIds: [], activeDepartmentId: null}
+        ? {id: '507f1f77bcf86cd799439011', username: 'fixture@example.org', role: isAdmin ? 'admin' : 'staff', mode: 'standard', departmentIds: ['507f1f77bcf86cd799439012'], activeDepartmentId: '507f1f77bcf86cd799439012'}
+        : path === '/api/v1/departments'
+          ? [{id: '507f1f77bcf86cd799439012', name: 'Fixture Department', category: 'other'}]
         : path === '/api/v1/auth/permissions'
           ? {activeDepartmentId: null, profileId: null, category: 'other', isAdmin, restrictedProfileOnly: false,
               visible: ['transactions.bills'], operable: ['transactions.bills']}

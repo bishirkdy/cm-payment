@@ -1,5 +1,7 @@
 import {useEffect, useMemo, useRef, useState, type FormEvent} from 'react';
+import {useDispatch} from 'react-redux';
 import {errorMessage} from '../utils/errors';
+import {resultNotification, showNotification} from '../notifications';
 import {todayIso} from '../utils/dates';
 import {ProfileSalaryFinance} from './Part04';
 import {PeriodEditor} from './Part03';
@@ -80,11 +82,13 @@ function CalendarSection({data}: {data: CalendarData}) {
 }
 
 function AttendanceSection({data, profileId, capabilities}: {data: AttendanceData; profileId: string; capabilities: string[]}) {
+  const dispatch = useDispatch();
   const [exportAttendance, {isLoading}] = useAttendanceExportMutation();
   const [message, setMessage] = useState('');
   async function handle(format: 'print' | 'download' | 'share') {
-    try {setMessage(await performExport(await exportAttendance({profileId, format}).unwrap(), format));}
-    catch (reason) {setMessage(errorMessage(reason));}
+    try {const result = await performExport(await exportAttendance({profileId, format}).unwrap(), format); setMessage(result); dispatch(resultNotification(result));}
+    catch (reason) {const message = errorMessage(reason); setMessage(message);
+      if (!(reason && typeof reason === 'object' && 'status' in reason)) dispatch(showNotification('error', reason instanceof Error ? reason.message : message));}
   }
   return <>{(['print', 'download', 'share'] as const).some(format => capabilities.includes(`contacts.profile.attendance.${format}`)) &&
     <ExportButtons capabilities={capabilities} prefix="contacts.profile.attendance" onExport={handle}/>}
@@ -116,12 +120,14 @@ function Part02Section({section, profileId, capabilities, canOperatePeriods}: {s
 }
 
 function BoxHistoryPanel({profileId, capabilities}: {profileId: string; capabilities: string[]}) {
+  const dispatch = useDispatch();
   const {data, isLoading, error} = useBoxHistoryQuery(profileId);
   const [runExport] = useBoxHistoryExportMutation();
   const [message, setMessage] = useState('');
   async function handle(format: 'print' | 'download' | 'share') {
-    try {setMessage(await performExport(await runExport({profileId, format}).unwrap(), format));}
-    catch (reason) {setMessage(errorMessage(reason));}
+    try {const result = await performExport(await runExport({profileId, format}).unwrap(), format); setMessage(result); dispatch(resultNotification(result));}
+    catch (reason) {const message = errorMessage(reason); setMessage(message);
+      if (!(reason && typeof reason === 'object' && 'status' in reason)) dispatch(showNotification('error', reason instanceof Error ? reason.message : message));}
   }
   return <section className="prof-subcontent-box"><div className="prof-sub-toolbar"><strong>Box History</strong></div>
     <ExportButtons capabilities={capabilities} prefix="inventory.boxes.history" onExport={handle}/>
@@ -132,6 +138,7 @@ function BoxHistoryPanel({profileId, capabilities}: {profileId: string; capabili
 }
 
 function CollectionPanel({profileId, capabilities, kind}: {profileId: string; capabilities: string[]; kind: 'tracking' | 'byOthers'}) {
+  const dispatch = useDispatch();
   const [from, setFrom] = useState(''); const [to, setTo] = useState('');
   const [applied, setApplied] = useState({from: '', to: ''});
   const {data, isLoading, error} = useCollectionsQuery({kind, profileId, from: applied.from || undefined, to: applied.to || undefined});
@@ -139,8 +146,10 @@ function CollectionPanel({profileId, capabilities, kind}: {profileId: string; ca
   const [message, setMessage] = useState('');
   const prefix = kind === 'tracking' ? 'inventory.boxes.collectionTracking' : 'inventory.boxes.collectedByOthers';
   async function handle(format: 'print' | 'download' | 'share') {
-    try {setMessage(await performExport(await runExport({kind, profileId, format, from: applied.from || undefined, to: applied.to || undefined}).unwrap(), format));}
-    catch (reason) {setMessage(errorMessage(reason));}
+    try {const result = await performExport(await runExport({kind, profileId, format, from: applied.from || undefined, to: applied.to || undefined}).unwrap(), format);
+      setMessage(result); dispatch(resultNotification(result));}
+    catch (reason) {const message = errorMessage(reason); setMessage(message);
+      if (!(reason && typeof reason === 'object' && 'status' in reason)) dispatch(showNotification('error', reason instanceof Error ? reason.message : message));}
   }
   const trackingRows = kind === 'tracking' ? (data?.rows ?? []) as CollectionTrackingRow[] : [];
   const otherRows = kind === 'byOthers' ? (data?.rows ?? []) as CollectedByOthersRow[] : [];

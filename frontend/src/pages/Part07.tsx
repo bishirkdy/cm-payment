@@ -1,4 +1,6 @@
 import {useRef, useState} from 'react';
+import {useDispatch} from 'react-redux';
+import {resultNotification, showNotification} from '../notifications';
 import {PDFDocument} from 'pdf-lib';
 import {useCreateDigitalCustomerMutation, useCreateDigitalPurposeMutation, useCreateDigitalReceiptMutation,
   useDigitalBooksQuery, useDigitalCollectionsQuery, useDigitalCustomersQuery, useDigitalHandoverQuery, useDigitalHomeQuery,
@@ -76,9 +78,11 @@ async function receiptAction(receipt: Receipt, action: 'Print' | 'Download' | 'S
 }
 
 function ReceiptActions({receipt}: {receipt: Receipt}) {
+  const dispatch = useDispatch();
   const [message, setMessage] = useState('');
   return <span>{(['Print', 'Download', 'Share'] as const).map(action => <button type="button" key={action} onClick={() =>
-    void receiptAction(receipt, action).then(setMessage).catch(reason => setMessage(errorMessage(reason)))}>{action}</button>)}
+    void receiptAction(receipt, action).then(result => {setMessage(result); dispatch(resultNotification(result));})
+      .catch(reason => {const result = errorMessage(reason); setMessage(result); dispatch(showNotification('error', result));})}>{action}</button>)}
     {message && <span role="status">{message}</span>}</span>;
 }
 

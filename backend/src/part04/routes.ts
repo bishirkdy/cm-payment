@@ -1,7 +1,7 @@
 import {Router, type Request} from 'express';
 import {Types} from 'mongoose';
 import {z} from 'zod';
-import {adminOnly, authenticate, isLegacyReadOnly} from '../auth.js';
+import {adminOnly, authenticate, isLegacyReadOnly, actorId } from '../auth.js';
 import {Bill, PermissionLetter} from '../models.js';
 import {validIsoDate} from '../domain/dates.js';
 import {FinanceError} from '../domain/finance.js';
@@ -108,7 +108,7 @@ part04Routes.put('/profiles/:profileId/finance-config', authenticate, async (req
       throw fail(403, 'FORBIDDEN', `${check.label} configuration is not permitted for this Profile.`);
     }
   }
-  const result = await updateFinanceConfig(profile, input, res.locals.user._id);
+  const result = await updateFinanceConfig(profile, input, actorId(res.locals.user));
   res.json(result);
 });
 
@@ -134,7 +134,7 @@ part04Routes.put('/finance/thresholds', authenticate, adminOnly, async (req, res
   const input = thresholdInput.parse(req.body);
   const policy = await policyFor(res.locals.user);
   if (!policy.can('transactions.bills', 'operate')) throw fail(403, 'FORBIDDEN', 'Admin category threshold configuration authority is required.');
-  res.json(await updateThresholds(input, res.locals.user._id));
+  res.json(await updateThresholds(input, actorId(res.locals.user)));
 });
 
 part04Routes.get('/profiles/:profileId/finance-workbench', authenticate, async (req, res) => {
@@ -190,7 +190,7 @@ part04Routes.put('/field-bills/:billId/draft', authenticate, async (req, res) =>
   const policy = await policyFor(res.locals.user);
   if (!await canOperateFinance(policy, res.locals.user, profile)) throw fail(403, 'FORBIDDEN', 'Field Bill Draft save is not permitted for this Profile.');
   const calculated = await calculateBillForProfile(profile, bill, options);
-  const financial = await saveFieldBillDraft(profile, bill, operationId, calculated.calculation, calculated.input, res.locals.user._id);
+  const financial = await saveFieldBillDraft(profile, bill, operationId, calculated.calculation, calculated.input, actorId(res.locals.user));
   res.json({financial});
 });
 
@@ -203,7 +203,7 @@ part04Routes.post('/field-bills/:billId/complete', authenticate, async (req, res
   const policy = await policyFor(res.locals.user);
   if (!await canOperateFinance(policy, res.locals.user, profile)) throw fail(403, 'FORBIDDEN', 'Field Bill completion is not permitted for this Profile.');
   const calculated = await calculateBillForProfile(profile, bill, options);
-  const result = await completeFieldBill(profile, bill, operationId, calculated.calculation, calculated.input, res.locals.user._id);
+  const result = await completeFieldBill(profile, bill, operationId, calculated.calculation, calculated.input, actorId(res.locals.user));
   res.status(result.created ? 201 : 200).json({financial: result.financial, created: result.created});
 });
 
@@ -216,7 +216,7 @@ part04Routes.post('/field-bills/:billId/revise', authenticate, adminOnly, async 
   const policy = await policyFor(res.locals.user);
   if (!await canOperateFinance(policy, res.locals.user, profile)) throw fail(403, 'FORBIDDEN', 'Admin Field Bill date revision authority is required.');
   const revisedBillDate = classifyBillDateValid(billDate);
-  const result = await reviseFieldBillDate(profile, bill, operationId, revisedBillDate, res.locals.user._id, options);
+  const result = await reviseFieldBillDate(profile, bill, operationId, revisedBillDate, actorId(res.locals.user), options);
   res.json({financial: result.financial, changed: result.changed});
 });
 
@@ -240,7 +240,7 @@ part04Routes.post('/profiles/:profileId/permission-letters', authenticate, async
   const profile = await currentProfile(req, z.string().max(120).parse(req.params.profileId));
   const policy = await policyFor(res.locals.user);
   if (!await canOperateFinance(policy, res.locals.user, profile)) throw fail(403, 'FORBIDDEN', 'Permission Letter attachment is not permitted for this Profile.');
-  const result = await attachPermissionLetter(profile, input, res.locals.user._id);
+  const result = await attachPermissionLetter(profile, input, actorId(res.locals.user));
   res.status(result.created ? 201 : 200).json({permissionLetter: result.letter, created: result.created});
 });
 
@@ -268,7 +268,7 @@ part04Routes.post('/permission-letters/:letterId/done', authenticate, async (req
   if (!profile) throw fail(404, 'NOT_FOUND', 'Profile not found.');
   const policy = await policyFor(res.locals.user);
   if (!await canOperateFinance(policy, res.locals.user, profile)) throw fail(403, 'FORBIDDEN', 'Permission Letter Done confirmation is not permitted for this Profile.');
-  const result = await donePermissionLetter(letterId, res.locals.user._id);
+  const result = await donePermissionLetter(letterId, actorId(res.locals.user));
   res.json({permissionLetter: result.letter, changed: result.changed});
 });
 

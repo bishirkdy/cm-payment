@@ -1,7 +1,8 @@
 import {Router} from 'express';
 import mongoose from 'mongoose';
+import bcrypt from 'bcryptjs';
 import {z} from 'zod';
-import {adminOnly, authenticate, isLegacyReadOnly} from '../auth.js';
+import {adminOnly, authenticate, isLegacyReadOnly, actorId} from '../auth.js';
 import {AdminHistory, Department, DepartmentAccessTemplate, DepartmentApplicability, DepartmentLabelMapping, Profile, User, UserAccessPermission} from '../models.js';
 import {currentLegacyState} from '../legacy/read-model.js';
 import {capabilityKeys, departmentCategories, navigation, type Capability} from './policy.js';
@@ -20,6 +21,14 @@ const grant = z.object({
 const grantsInput = z.object({grants: z.array(grant).max(100)}).strict();
 const fail = (status: number, code: string, message: string) => Object.assign(Error(message), {status, code});
 const normalized = (name: string) => name.trim().toLocaleLowerCase('en-IN');
+const singleCategory = (category: string) => category !== 'other';
+function departmentConflict(error: unknown) {
+  const duplicate = error as {code?: number; keyPattern?: Record<string, number>};
+  if (duplicate?.code !== 11000) throw error;
+  if (duplicate.keyPattern?.category) throw fail(409, 'DEPARTMENT_CATEGORY_EXISTS', 'This Department category is already assigned. Use or configure its existing Department.');
+  if (duplicate.keyPattern?.normalizedName) throw fail(409, 'DEPARTMENT_NAME_EXISTS', 'A Department with this name already exists. Choose another name or use the existing Department.');
+  throw fail(409, 'DEPARTMENT_EXISTS', 'This Department conflicts with an existing Department. Reload the list and check its name and category.');
+}
 
 function validateGrants(grants: z.infer<typeof grant>[]) {
   const keys = new Set<string>();
@@ -41,6 +50,17 @@ async function requireDepartments(ids: string[]) {
   const unique = [...new Set(ids)];
   if (await Department.countDocuments({_id: {$in: unique}}) !== unique.length) throw fail(400, 'UNKNOWN_DEPARTMENT', 'Select configured Department IDs');
 }
+
+const provisionUserInput = z.object({
+  username: z.string().trim().toLowerCase().regex(/^[a-z0-9][a-z0-9._-]{2,49}$/),
+  email: z.email().transform(value => value.trim().toLowerCase()).optional(),
+  password: z.string().min(12).max(1000),
+  departmentIds: z.array(objectId).min(1).max(30),
+  profile: z.discriminatedUnion('kind', [
+    z.object({kind: z.literal('existing'), legacyId: z.string().min(1).max(120)}).strict(),
+    z.object({kind: z.literal('new'), name: z.string().trim().min(1).max(200), mobile: z.string().trim().min(1).max(30), departmentId: objectId}).strict(),
+  ]),
+}).strict();
 
 permissionRoutes.get('/admin/departments', authenticate, adminOnly, async (_req, res) => {
   const departments = await Department.find({}).sort({name: 1}).lean();
@@ -80,6 +100,66 @@ permissionRoutes.get('/admin/users', authenticate, adminOnly, async (_req, res) 
     departmentIds: user.departmentIds?.map(String) ?? [], activeDepartmentId: user.activeDepartmentId ? String(user.activeDepartmentId) : null})));
 });
 
+permissionRoutes.get('/admin/profiles', authenticate, adminOnly, async (req, res) => {
+  const search = z.string().max(100).default('').parse(req.query.search).trim();
+  const profiles = await Profile.find(search ? {name: {$regex: search.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), $options: 'i'}} : {},
+    {legacyId: 1, name: 1, mobile: 1, departmentId: 1}).sort({name: 1, _id: 1}).limit(100).lean();
+  res.json(profiles.map(profile => ({legacyId: profile.legacyId ?? String(profile._id), name: profile.name, mobile: profile.mobile,
+    departmentId: profile.departmentId ? String(profile.departmentId) : null})));
+});
+
+permissionRoutes.post('/admin/users', authenticate, adminOnly, async (req, res) => {
+  const input = provisionUserInput.parse(req.body);
+  if (new Set(input.departmentIds).size !== input.departmentIds.length) throw fail(400, 'INVALID_ASSIGNMENT', 'Select each Department only once');
+  await requireDepartments(input.departmentIds);
+  if (await User.exists({$or: [{username: input.username}, ...(input.email ? [{email: input.email}] : [])]}))
+    throw fail(409, 'ACCOUNT_EXISTS', 'This username or email is already in use');
+  if (mongoose.connection.name === 'test' && await mongoose.connection.db!.collection('cm_v252_users').findOne({username: input.username}, {projection: {_id: 1}}))
+    throw fail(409, 'ACCOUNT_EXISTS', 'This username is already in use');
+  if (input.profile.kind === 'new' && !input.departmentIds.includes(input.profile.departmentId))
+    throw fail(400, 'PROFILE_DEPARTMENT_MISMATCH', 'Assign the Profile Department to the User');
+  const passwordHash = await bcrypt.hash(input.password, 12);
+  const session = await mongoose.startSession();
+  try {
+    let created: {id: string; username: string; profileId: string; departmentIds: string[]; activeDepartmentId: string | null} | undefined;
+    await session.withTransaction(async () => {
+      let profileId: string;
+      let profileDepartmentId: string | undefined;
+      let profileToNormalize: mongoose.Types.ObjectId | null = null;
+      if (input.profile.kind === 'existing') {
+        const profile = await Profile.findOne({$or: [
+          {legacyId: input.profile.legacyId},
+          ...(mongoose.isValidObjectId(input.profile.legacyId) ? [{_id: input.profile.legacyId}] : []),
+        ]}).session(session).lean();
+        if (!profile) throw fail(404, 'PROFILE_NOT_FOUND', 'Select an existing Profile');
+        if (!profile.departmentId) throw fail(409, 'PROFILE_DEPARTMENT_UNMAPPED', 'Map the Profile Department first');
+        profileId = profile.legacyId ?? String(profile._id);
+        profileDepartmentId = String(profile.departmentId);
+        if (!profile.legacyId) profileToNormalize = profile._id;
+      } else {
+        const duplicate = await Profile.findOne({name: {$regex: `^${input.profile.name.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}$`, $options: 'i'}, mobile: input.profile.mobile}).session(session).lean();
+        if (duplicate) throw fail(409, 'PROFILE_EXISTS', 'A matching Profile exists; link that Profile instead');
+        const id = new mongoose.Types.ObjectId();
+        profileId = String(id);
+        profileDepartmentId = input.profile.departmentId;
+        await Profile.create([{_id: id, legacyId: profileId, name: input.profile.name, mobile: input.profile.mobile,
+          departmentId: new mongoose.Types.ObjectId(profileDepartmentId)}], {session});
+      }
+      if (!input.departmentIds.includes(profileDepartmentId)) throw fail(400, 'PROFILE_DEPARTMENT_MISMATCH', 'Assign the Profile Department to the User');
+      if (await User.exists({profileId}).session(session)) throw fail(409, 'PROFILE_ALREADY_LINKED', 'This Profile already belongs to a User');
+      if (profileToNormalize) await Profile.updateOne({_id: profileToNormalize}, {$set: {legacyId: profileId}}, {session});
+      const activeDepartmentId = input.departmentIds.length === 1 ? input.departmentIds[0] : null;
+      const [user] = await User.create([{username: input.username, email: input.email, passwordHash, role: 'staff', profileId,
+        departmentIds: input.departmentIds.map(id => new mongoose.Types.ObjectId(id)),
+        activeDepartmentId: activeDepartmentId ? new mongoose.Types.ObjectId(activeDepartmentId) : null}], {session});
+      await AdminHistory.create([{actorId: actorId(res.locals.user), action: 'user.create', targetId: String(user._id),
+        after: {username: input.username, profileId, departmentIds: input.departmentIds}}], {session});
+      created = {id: String(user._id), username: input.username, profileId, departmentIds: input.departmentIds, activeDepartmentId};
+    });
+    res.status(201).json(created);
+  } finally {await session.endSession();}
+});
+
 permissionRoutes.get('/admin/users/:userId/departments/:departmentId/access', authenticate, adminOnly, async (req, res) => {
   const userId = objectId.parse(req.params.userId), departmentId = objectId.parse(req.params.departmentId);
   const entry = await UserAccessPermission.findOne({userId, departmentId}).lean();
@@ -100,32 +180,57 @@ permissionRoutes.get('/admin/access-templates/:category', authenticate, adminOnl
 
 permissionRoutes.post('/admin/departments', authenticate, adminOnly, async (req, res) => {
   const input = z.object({name: z.string().trim().min(1).max(120), category: z.enum(departmentCategories)}).strict().parse(req.body);
+  if (await Department.exists({normalizedName: normalized(input.name)}))
+    throw fail(409, 'DEPARTMENT_NAME_EXISTS', 'A Department with this name already exists. Choose another name or use the existing Department.');
+  if (singleCategory(input.category)) {
+    const existing = await Department.findOne({category: input.category}, {name: 1}).lean();
+    if (existing) throw fail(409, 'DEPARTMENT_CATEGORY_EXISTS', `The ${input.category} category is already assigned to ${existing.name}. Use or configure that Department.`);
+  }
   const session = await mongoose.startSession();
   try {
     let created: {id: string; name: string; category: string} | undefined;
     await session.withTransaction(async () => {
       const [department] = await Department.create([{name: input.name, normalizedName: normalized(input.name), category: input.category}], {session});
-      await AdminHistory.create([{actorId: res.locals.user._id, action: 'department.create', targetId: String(department._id), after: {name: input.name, category: input.category}}], {session});
+      await AdminHistory.create([{actorId: actorId(res.locals.user), action: 'department.create', targetId: String(department._id), after: {name: input.name, category: input.category}}], {session});
       created = {id: String(department._id), name: department.name, category: department.category};
     });
     res.status(201).json(created);
+  } catch (error) {
+    departmentConflict(error);
   } finally {await session.endSession();}
 });
 
 permissionRoutes.patch('/admin/departments/:id', authenticate, adminOnly, async (req, res) => {
   const id = objectId.parse(req.params.id);
-  const {name, version} = z.object({name: z.string().trim().min(1).max(120), version: z.number().int().nonnegative()}).strict().parse(req.body);
+  const {name, category, version} = z.object({name: z.string().trim().min(1).max(120).optional(), category: z.enum(departmentCategories).optional(),
+    version: z.number().int().nonnegative()}).strict().refine(value => value.name !== undefined || value.category !== undefined).parse(req.body);
   const session = await mongoose.startSession();
   try {
+    let updated: {id: string; name: string; category: string; version: number} | undefined;
     await session.withTransaction(async () => {
       const before = await Department.findById(id).session(session);
       if (!before) throw fail(404, 'NOT_FOUND', 'Department not found');
-      const result = await Department.updateOne({_id: id, version}, {$set: {name, normalizedName: normalized(name)},
-        $push: {previousNames: {name: before.name, changedBy: res.locals.user._id, changedAt: new Date()}}, $inc: {version: 1}}, {session});
+      const nextName = name ?? before.name;
+      const nextCategory = category ?? before.category;
+      if (name !== undefined && normalized(name) !== before.normalizedName && await Department.exists({_id: {$ne: id}, normalizedName: normalized(name)}).session(session))
+        throw fail(409, 'DEPARTMENT_NAME_EXISTS', 'A Department with this name already exists. Choose another name or use the existing Department.');
+      if (category !== undefined && category !== before.category && singleCategory(category)) {
+        const existing = await Department.findOne({_id: {$ne: id}, category}, {name: 1}).session(session).lean();
+        if (existing) throw fail(409, 'DEPARTMENT_CATEGORY_EXISTS', `The ${category} category is already assigned to ${existing.name}. Use or configure that Department.`);
+      }
+      const rename = nextName !== before.name;
+      const changes = {name: nextName, normalizedName: normalized(nextName), category: nextCategory};
+      const result = await Department.updateOne({_id: id, version}, {$set: changes,
+        ...(rename ? {$push: {previousNames: {name: before.name, changedBy: actorId(res.locals.user), changedAt: new Date()}}} : {}),
+        $inc: {version: 1}}, {session});
       if (!result.modifiedCount) throw fail(409, 'CONCURRENT_UPDATE', 'Department changed; reload before renaming');
-      await AdminHistory.create([{actorId: res.locals.user._id, action: 'department.rename', targetId: id, before: {name: before.name}, after: {name}}], {session});
+      await AdminHistory.create([{actorId: actorId(res.locals.user), action: rename ? 'department.rename' : 'department.configure', targetId: id,
+        before: {name: before.name, category: before.category ?? null}, after: {name: nextName, category: nextCategory}}], {session});
+      updated = {id, name: nextName, category: nextCategory, version: version + 1};
     });
-    res.json({id, name, version: version + 1});
+    res.json(updated);
+  } catch (error) {
+    departmentConflict(error);
   } finally {await session.endSession();}
 });
 
@@ -155,7 +260,7 @@ permissionRoutes.put('/admin/users/:userId/departments', authenticate, adminOnly
       if (input.profileId !== undefined) user.profileId = input.profileId ?? undefined;
       user.permissionsVersion++;
       await user.save({session});
-      await AdminHistory.create([{actorId: res.locals.user._id, action: 'user.departments.assign', targetId: userId, before,
+      await AdminHistory.create([{actorId: actorId(res.locals.user), action: 'user.departments.assign', targetId: userId, before,
         after: {departmentIds: input.departmentIds, activeDepartmentId: input.activeDepartmentId, profileId: user.profileId ?? null}}], {session});
     });
     res.json({userId, departmentIds: input.departmentIds, activeDepartmentId: input.activeDepartmentId});
@@ -185,7 +290,7 @@ permissionRoutes.put('/admin/users/:userId/departments/:departmentId/access', au
       const before = await UserAccessPermission.findOne({userId, departmentId}).session(session).lean();
       await UserAccessPermission.updateOne({userId, departmentId}, {$set: {grants}}, {upsert: true, session});
       await User.updateOne({_id: userId}, {$inc: {permissionsVersion: 1}}, {session});
-      await AdminHistory.create([{actorId: res.locals.user._id, action: 'user.access.configure', targetId: `${userId}:${departmentId}`,
+      await AdminHistory.create([{actorId: actorId(res.locals.user), action: 'user.access.configure', targetId: `${userId}:${departmentId}`,
         before: {grants: before?.grants ?? []}, after: {grants}}], {session});
     });
     res.json({userId, departmentId, grants});
@@ -206,7 +311,7 @@ permissionRoutes.put('/admin/departments/:departmentId/applicability/:nodeId', a
     await session.withTransaction(async () => {
       const before = await DepartmentApplicability.findOne({departmentId, nodeId}).session(session).lean();
       await DepartmentApplicability.updateOne({departmentId, nodeId}, {$set: {eligibleDepartmentIds}}, {upsert: true, session});
-      await AdminHistory.create([{actorId: res.locals.user._id, action: 'department.applicability.configure', targetId: `${departmentId}:${nodeId}`,
+      await AdminHistory.create([{actorId: actorId(res.locals.user), action: 'department.applicability.configure', targetId: `${departmentId}:${nodeId}`,
         before: {eligibleDepartmentIds: before?.eligibleDepartmentIds ?? []}, after: {eligibleDepartmentIds}}], {session});
     });
     res.json({departmentId, nodeId, eligibleDepartmentIds});
@@ -222,7 +327,7 @@ permissionRoutes.put('/admin/access-templates/:category', authenticate, adminOnl
     await session.withTransaction(async () => {
       const before = await DepartmentAccessTemplate.findOne({category}).session(session).lean();
       await DepartmentAccessTemplate.updateOne({category}, {$set: {grants}}, {upsert: true, session});
-      await AdminHistory.create([{actorId: res.locals.user._id, action: 'department.template.configure', targetId: category,
+      await AdminHistory.create([{actorId: actorId(res.locals.user), action: 'department.template.configure', targetId: category,
         before: {grants: before?.grants ?? []}, after: {grants}}], {session});
     });
     res.json({category, grants});

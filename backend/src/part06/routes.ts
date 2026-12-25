@@ -1,6 +1,6 @@
 import {Router} from 'express';
 import {z} from 'zod';
-import {authenticate, isLegacyReadOnly} from '../auth.js';
+import {authenticate, isLegacyReadOnly, actorId } from '../auth.js';
 import {policyFor} from '../permissions/service.js';
 import {profileRecord, resolveProfile, type LeanDoc} from '../part02/views.js';
 import {assertNonFieldProfile, createNonFieldBill, deleteDraft, eligibleOfficeProfiles, nonFieldWorkbench, returnNonCollected, saveNonFieldDraft} from '../domain/nonFieldBills.js';
@@ -47,7 +47,7 @@ part06Routes.post('/non-field-bills/drafts', authenticate, async (req, res) => {
   const profile = await currentProfile(input.profileId);
   const policy = await policyFor(res.locals.user);
   if (!policy.isAdmin || !policy.can('transactions.bills', 'operate', profileRecord(profile))) throw fail(403, 'FORBIDDEN', 'Non-Field Bill operation is reserved for authorized Admin users.');
-  const result = await saveNonFieldDraft(profile, input, res.locals.user._id);
+  const result = await saveNonFieldDraft(profile, input, actorId(res.locals.user));
   res.status(result.created ? 201 : 200).json(result);
 });
 
@@ -67,7 +67,7 @@ part06Routes.post('/non-field-bills', authenticate, async (req, res) => {
   const profile = await currentProfile(input.profileId);
   const policy = await policyFor(res.locals.user);
   if (!policy.isAdmin || !policy.can('transactions.bills', 'operate', profileRecord(profile))) throw fail(403, 'FORBIDDEN', 'Non-Field Bill operation is reserved for authorized Admin users.');
-  const result = await createNonFieldBill(profile, input, res.locals.user._id);
+  const result = await createNonFieldBill(profile, input, actorId(res.locals.user));
   res.status(result.created ? 201 : 200).json(result);
 });
 
@@ -78,5 +78,5 @@ part06Routes.post('/non-field-bills/return-non-collected', authenticate, async (
   const policy = await policyFor(res.locals.user);
   if (!policy.isAdmin || !policy.can('transactions.bills', 'operate', profileRecord(profile))) throw fail(403, 'FORBIDDEN', 'Non-Field Bill operation is reserved for authorized Admin users.');
   await assertNonFieldProfile(profile);
-  res.json(await returnNonCollected(profile, input, res.locals.user._id));
+  res.json(await returnNonCollected(profile, input, actorId(res.locals.user)));
 });

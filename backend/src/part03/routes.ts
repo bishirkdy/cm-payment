@@ -1,7 +1,7 @@
 import {Router, type Request} from 'express';
 import mongoose, {Types} from 'mongoose';
 import {z} from 'zod';
-import {adminOnly, authenticate, isLegacyReadOnly} from '../auth.js';
+import {adminOnly, authenticate, isLegacyReadOnly, actorId } from '../auth.js';
 import {Bill, Book, BookIssue, BookReturn, PermissionLetter, Profile, ProfilePeriodConfig, UrgentIssueAuthorization} from '../models.js';
 import {todayIso, validIsoDate} from '../domain/dates.js';
 import {
@@ -224,7 +224,7 @@ part03Routes.post('/book-issues', authenticate, async (req, res) => {
   const department = await validateIssueProfile(profile, {adminOnlyOffice: true, actorIsAdmin: policy.isAdmin === true});
   if ((department?.category === 'office' || department?.category === 'other') && !policy.isAdmin) throw fail(403, 'FORBIDDEN', 'Only an authorized Admin may issue physical books to this Profile.');
   const result = await issueBooksInTransaction({operationId: input.operationId, profile, issueDate: input.issueDate, books: input.books,
-    issueKind: 'Normal', operatorId: res.locals.user._id, actorIsAdmin: policy.isAdmin === true});
+    issueKind: 'Normal', operatorId: actorId(res.locals.user), actorIsAdmin: policy.isAdmin === true});
   res.status(result.created ? 201 : 200).json({issue: serializeIssue(result.issue)});
 });
 
@@ -243,7 +243,7 @@ part03Routes.post('/book-issues/urgent/authorize', authenticate, adminOnly, asyn
     authorizedBy: String(existing.authorizedBy), usedAt: existing.usedAt ?? null, usedByIssueId: existing.usedByIssueId ? String(existing.usedByIssueId) : null}, existing: true}); return; }
   try {
     const [created] = await UrgentIssueAuthorization.create([{profileLegacyId: profile.legacyId, profileId: profile._id, date,
-      authorizedAt: new Date(), authorizedBy: res.locals.user._id}]);
+      authorizedAt: new Date(), authorizedBy: actorId(res.locals.user)}]);
     res.status(201).json({authorization: {id: String(created._id), profileId: input.profileId, date, authorizedAt: created.authorizedAt,
       authorizedBy: String(created.authorizedBy), usedAt: null, usedByIssueId: null}, existing: false});
   } catch (error) {
@@ -280,7 +280,7 @@ part03Routes.post('/book-issues/urgent', authenticate, adminOnly, async (req, re
   const auth = await UrgentIssueAuthorization.findOne({profileLegacyId: profile.legacyId, date, usedAt: null}).lean() as LeanDoc | null;
   if (!auth) throw fail(409, 'URGENT_NOT_AUTHORIZED', 'Authorize Urgent Issue for this Profile today before issuing books.');
   const result = await issueBooksInTransaction({operationId: input.operationId, profile, issueDate: input.issueDate, books: input.books,
-    issueKind: 'Urgent', urgentReason: input.urgentReason, operatorId: res.locals.user._id, actorIsAdmin: true, urgentAuthorization: auth});
+    issueKind: 'Urgent', urgentReason: input.urgentReason, operatorId: actorId(res.locals.user), actorIsAdmin: true, urgentAuthorization: auth});
   res.status(result.created ? 201 : 200).json({issue: serializeIssue(result.issue)});
 });
 
@@ -356,7 +356,7 @@ part03Routes.post('/book-returns', authenticate, async (req, res) => {
       const [entry] = await BookReturn.create([{legacyId: returnLegacyId, operationId: input.operationId,
         profileLegacyId: profile.legacyId, profileId: profile._id, issueId: issue._id, issueLegacyId: issue.legacyId,
         billId: bill._id, billLegacyId, status, date: input.date, completionDate,
-        items: snapshots, operatorId: res.locals.user._id, rawJson: JSON.stringify(returnRaw)}], {session});
+        items: snapshots, operatorId: actorId(res.locals.user), rawJson: JSON.stringify(returnRaw)}], {session});
       if (status === 'Completed') {
         for (const item of snapshots) {
           if (!item.bookLegacyId) continue;
@@ -386,7 +386,7 @@ part03Routes.post('/book-returns/:returnId/complete', authenticate, async (req, 
   requirePolicy(policy, 'inventory.bookIssues.return', profile, 'operate');
   const department = await validateIssueProfile(profile, {adminOnlyOffice: true, actorIsAdmin: policy.isAdmin === true});
   if (department?.category === 'office' || department?.category === 'other') throw fail(409, 'NON_FIELD_RETURN_REQUIRED', 'This Profile must use Non-Field Bill return processing.');
-  returnCompleteTransaction(input, preliminary, profile, res.locals.user._id).then(({entry, created}) => {
+  returnCompleteTransaction(input, preliminary, profile, actorId(res.locals.user)).then(({entry, created}) => {
     res.status(created ? 200 : 200).json({bookReturn: serializeReturn(entry), billId: entry.billId ? String(entry.billId) : null, completed: true});
   });
 });
@@ -467,7 +467,7 @@ part03Routes.put('/profiles/:profileId/periods', authenticate, async (req, res) 
         {$set: {periods, period: singular}, $inc: {version: 1}}, {session});
       if (!updated.matchedCount) throw fail(409, 'CONCURRENT_UPDATE', 'Profile changed during Period configuration. Reload and retry.');
       const [history] = await ProfilePeriodConfig.create([{profileLegacyId: current.legacyId ?? '', profileId: current._id,
-        periods, period: singular, previousPeriods, changedBy: res.locals.user._id}], {session});
+        periods, period: singular, previousPeriods, changedBy: actorId(res.locals.user)}], {session});
       const after = await Profile.findById(current._id).session(session).lean() as LeanDoc | null;
       result = {changed: true, profile: after!, historyId: String(history._id), previousPeriods};
     });

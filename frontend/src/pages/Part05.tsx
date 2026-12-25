@@ -1,4 +1,6 @@
 import {useEffect, useRef, useState, type FormEvent, type ReactNode} from 'react';
+import {useDispatch} from 'react-redux';
+import {resultNotification, showNotification} from '../notifications';
 import {
   useAddBoxCollectionMutation, useBoxCollectionsExportMutation, useBoxCollectionsListQuery, useBoxCustomerCollectionsQuery,
   useBoxCustomersQuery, useBoxExportMutation, useBoxHistoryExportMutation, useBoxHistoryQuery, useBoxOrdersQuery, useBoxProfilesQuery,
@@ -43,6 +45,7 @@ function Table({headers, rows}: {headers: string[]; rows: ReactNode[][]}) {
 }
 
 function ExportToolbar({permissions, prefix, run}: {permissions: Permissions; prefix: string; run: (format: Format) => Promise<ExportPayload>}) {
+  const dispatch = useDispatch();
   const [message, setMessage] = useState('');
   const [fileFormat, setFileFormat] = useState<'CSV' | 'PDF'>('CSV');
   const formats: Format[] = ['print', 'download', 'share'];
@@ -52,7 +55,9 @@ function ExportToolbar({permissions, prefix, run}: {permissions: Permissions; pr
     <button type="button" className="prof-new-btn" key={format} onClick={() => void run(format)
       .then(payload => format === 'download' && fileFormat === 'PDF'
         ? performExport(payload, 'print').then(result => result === 'Print preview opened.' ? 'Print preview opened. Save as PDF to download.' : result)
-        : performExport(payload, format)).then(setMessage).catch(reason => setMessage(errorMessage(reason)))}>
+        : performExport(payload, format)).then(result => {setMessage(result); dispatch(resultNotification(result));})
+        .catch(reason => {const message = errorMessage(reason); setMessage(message);
+          if (!(reason && typeof reason === 'object' && 'status' in reason)) dispatch(showNotification('error', reason instanceof Error ? reason.message : message));})}>
       {format[0].toUpperCase() + format.slice(1)}</button>)}{message && <span role="status">{message}</span>}</div>;
 }
 

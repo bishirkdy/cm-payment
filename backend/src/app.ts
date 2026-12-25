@@ -6,8 +6,8 @@ import {rateLimit} from 'express-rate-limit';
 import mongoose from 'mongoose';
 import {z, ZodError} from 'zod';
 import {readConfig} from './config.js';
-import {Session, Profile, Payment, CashPosition, PartnerLedgerEntry, Department} from './models.js';
-import {authenticate, checkLegacyUsernamePassword, checkPassword, cookieName, createLegacySession, isLegacyDb, isLegacyReadOnly, newToken, revokeLegacySession, sessionAge, tokenHash} from './auth.js';
+import {Session, User, Profile, Payment, CashPosition, PartnerLedgerEntry, Department} from './models.js';
+import {authenticate, checkLegacyUsernamePassword, checkPassword, cookieName, createLegacySession, isLegacyDb, isLegacyReadOnly, newToken, revokeLegacySession, sessionAge, tokenHash, actorId } from './auth.js';
 import {paymentAmounts, receiveSchema, validLegacyDate} from './domain/receive-payment.js';
 import {MoneyError} from './domain/money.js';
 import {normalizeProfiles, parseLegacySnapshot, STATE_KEY} from './migration/transform.js';
@@ -55,12 +55,19 @@ app.use('/api/v1', (req, res, next) => {
 const loginLimiter = rateLimit({windowMs: 15 * 60 * 1000, limit: 8, standardHeaders: 'draft-8', legacyHeaders: false});
 app.post('/api/v1/auth/login', loginLimiter, async (req, res) => {
   const {username, password} = z.object({username: z.string().min(1).max(100), password: z.string().min(1).max(1000)}).parse(req.body);
-  const user = isLegacyDb() && !username.includes('@')
-    ? await checkLegacyUsernamePassword(username, password)
-    : await checkPassword(username, password);
+  const legacyUser = isLegacyDb() && !username.includes('@') ? await checkLegacyUsernamePassword(username, password) : null;
+  const standardUser = legacyUser ? null : await checkPassword(username, password);
+  const user = legacyUser ?? standardUser;
   if (!user) { res.status(401).json({code: 'INVALID_CREDENTIALS'}); return; }
+  if (standardUser && !isLegacyReadOnly() && String(standardUser.role).toLowerCase() !== 'admin') {
+    const ids = (standardUser.departmentIds ?? []).map(String);
+    const available = await Department.find({_id: {$in: ids}}, {_id: 1}).lean();
+    const activeDepartmentId = available.length === 1 ? available[0]._id : null;
+    await User.updateOne({_id: standardUser._id}, {$set: {activeDepartmentId}});
+    standardUser.activeDepartmentId = activeDepartmentId;
+  }
   const token = newToken();
-  if (isLegacyDb()) createLegacySession(token, String(user._id), username.includes('@') ? 'email' : 'username');
+  if (isLegacyDb()) createLegacySession(token, String(user._id), legacyUser ? 'username' : 'email');
   else await Session.create({tokenHash: tokenHash(token), userId: user._id, expiresAt: new Date(Date.now() + sessionAge)});
   res.cookie(cookieName, token, {httpOnly: true, secure: config().NODE_ENV === 'production', sameSite: 'strict', path: '/', maxAge: sessionAge});
   res.json({id: String(user._id), username: 'email' in user ? user.email ?? user.username : user.username, role: String(user.role).toLowerCase(), mode: isLegacyReadOnly() ? 'legacy-readonly' : 'standard',
@@ -74,7 +81,7 @@ app.post('/api/v1/auth/logout', authenticate, async (req, res) => {
   res.clearCookie(cookieName, {httpOnly: true, secure: config().NODE_ENV === 'production', sameSite: 'strict', path: '/'});
   res.status(204).end();
 });
-app.get('/api/v1/auth/me', authenticate, (_req, res) => res.json({id: String(res.locals.user._id), username: res.locals.user.email ?? res.locals.user.username, role: String(res.locals.user.role).toLowerCase(), mode: isLegacyReadOnly() ? 'legacy-readonly' : 'standard',
+app.get('/api/v1/auth/me', authenticate, (_req, res) => res.json({id: String(res.locals.user._id ?? res.locals.user.id ?? ''), username: res.locals.user.email ?? res.locals.user.username, role: String(res.locals.user.role).toLowerCase(), mode: isLegacyReadOnly() ? 'legacy-readonly' : 'standard',
   profileId: res.locals.user.profileId ? String(res.locals.user.profileId) : null,
   departmentIds: res.locals.user.departmentIds?.map(String) ?? [], activeDepartmentId: res.locals.user.activeDepartmentId ? String(res.locals.user.activeDepartmentId) : null}));
 
@@ -118,7 +125,8 @@ app.post('/api/v1/profiles', authenticate, async (req, res) => {
   if (!await Department.exists({_id: input.departmentId})) {res.status(400).json({code: 'UNKNOWN_DEPARTMENT'}); return;}
   const policy = await policyFor(res.locals.user);
   if (!policy.can('contacts.profile.create', 'operate', {departmentId: input.departmentId})) {res.status(403).json({code: 'FORBIDDEN'}); return;}
-  const profile = await Profile.create(input);
+  const id = new mongoose.Types.ObjectId();
+  const profile = await Profile.create({...input, _id: id, legacyId: String(id)});
   res.status(201).json({id: String(profile._id), name: profile.name, mobile: profile.mobile, status: profile.status, advancePaise: profile.advancePaise, version: profile.version});
 });
 
@@ -179,7 +187,7 @@ app.post('/api/v1/payments/receive', authenticate, async (req, res) => {
       const update = await Profile.updateOne({_id: profile._id, version: profile.version}, {$set: {advancePaise: totalAdvancePaise}, $inc: {version: 1}}, {session});
       if (!update.modifiedCount) throw Object.assign(Error('Profile changed during payment'), {status: 409, code: 'CONCURRENT_UPDATE'});
       await CashPosition.updateOne({_id: 'primary'}, {$inc: {cashPaise: amounts.cashPaise, voucherPaise: amounts.voucherPaise}}, {upsert: true, session});
-      const [payment] = await Payment.create([{...amounts, operationId: input.operationId, profileId: input.profileId, date: input.date, note: input.note, description: input.description, name: profile.name, mobile: profile.mobile, previousAdvancePaise, totalAdvancePaise, receiptSnapshot: {date: input.date, name: profile.name, receivedPaise: amounts.amountPaise, previousAdvancePaise, totalAdvancePaise}, actorId: res.locals.user._id}], {session});
+      const [payment] = await Payment.create([{...amounts, operationId: input.operationId, profileId: input.profileId, date: input.date, note: input.note, description: input.description, name: profile.name, mobile: profile.mobile, previousAdvancePaise, totalAdvancePaise, receiptSnapshot: {date: input.date, name: profile.name, receivedPaise: amounts.amountPaise, previousAdvancePaise, totalAdvancePaise}, actorId: actorId(res.locals.user)}], {session});
       await PartnerLedgerEntry.create([{paymentId: payment._id, profileId: profile._id, date: input.date, advancePaise: totalAdvancePaise, balancePaise: 0, note: input.note}], {session});
       result = {id: String(payment._id), totalAdvancePaise};
     });

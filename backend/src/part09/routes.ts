@@ -2,7 +2,7 @@ import crypto from 'node:crypto';
 import {Router, type Response} from 'express';
 import mongoose, {Types} from 'mongoose';
 import {z} from 'zod';
-import {authenticate, isLegacyReadOnly} from '../auth.js';
+import {authenticate, isLegacyReadOnly, actorId as toActorId} from '../auth.js';
 import {AdminHandover, DigitalHandover, DigitalReceipt, Profile} from '../models.js';
 import {todayIso, validIsoDate} from '../domain/dates.js';
 import type {Capability} from '../permissions/policy.js';
@@ -92,7 +92,7 @@ part09Routes.post('/handovers/digital/done', authenticate, async (req, res) => {
       const [row] = await DigitalHandover.create([{
         legacyId: `DH-${crypto.randomUUID()}`, operationId: input.operationId, profileLegacyId: profile.legacyId, profileId: profile._id,
         date: input.date, cashPaise: pending.cashPaise, bankPaise: pending.bankPaise, totalPaise: pending.totalPaise,
-        status: 'Completed', cashierName: identity.name, cashierUserId: new Types.ObjectId(identity.userId),
+        status: 'Completed', cashierName: identity.name, cashierUserId: toActorId(identity.user),
         cashierProfileLegacyId: identity.profileId || '', departmentId: new Types.ObjectId(identity.deptId),
         reference: `DIGITAL:${profile.legacyId}:${input.date}`, occurredAt: new Date(),
         rawJson: JSON.stringify({source: 'part09.digital.done', operationId: input.operationId, profileLegacyId: profile.legacyId, cashPaise: pending.cashPaise, bankPaise: pending.bankPaise, totalPaise: pending.totalPaise, cashierUserId: identity.userId, cashierProfileLegacyId: identity.profileId, departmentId: identity.deptId, date: input.date}),
@@ -139,7 +139,7 @@ part09Routes.post('/handovers/admin/done', authenticate, async (req, res) => {
       const [row] = await AdminHandover.create([{
         legacyId: `AH-${crypto.randomUUID()}`, operationId: input.operationId, profileLegacyId: profile.legacyId, profileId: profile._id,
         date: input.date, cashPaise: input.cashPaise, bankPaise: input.bankPaise, totalPaise,
-        status: 'Completed', cashierName: identity.name, cashierUserId: new Types.ObjectId(identity.userId),
+        status: 'Completed', cashierName: identity.name, cashierUserId: toActorId(identity.user),
         cashierProfileLegacyId: identity.profileId || '', departmentId: new Types.ObjectId(identity.deptId),
         reference: input.reference || `ADMIN:${profile.legacyId}:${input.date}`, occurredAt: new Date(),
         rawJson: JSON.stringify({source: 'part09.admin.done', operationId: input.operationId, profileLegacyId: profile.legacyId, cashPaise: input.cashPaise, bankPaise: input.bankPaise, totalPaise, cashierUserId: identity.userId, cashierProfileLegacyId: identity.profileId, departmentId: identity.deptId, date: input.date}),
