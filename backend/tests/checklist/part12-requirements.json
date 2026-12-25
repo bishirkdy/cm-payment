@@ -1,0 +1,1883 @@
+[
+  {
+    "id": "CM-P12-2318",
+    "part": 12,
+    "step": 2318,
+    "section": "GENERAL IMPLEMENTATION",
+    "requirement": "Correct keyboard navigation within Inventory → Books.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2319",
+    "part": 12,
+    "step": 2319,
+    "section": "GENERAL IMPLEMENTATION",
+    "requirement": "Apply the corrections to the Proceed screen.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2320",
+    "part": 12,
+    "step": 2320,
+    "section": "GENERAL IMPLEMENTATION",
+    "requirement": "Apply the corrections to the Parcel Generate screen.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2321",
+    "part": 12,
+    "step": 2321,
+    "section": "GENERAL IMPLEMENTATION",
+    "requirement": "Review the actual existing input fields in both screens.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2322",
+    "part": 12,
+    "step": 2322,
+    "section": "GENERAL IMPLEMENTATION",
+    "requirement": "Preserve the existing valid interface design.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2323",
+    "part": 12,
+    "step": 2323,
+    "section": "GENERAL IMPLEMENTATION",
+    "requirement": "Preserve the existing applicable field order except for the explicitly required navigation corrections.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2324",
+    "part": 12,
+    "step": 2324,
+    "section": "GENERAL IMPLEMENTATION",
+    "requirement": "Preserve existing calculations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2325",
+    "part": 12,
+    "step": 2325,
+    "section": "GENERAL IMPLEMENTATION",
+    "requirement": "Preserve existing validation rules.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2326",
+    "part": 12,
+    "step": 2326,
+    "section": "GENERAL IMPLEMENTATION",
+    "requirement": "Preserve existing Book generation functionality.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2327",
+    "part": 12,
+    "step": 2327,
+    "section": "GENERAL IMPLEMENTATION",
+    "requirement": "Preserve existing Parcel generation functionality.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2328",
+    "part": 12,
+    "step": 2328,
+    "section": "GENERAL IMPLEMENTATION",
+    "requirement": "Preserve existing administrative permissions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2329",
+    "part": 12,
+    "step": 2329,
+    "section": "NAME FIELD NAVIGATION",
+    "requirement": "Allow the User to enter the Name using the keyboard.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2330",
+    "part": 12,
+    "step": 2330,
+    "section": "NAME FIELD NAVIGATION",
+    "requirement": "When Enter is pressed in the valid Name field, move focus immediately to Amount per Book.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2331",
+    "part": 12,
+    "step": 2331,
+    "section": "NAME FIELD NAVIGATION",
+    "requirement": "Activate the Amount per Book input automatically.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2332",
+    "part": 12,
+    "step": 2332,
+    "section": "NAME FIELD NAVIGATION",
+    "requirement": "Allow immediate typing into Amount per Book.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2333",
+    "part": 12,
+    "step": 2333,
+    "section": "NAME FIELD NAVIGATION",
+    "requirement": "Do not require an additional mouse click.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2334",
+    "part": 12,
+    "step": 2334,
+    "section": "NAME FIELD NAVIGATION",
+    "requirement": "Do not require an additional Enter press.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2335",
+    "part": 12,
+    "step": 2335,
+    "section": "NAME FIELD NAVIGATION",
+    "requirement": "Do not accidentally submit the complete form when Enter is pressed in the Name field.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2336",
+    "part": 12,
+    "step": 2336,
+    "section": "AMOUNT PER BOOK NAVIGATION",
+    "requirement": "Allow the User to enter Amount per Book using the keyboard.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2337",
+    "part": 12,
+    "step": 2337,
+    "section": "AMOUNT PER BOOK NAVIGATION",
+    "requirement": "Preserve existing Amount per Book calculations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2338",
+    "part": 12,
+    "step": 2338,
+    "section": "AMOUNT PER BOOK NAVIGATION",
+    "requirement": "Preserve applicable numeric input validations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2339",
+    "part": 12,
+    "step": 2339,
+    "section": "AMOUNT PER BOOK NAVIGATION",
+    "requirement": "When Enter is pressed after a valid Amount per Book entry, move focus immediately to Book Serial.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2340",
+    "part": 12,
+    "step": 2340,
+    "section": "AMOUNT PER BOOK NAVIGATION",
+    "requirement": "Activate the Book Serial input automatically.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2341",
+    "part": 12,
+    "step": 2341,
+    "section": "AMOUNT PER BOOK NAVIGATION",
+    "requirement": "Allow immediate typing into Book Serial.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2342",
+    "part": 12,
+    "step": 2342,
+    "section": "AMOUNT PER BOOK NAVIGATION",
+    "requirement": "Do not require an additional mouse click.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2343",
+    "part": 12,
+    "step": 2343,
+    "section": "AMOUNT PER BOOK NAVIGATION",
+    "requirement": "Do not require an additional Enter press.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2344",
+    "part": 12,
+    "step": 2344,
+    "section": "AMOUNT PER BOOK NAVIGATION",
+    "requirement": "Prevent premature form submission.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2345",
+    "part": 12,
+    "step": 2345,
+    "section": "BOOK SERIAL SEARCH AND SUGGESTIONS",
+    "requirement": "Provide live Book Serial suggestions while typing.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2346",
+    "part": 12,
+    "step": 2346,
+    "section": "BOOK SERIAL SEARCH AND SUGGESTIONS",
+    "requirement": "Search existing applicable Book Serial records.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2347",
+    "part": 12,
+    "step": 2347,
+    "section": "BOOK SERIAL SEARCH AND SUGGESTIONS",
+    "requirement": "Display matching Book Serial suggestions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2348",
+    "part": 12,
+    "step": 2348,
+    "section": "BOOK SERIAL SEARCH AND SUGGESTIONS",
+    "requirement": "Preserve the existing Book Serial selection functionality.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2349",
+    "part": 12,
+    "step": 2349,
+    "section": "BOOK SERIAL SEARCH AND SUGGESTIONS",
+    "requirement": "Allow navigation through suggestions using the Down Arrow key.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2350",
+    "part": 12,
+    "step": 2350,
+    "section": "BOOK SERIAL SEARCH AND SUGGESTIONS",
+    "requirement": "Allow navigation through suggestions using the Up Arrow key.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2351",
+    "part": 12,
+    "step": 2351,
+    "section": "BOOK SERIAL SEARCH AND SUGGESTIONS",
+    "requirement": "Clearly highlight the currently selected suggestion.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2352",
+    "part": 12,
+    "step": 2352,
+    "section": "BOOK SERIAL SEARCH AND SUGGESTIONS",
+    "requirement": "Keep the highlighted suggestion visible while navigating.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2353",
+    "part": 12,
+    "step": 2353,
+    "section": "BOOK SERIAL SEARCH AND SUGGESTIONS",
+    "requirement": "Allow selection of the highlighted Book Serial using Enter.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2354",
+    "part": 12,
+    "step": 2354,
+    "section": "BOOK SERIAL SEARCH AND SUGGESTIONS",
+    "requirement": "Apply the selected Book Serial to the input field.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2355",
+    "part": 12,
+    "step": 2355,
+    "section": "BOOK SERIAL SEARCH AND SUGGESTIONS",
+    "requirement": "Preserve the selected Book Serial's actual record identity.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2356",
+    "part": 12,
+    "step": 2356,
+    "section": "BOOK SERIAL SEARCH AND SUGGESTIONS",
+    "requirement": "Close the suggestion list after successful selection.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2357",
+    "part": 12,
+    "step": 2357,
+    "section": "BOOK SERIAL SEARCH AND SUGGESTIONS",
+    "requirement": "Move focus immediately to the next applicable input field.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2358",
+    "part": 12,
+    "step": 2358,
+    "section": "BOOK SERIAL SEARCH AND SUGGESTIONS",
+    "requirement": "Do not require a second Enter press to move to the next field.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2359",
+    "part": 12,
+    "step": 2359,
+    "section": "BOOK SERIAL SEARCH AND SUGGESTIONS",
+    "requirement": "Do not require a mouse click after selecting Book Serial.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2360",
+    "part": 12,
+    "step": 2360,
+    "section": "BOOK SERIAL SEARCH AND SUGGESTIONS",
+    "requirement": "Preserve mouse and touch selection functionality.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2361",
+    "part": 12,
+    "step": 2361,
+    "section": "NEW BOOK SERIAL CREATION",
+    "requirement": "Identify when the entered Book Serial does not exist.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2362",
+    "part": 12,
+    "step": 2362,
+    "section": "NEW BOOK SERIAL CREATION",
+    "requirement": "Display the applicable Create New Book Serial option.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2363",
+    "part": 12,
+    "step": 2363,
+    "section": "NEW BOOK SERIAL CREATION",
+    "requirement": "Allow selection of the creation option using keyboard navigation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2364",
+    "part": 12,
+    "step": 2364,
+    "section": "NEW BOOK SERIAL CREATION",
+    "requirement": "Allow Enter to activate the authorized creation workflow.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2365",
+    "part": 12,
+    "step": 2365,
+    "section": "NEW BOOK SERIAL CREATION",
+    "requirement": "Preserve existing Book Serial creation validations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2366",
+    "part": 12,
+    "step": 2366,
+    "section": "NEW BOOK SERIAL CREATION",
+    "requirement": "Prevent unauthorized Book Serial creation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2367",
+    "part": 12,
+    "step": 2367,
+    "section": "NEW BOOK SERIAL CREATION",
+    "requirement": "Prevent duplicate Book Serial configuration records.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2368",
+    "part": 12,
+    "step": 2368,
+    "section": "NEW BOOK SERIAL CREATION",
+    "requirement": "Allow completion of the valid creation workflow using the keyboard.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2369",
+    "part": 12,
+    "step": 2369,
+    "section": "NEW BOOK SERIAL CREATION",
+    "requirement": "Select the newly created Book Serial automatically after successful creation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2370",
+    "part": 12,
+    "step": 2370,
+    "section": "NEW BOOK SERIAL CREATION",
+    "requirement": "Populate the applicable Book Serial input.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2371",
+    "part": 12,
+    "step": 2371,
+    "section": "NEW BOOK SERIAL CREATION",
+    "requirement": "Preserve the newly created Book Serial's unique identity.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2372",
+    "part": 12,
+    "step": 2372,
+    "section": "NEW BOOK SERIAL CREATION",
+    "requirement": "Close the creation interface after successful confirmation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2373",
+    "part": 12,
+    "step": 2373,
+    "section": "NEW BOOK SERIAL CREATION",
+    "requirement": "Move focus immediately to the next applicable input field.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2374",
+    "part": 12,
+    "step": 2374,
+    "section": "NEW BOOK SERIAL CREATION",
+    "requirement": "Do not require the User to search for the newly created Book Serial again.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2375",
+    "part": 12,
+    "step": 2375,
+    "section": "NEW BOOK SERIAL CREATION",
+    "requirement": "Do not require an additional Enter press after successful creation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2376",
+    "part": 12,
+    "step": 2376,
+    "section": "NEW BOOK SERIAL CREATION",
+    "requirement": "Preserve the new Book Serial record for subsequent authorized use.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2377",
+    "part": 12,
+    "step": 2377,
+    "section": "NEW BOOK SERIAL CREATION",
+    "requirement": "Do not advance focus if creation fails.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2378",
+    "part": 12,
+    "step": 2378,
+    "section": "NEW BOOK SERIAL CREATION",
+    "requirement": "Display the applicable validation error when creation fails.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2379",
+    "part": 12,
+    "step": 2379,
+    "section": "BOOK TYPE SEARCH AND SUGGESTIONS",
+    "requirement": "Provide live Book Type suggestions while typing.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2380",
+    "part": 12,
+    "step": 2380,
+    "section": "BOOK TYPE SEARCH AND SUGGESTIONS",
+    "requirement": "Search existing applicable Book Type records.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2381",
+    "part": 12,
+    "step": 2381,
+    "section": "BOOK TYPE SEARCH AND SUGGESTIONS",
+    "requirement": "Display matching Book Type suggestions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2382",
+    "part": 12,
+    "step": 2382,
+    "section": "BOOK TYPE SEARCH AND SUGGESTIONS",
+    "requirement": "Preserve existing Book Type selection functionality.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2383",
+    "part": 12,
+    "step": 2383,
+    "section": "BOOK TYPE SEARCH AND SUGGESTIONS",
+    "requirement": "Allow navigation through Book Type suggestions using the Down Arrow key.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2384",
+    "part": 12,
+    "step": 2384,
+    "section": "BOOK TYPE SEARCH AND SUGGESTIONS",
+    "requirement": "Allow navigation through Book Type suggestions using the Up Arrow key.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2385",
+    "part": 12,
+    "step": 2385,
+    "section": "BOOK TYPE SEARCH AND SUGGESTIONS",
+    "requirement": "Clearly highlight the currently selected Book Type suggestion.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2386",
+    "part": 12,
+    "step": 2386,
+    "section": "BOOK TYPE SEARCH AND SUGGESTIONS",
+    "requirement": "Keep the highlighted suggestion visible while navigating.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2387",
+    "part": 12,
+    "step": 2387,
+    "section": "BOOK TYPE SEARCH AND SUGGESTIONS",
+    "requirement": "Allow selection of the highlighted Book Type using Enter.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2388",
+    "part": 12,
+    "step": 2388,
+    "section": "BOOK TYPE SEARCH AND SUGGESTIONS",
+    "requirement": "Apply the selected Book Type to the input field.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2389",
+    "part": 12,
+    "step": 2389,
+    "section": "BOOK TYPE SEARCH AND SUGGESTIONS",
+    "requirement": "Preserve the selected Book Type's actual record identity.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2390",
+    "part": 12,
+    "step": 2390,
+    "section": "BOOK TYPE SEARCH AND SUGGESTIONS",
+    "requirement": "Close the suggestion list after successful selection.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2391",
+    "part": 12,
+    "step": 2391,
+    "section": "BOOK TYPE SEARCH AND SUGGESTIONS",
+    "requirement": "Move focus immediately to the next applicable input field.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2392",
+    "part": 12,
+    "step": 2392,
+    "section": "BOOK TYPE SEARCH AND SUGGESTIONS",
+    "requirement": "Do not require a second Enter press to move to the next field.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2393",
+    "part": 12,
+    "step": 2393,
+    "section": "BOOK TYPE SEARCH AND SUGGESTIONS",
+    "requirement": "Do not require a mouse click after selecting Book Type.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2394",
+    "part": 12,
+    "step": 2394,
+    "section": "BOOK TYPE SEARCH AND SUGGESTIONS",
+    "requirement": "Preserve mouse and touch selection functionality.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2395",
+    "part": 12,
+    "step": 2395,
+    "section": "NEW BOOK TYPE CREATION",
+    "requirement": "Identify when the entered Book Type does not exist.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2396",
+    "part": 12,
+    "step": 2396,
+    "section": "NEW BOOK TYPE CREATION",
+    "requirement": "Display the applicable Create New Book Type option.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2397",
+    "part": 12,
+    "step": 2397,
+    "section": "NEW BOOK TYPE CREATION",
+    "requirement": "Allow selection of the creation option using keyboard navigation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2398",
+    "part": 12,
+    "step": 2398,
+    "section": "NEW BOOK TYPE CREATION",
+    "requirement": "Allow Enter to activate the authorized creation workflow.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2399",
+    "part": 12,
+    "step": 2399,
+    "section": "NEW BOOK TYPE CREATION",
+    "requirement": "Preserve existing Book Type creation validations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2400",
+    "part": 12,
+    "step": 2400,
+    "section": "NEW BOOK TYPE CREATION",
+    "requirement": "Prevent unauthorized Book Type creation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2401",
+    "part": 12,
+    "step": 2401,
+    "section": "NEW BOOK TYPE CREATION",
+    "requirement": "Prevent duplicate Book Type configuration records.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2402",
+    "part": 12,
+    "step": 2402,
+    "section": "NEW BOOK TYPE CREATION",
+    "requirement": "Allow completion of the valid creation workflow using the keyboard.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2403",
+    "part": 12,
+    "step": 2403,
+    "section": "NEW BOOK TYPE CREATION",
+    "requirement": "Select the newly created Book Type automatically after successful creation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2404",
+    "part": 12,
+    "step": 2404,
+    "section": "NEW BOOK TYPE CREATION",
+    "requirement": "Populate the applicable Book Type input.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2405",
+    "part": 12,
+    "step": 2405,
+    "section": "NEW BOOK TYPE CREATION",
+    "requirement": "Preserve the newly created Book Type's unique identity.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2406",
+    "part": 12,
+    "step": 2406,
+    "section": "NEW BOOK TYPE CREATION",
+    "requirement": "Close the creation interface after successful confirmation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2407",
+    "part": 12,
+    "step": 2407,
+    "section": "NEW BOOK TYPE CREATION",
+    "requirement": "Move focus immediately to the next applicable input field.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2408",
+    "part": 12,
+    "step": 2408,
+    "section": "NEW BOOK TYPE CREATION",
+    "requirement": "Do not require the User to search for the newly created Book Type again.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2409",
+    "part": 12,
+    "step": 2409,
+    "section": "NEW BOOK TYPE CREATION",
+    "requirement": "Do not require an additional Enter press after successful creation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2410",
+    "part": 12,
+    "step": 2410,
+    "section": "NEW BOOK TYPE CREATION",
+    "requirement": "Preserve the new Book Type record for subsequent authorized use.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2411",
+    "part": 12,
+    "step": 2411,
+    "section": "NEW BOOK TYPE CREATION",
+    "requirement": "Do not advance focus if creation fails.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2412",
+    "part": 12,
+    "step": 2412,
+    "section": "NEW BOOK TYPE CREATION",
+    "requirement": "Display the applicable validation error when creation fails.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2413",
+    "part": 12,
+    "step": 2413,
+    "section": "NEW BOOK TYPE CREATION",
+    "requirement": "Preserve stable Book Type identities used by Type-wise replacement calculations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2414",
+    "part": 12,
+    "step": 2414,
+    "section": "NEW BOOK TYPE CREATION",
+    "requirement": "Do not allow duplicate Book Type creation to bypass Book Issue restrictions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2415",
+    "part": 12,
+    "step": 2415,
+    "section": "REMAINING INPUT FIELD NAVIGATION",
+    "requirement": "Preserve the actual existing sequence of remaining input fields.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2416",
+    "part": 12,
+    "step": 2416,
+    "section": "REMAINING INPUT FIELD NAVIGATION",
+    "requirement": "Move focus to the next applicable field when Enter is pressed after a valid entry.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2417",
+    "part": 12,
+    "step": 2417,
+    "section": "REMAINING INPUT FIELD NAVIGATION",
+    "requirement": "Activate the next input automatically.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2418",
+    "part": 12,
+    "step": 2418,
+    "section": "REMAINING INPUT FIELD NAVIGATION",
+    "requirement": "Allow immediate keyboard entry.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2419",
+    "part": 12,
+    "step": 2419,
+    "section": "REMAINING INPUT FIELD NAVIGATION",
+    "requirement": "Skip fields that are hidden or disabled under the applicable configuration.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2420",
+    "part": 12,
+    "step": 2420,
+    "section": "REMAINING INPUT FIELD NAVIGATION",
+    "requirement": "Do not focus unauthorized input fields.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2421",
+    "part": 12,
+    "step": 2421,
+    "section": "REMAINING INPUT FIELD NAVIGATION",
+    "requirement": "Preserve normal Tab navigation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2422",
+    "part": 12,
+    "step": 2422,
+    "section": "REMAINING INPUT FIELD NAVIGATION",
+    "requirement": "Preserve normal Shift + Tab navigation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2423",
+    "part": 12,
+    "step": 2423,
+    "section": "REMAINING INPUT FIELD NAVIGATION",
+    "requirement": "Preserve existing applicable dropdown keyboard controls.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2424",
+    "part": 12,
+    "step": 2424,
+    "section": "REMAINING INPUT FIELD NAVIGATION",
+    "requirement": "Preserve normal mouse navigation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2425",
+    "part": 12,
+    "step": 2425,
+    "section": "REMAINING INPUT FIELD NAVIGATION",
+    "requirement": "Preserve normal touch navigation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2426",
+    "part": 12,
+    "step": 2426,
+    "section": "REMAINING INPUT FIELD NAVIGATION",
+    "requirement": "Do not introduce unnecessary additional keyboard steps.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2427",
+    "part": 12,
+    "step": 2427,
+    "section": "REQUIRED KEYBOARD FLOW",
+    "requirement": "Implement the following initial keyboard sequence: Name → Amount per Book → Book Serial.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2428",
+    "part": 12,
+    "step": 2428,
+    "section": "REQUIRED KEYBOARD FLOW",
+    "requirement": "Continue from Book Serial according to the existing applicable field order.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2429",
+    "part": 12,
+    "step": 2429,
+    "section": "REQUIRED KEYBOARD FLOW",
+    "requirement": "Apply keyboard selection and automatic focus movement wherever Book Type appears in that sequence.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2430",
+    "part": 12,
+    "step": 2430,
+    "section": "REQUIRED KEYBOARD FLOW",
+    "requirement": "Allow the User to complete the applicable data entry without repeatedly using the mouse.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2431",
+    "part": 12,
+    "step": 2431,
+    "section": "REQUIRED KEYBOARD FLOW",
+    "requirement": "Require only one Enter press to confirm a highlighted existing suggestion and advance.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2432",
+    "part": 12,
+    "step": 2432,
+    "section": "REQUIRED KEYBOARD FLOW",
+    "requirement": "After successful new Serial or Type creation, advance automatically to the next applicable field.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2433",
+    "part": 12,
+    "step": 2433,
+    "section": "REQUIRED KEYBOARD FLOW",
+    "requirement": "Preserve entered values while moving between fields.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2434",
+    "part": 12,
+    "step": 2434,
+    "section": "REQUIRED KEYBOARD FLOW",
+    "requirement": "Preserve entered values while opening and closing suggestion lists.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2435",
+    "part": 12,
+    "step": 2435,
+    "section": "REQUIRED KEYBOARD FLOW",
+    "requirement": "Preserve entered values while creating a new Serial or Type.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2436",
+    "part": 12,
+    "step": 2436,
+    "section": "REQUIRED KEYBOARD FLOW",
+    "requirement": "Do not clear unrelated valid inputs during focus movement.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2437",
+    "part": 12,
+    "step": 2437,
+    "section": "VALIDATION AND ERROR HANDLING",
+    "requirement": "Validate the current input before advancing where required.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2438",
+    "part": 12,
+    "step": 2438,
+    "section": "VALIDATION AND ERROR HANDLING",
+    "requirement": "Keep focus on the invalid input when validation fails.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2439",
+    "part": 12,
+    "step": 2439,
+    "section": "VALIDATION AND ERROR HANDLING",
+    "requirement": "Display the applicable validation message.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2440",
+    "part": 12,
+    "step": 2440,
+    "section": "VALIDATION AND ERROR HANDLING",
+    "requirement": "Allow immediate correction of the invalid value.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2441",
+    "part": 12,
+    "step": 2441,
+    "section": "VALIDATION AND ERROR HANDLING",
+    "requirement": "Do not advance to the next field when mandatory validation fails.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2442",
+    "part": 12,
+    "step": 2442,
+    "section": "VALIDATION AND ERROR HANDLING",
+    "requirement": "Do not accidentally confirm the complete form while a suggestion list is active.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2443",
+    "part": 12,
+    "step": 2443,
+    "section": "VALIDATION AND ERROR HANDLING",
+    "requirement": "Do not accidentally confirm the complete form while a creation dialog is active.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2444",
+    "part": 12,
+    "step": 2444,
+    "section": "VALIDATION AND ERROR HANDLING",
+    "requirement": "Prevent duplicate record creation caused by repeated Enter presses.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2445",
+    "part": 12,
+    "step": 2445,
+    "section": "VALIDATION AND ERROR HANDLING",
+    "requirement": "Prevent duplicate form submission.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2446",
+    "part": 12,
+    "step": 2446,
+    "section": "VALIDATION AND ERROR HANDLING",
+    "requirement": "Prevent duplicate Book generation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2447",
+    "part": 12,
+    "step": 2447,
+    "section": "VALIDATION AND ERROR HANDLING",
+    "requirement": "Prevent duplicate Parcel generation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2448",
+    "part": 12,
+    "step": 2448,
+    "section": "VALIDATION AND ERROR HANDLING",
+    "requirement": "Preserve existing confirmation requirements.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2449",
+    "part": 12,
+    "step": 2449,
+    "section": "VALIDATION AND ERROR HANDLING",
+    "requirement": "Preserve existing cancellation functionality.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2450",
+    "part": 12,
+    "step": 2450,
+    "section": "VALIDATION AND ERROR HANDLING",
+    "requirement": "Preserve valid entered information after a recoverable validation error.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2451",
+    "part": 12,
+    "step": 2451,
+    "section": "PROCEED SCREEN IMPLEMENTATION",
+    "requirement": "Implement all applicable keyboard corrections within Inventory → Books → Proceed.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2452",
+    "part": 12,
+    "step": 2452,
+    "section": "PROCEED SCREEN IMPLEMENTATION",
+    "requirement": "Verify Name to Amount per Book navigation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2453",
+    "part": 12,
+    "step": 2453,
+    "section": "PROCEED SCREEN IMPLEMENTATION",
+    "requirement": "Verify Amount per Book to Book Serial navigation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2454",
+    "part": 12,
+    "step": 2454,
+    "section": "PROCEED SCREEN IMPLEMENTATION",
+    "requirement": "Verify Book Serial live suggestions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2455",
+    "part": 12,
+    "step": 2455,
+    "section": "PROCEED SCREEN IMPLEMENTATION",
+    "requirement": "Verify Book Serial Up and Down Arrow navigation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2456",
+    "part": 12,
+    "step": 2456,
+    "section": "PROCEED SCREEN IMPLEMENTATION",
+    "requirement": "Verify existing Book Serial selection using Enter.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2457",
+    "part": 12,
+    "step": 2457,
+    "section": "PROCEED SCREEN IMPLEMENTATION",
+    "requirement": "Verify new Book Serial creation using the keyboard.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2458",
+    "part": 12,
+    "step": 2458,
+    "section": "PROCEED SCREEN IMPLEMENTATION",
+    "requirement": "Verify automatic focus after Book Serial selection.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2459",
+    "part": 12,
+    "step": 2459,
+    "section": "PROCEED SCREEN IMPLEMENTATION",
+    "requirement": "Verify automatic focus after Book Serial creation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2460",
+    "part": 12,
+    "step": 2460,
+    "section": "PROCEED SCREEN IMPLEMENTATION",
+    "requirement": "Verify Book Type live suggestions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2461",
+    "part": 12,
+    "step": 2461,
+    "section": "PROCEED SCREEN IMPLEMENTATION",
+    "requirement": "Verify Book Type Up and Down Arrow navigation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2462",
+    "part": 12,
+    "step": 2462,
+    "section": "PROCEED SCREEN IMPLEMENTATION",
+    "requirement": "Verify existing Book Type selection using Enter.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2463",
+    "part": 12,
+    "step": 2463,
+    "section": "PROCEED SCREEN IMPLEMENTATION",
+    "requirement": "Verify new Book Type creation using the keyboard.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2464",
+    "part": 12,
+    "step": 2464,
+    "section": "PROCEED SCREEN IMPLEMENTATION",
+    "requirement": "Verify automatic focus after Book Type selection.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2465",
+    "part": 12,
+    "step": 2465,
+    "section": "PROCEED SCREEN IMPLEMENTATION",
+    "requirement": "Verify automatic focus after Book Type creation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2466",
+    "part": 12,
+    "step": 2466,
+    "section": "PROCEED SCREEN IMPLEMENTATION",
+    "requirement": "Verify navigation through all remaining applicable fields.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2467",
+    "part": 12,
+    "step": 2467,
+    "section": "PROCEED SCREEN IMPLEMENTATION",
+    "requirement": "Verify existing Proceed calculations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2468",
+    "part": 12,
+    "step": 2468,
+    "section": "PROCEED SCREEN IMPLEMENTATION",
+    "requirement": "Verify existing Proceed validation rules.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2469",
+    "part": 12,
+    "step": 2469,
+    "section": "PROCEED SCREEN IMPLEMENTATION",
+    "requirement": "Verify successful authorized Proceed completion.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2470",
+    "part": 12,
+    "step": 2470,
+    "section": "PROCEED SCREEN IMPLEMENTATION",
+    "requirement": "Verify duplicate submission prevention.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2471",
+    "part": 12,
+    "step": 2471,
+    "section": "PARCEL GENERATE SCREEN IMPLEMENTATION",
+    "requirement": "Implement all applicable keyboard corrections within Parcel Generate.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2472",
+    "part": 12,
+    "step": 2472,
+    "section": "PARCEL GENERATE SCREEN IMPLEMENTATION",
+    "requirement": "Verify Name to Amount per Book navigation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2473",
+    "part": 12,
+    "step": 2473,
+    "section": "PARCEL GENERATE SCREEN IMPLEMENTATION",
+    "requirement": "Verify Amount per Book to Book Serial navigation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2474",
+    "part": 12,
+    "step": 2474,
+    "section": "PARCEL GENERATE SCREEN IMPLEMENTATION",
+    "requirement": "Verify Book Serial live suggestions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2475",
+    "part": 12,
+    "step": 2475,
+    "section": "PARCEL GENERATE SCREEN IMPLEMENTATION",
+    "requirement": "Verify Book Serial Up and Down Arrow navigation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2476",
+    "part": 12,
+    "step": 2476,
+    "section": "PARCEL GENERATE SCREEN IMPLEMENTATION",
+    "requirement": "Verify existing Book Serial selection using Enter.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2477",
+    "part": 12,
+    "step": 2477,
+    "section": "PARCEL GENERATE SCREEN IMPLEMENTATION",
+    "requirement": "Verify new Book Serial creation using the keyboard.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2478",
+    "part": 12,
+    "step": 2478,
+    "section": "PARCEL GENERATE SCREEN IMPLEMENTATION",
+    "requirement": "Verify automatic focus after Book Serial selection.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2479",
+    "part": 12,
+    "step": 2479,
+    "section": "PARCEL GENERATE SCREEN IMPLEMENTATION",
+    "requirement": "Verify automatic focus after Book Serial creation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2480",
+    "part": 12,
+    "step": 2480,
+    "section": "PARCEL GENERATE SCREEN IMPLEMENTATION",
+    "requirement": "Verify Book Type live suggestions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2481",
+    "part": 12,
+    "step": 2481,
+    "section": "PARCEL GENERATE SCREEN IMPLEMENTATION",
+    "requirement": "Verify Book Type Up and Down Arrow navigation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2482",
+    "part": 12,
+    "step": 2482,
+    "section": "PARCEL GENERATE SCREEN IMPLEMENTATION",
+    "requirement": "Verify existing Book Type selection using Enter.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2483",
+    "part": 12,
+    "step": 2483,
+    "section": "PARCEL GENERATE SCREEN IMPLEMENTATION",
+    "requirement": "Verify new Book Type creation using the keyboard.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2484",
+    "part": 12,
+    "step": 2484,
+    "section": "PARCEL GENERATE SCREEN IMPLEMENTATION",
+    "requirement": "Verify automatic focus after Book Type selection.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2485",
+    "part": 12,
+    "step": 2485,
+    "section": "PARCEL GENERATE SCREEN IMPLEMENTATION",
+    "requirement": "Verify automatic focus after Book Type creation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2486",
+    "part": 12,
+    "step": 2486,
+    "section": "PARCEL GENERATE SCREEN IMPLEMENTATION",
+    "requirement": "Verify navigation through all remaining applicable fields.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2487",
+    "part": 12,
+    "step": 2487,
+    "section": "PARCEL GENERATE SCREEN IMPLEMENTATION",
+    "requirement": "Verify existing Parcel calculations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2488",
+    "part": 12,
+    "step": 2488,
+    "section": "PARCEL GENERATE SCREEN IMPLEMENTATION",
+    "requirement": "Verify existing Parcel validation rules.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2489",
+    "part": 12,
+    "step": 2489,
+    "section": "PARCEL GENERATE SCREEN IMPLEMENTATION",
+    "requirement": "Verify successful authorized Parcel generation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2490",
+    "part": 12,
+    "step": 2490,
+    "section": "PARCEL GENERATE SCREEN IMPLEMENTATION",
+    "requirement": "Verify duplicate Parcel generation prevention.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2491",
+    "part": 12,
+    "step": 2491,
+    "section": "DESKTOP AND MOBILE COMPATIBILITY",
+    "requirement": "Preserve desktop keyboard compatibility.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2492",
+    "part": 12,
+    "step": 2492,
+    "section": "DESKTOP AND MOBILE COMPATIBILITY",
+    "requirement": "Preserve mobile touch compatibility.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2493",
+    "part": 12,
+    "step": 2493,
+    "section": "DESKTOP AND MOBILE COMPATIBILITY",
+    "requirement": "Preserve applicable mobile keyboard behaviour.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2494",
+    "part": 12,
+    "step": 2494,
+    "section": "DESKTOP AND MOBILE COMPATIBILITY",
+    "requirement": "Preserve mouse-based selection.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2495",
+    "part": 12,
+    "step": 2495,
+    "section": "DESKTOP AND MOBILE COMPATIBILITY",
+    "requirement": "Preserve touch-based suggestion selection.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2496",
+    "part": 12,
+    "step": 2496,
+    "section": "DESKTOP AND MOBILE COMPATIBILITY",
+    "requirement": "Keep suggestion lists usable on different screen sizes.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2497",
+    "part": 12,
+    "step": 2497,
+    "section": "DESKTOP AND MOBILE COMPATIBILITY",
+    "requirement": "Preserve clear input focus indication.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2498",
+    "part": 12,
+    "step": 2498,
+    "section": "DESKTOP AND MOBILE COMPATIBILITY",
+    "requirement": "Prevent focus from moving behind an active dialog.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2499",
+    "part": 12,
+    "step": 2499,
+    "section": "DESKTOP AND MOBILE COMPATIBILITY",
+    "requirement": "Prevent unexpected page scrolling during suggestion navigation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2500",
+    "part": 12,
+    "step": 2500,
+    "section": "DESKTOP AND MOBILE COMPATIBILITY",
+    "requirement": "Preserve the existing responsive interface.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2501",
+    "part": 12,
+    "step": 2501,
+    "section": "DESKTOP AND MOBILE COMPATIBILITY",
+    "requirement": "Test the Proceed screen independently in Chrome.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2502",
+    "part": 12,
+    "step": 2502,
+    "section": "DESKTOP AND MOBILE COMPATIBILITY",
+    "requirement": "Test the Proceed screen independently in Edge.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2503",
+    "part": 12,
+    "step": 2503,
+    "section": "DESKTOP AND MOBILE COMPATIBILITY",
+    "requirement": "Test the Parcel Generate screen independently in Chrome.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2504",
+    "part": 12,
+    "step": 2504,
+    "section": "DESKTOP AND MOBILE COMPATIBILITY",
+    "requirement": "Test the Parcel Generate screen independently in Edge.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2505",
+    "part": 12,
+    "step": 2505,
+    "section": "DESKTOP AND MOBILE COMPATIBILITY",
+    "requirement": "Test applicable mobile browser interactions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2506",
+    "part": 12,
+    "step": 2506,
+    "section": "DESKTOP AND MOBILE COMPATIBILITY",
+    "requirement": "Record unsupported or unavailable browser tests accurately.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2507",
+    "part": 12,
+    "step": 2507,
+    "section": "DATA SAFETY AND FINAL VERIFICATION",
+    "requirement": "Preserve all existing valid Book Serial records.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2508",
+    "part": 12,
+    "step": 2508,
+    "section": "DATA SAFETY AND FINAL VERIFICATION",
+    "requirement": "Preserve all existing valid Book Type records.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2509",
+    "part": 12,
+    "step": 2509,
+    "section": "DATA SAFETY AND FINAL VERIFICATION",
+    "requirement": "Preserve existing Book Type relationships.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2510",
+    "part": 12,
+    "step": 2510,
+    "section": "DATA SAFETY AND FINAL VERIFICATION",
+    "requirement": "Preserve existing Book Serial relationships.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2511",
+    "part": 12,
+    "step": 2511,
+    "section": "DATA SAFETY AND FINAL VERIFICATION",
+    "requirement": "Preserve existing Inventory records.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2512",
+    "part": 12,
+    "step": 2512,
+    "section": "DATA SAFETY AND FINAL VERIFICATION",
+    "requirement": "Preserve existing Parcel records.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2513",
+    "part": 12,
+    "step": 2513,
+    "section": "DATA SAFETY AND FINAL VERIFICATION",
+    "requirement": "Preserve applicable Book Issue and Return relationships.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2514",
+    "part": 12,
+    "step": 2514,
+    "section": "DATA SAFETY AND FINAL VERIFICATION",
+    "requirement": "Preserve applicable Type-wise replacement eligibility.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2515",
+    "part": 12,
+    "step": 2515,
+    "section": "DATA SAFETY AND FINAL VERIFICATION",
+    "requirement": "Preserve existing valid financial calculations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2516",
+    "part": 12,
+    "step": 2516,
+    "section": "DATA SAFETY AND FINAL VERIFICATION",
+    "requirement": "Preserve existing administrative permissions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2517",
+    "part": 12,
+    "step": 2517,
+    "section": "DATA SAFETY AND FINAL VERIFICATION",
+    "requirement": "Preserve applicable offline functionality.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2518",
+    "part": 12,
+    "step": 2518,
+    "section": "DATA SAFETY AND FINAL VERIFICATION",
+    "requirement": "Preserve applicable synchronization functionality.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2519",
+    "part": 12,
+    "step": 2519,
+    "section": "DATA SAFETY AND FINAL VERIFICATION",
+    "requirement": "Preserve applicable Backup and Restore functionality.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2520",
+    "part": 12,
+    "step": 2520,
+    "section": "DATA SAFETY AND FINAL VERIFICATION",
+    "requirement": "Include independent keyboard navigation tests for both screens in the cumulative Master Checklist.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2521",
+    "part": 12,
+    "step": 2521,
+    "section": "DATA SAFETY AND FINAL VERIFICATION",
+    "requirement": "Include independent tests for existing suggestion selection.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2522",
+    "part": 12,
+    "step": 2522,
+    "section": "DATA SAFETY AND FINAL VERIFICATION",
+    "requirement": "Include independent tests for new Serial and Type creation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2523",
+    "part": 12,
+    "step": 2523,
+    "section": "DATA SAFETY AND FINAL VERIFICATION",
+    "requirement": "Include independent tests for automatic focus movement.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2524",
+    "part": 12,
+    "step": 2524,
+    "section": "DATA SAFETY AND FINAL VERIFICATION",
+    "requirement": "Include independent tests for invalid input handling.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2525",
+    "part": 12,
+    "step": 2525,
+    "section": "DATA SAFETY AND FINAL VERIFICATION",
+    "requirement": "Include independent tests for duplicate submission prevention.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P12-2526",
+    "part": 12,
+    "step": 2526,
+    "section": "DATA SAFETY AND FINAL VERIFICATION",
+    "requirement": "Mark these tests as PASS only after actual successful verification.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  }
+]

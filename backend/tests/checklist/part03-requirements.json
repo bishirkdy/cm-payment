@@ -1,0 +1,1622 @@
+[
+  {
+    "id": "CM-P03-246",
+    "part": 3,
+    "step": 246,
+    "section": "PHYSICAL BOOK ISSUE APPLICABILITY",
+    "requirement": "Apply the following Physical Book Issue rules to Field Executive and PRO profiles.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-247",
+    "part": 3,
+    "step": 247,
+    "section": "PHYSICAL BOOK ISSUE APPLICABILITY",
+    "requirement": "Apply identical Physical Book Issue restrictions to both Departments.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-248",
+    "part": 3,
+    "step": 248,
+    "section": "PHYSICAL BOOK ISSUE APPLICABILITY",
+    "requirement": "Preserve authorized Admin control over Physical Book Issue.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-249",
+    "part": 3,
+    "step": 249,
+    "section": "PHYSICAL BOOK ISSUE APPLICABILITY",
+    "requirement": "Preserve authorized Admin control over Physical Book Return.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-250",
+    "part": 3,
+    "step": 250,
+    "section": "PHYSICAL BOOK ISSUE APPLICABILITY",
+    "requirement": "Do not grant Field Executive or PRO users administrative Book Issue authority.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-251",
+    "part": 3,
+    "step": 251,
+    "section": "PHYSICAL BOOK ISSUE APPLICABILITY",
+    "requirement": "Apply these restrictions according to the recipient Profile's applicable business rules.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-252",
+    "part": 3,
+    "step": 252,
+    "section": "PHYSICAL BOOK ISSUE APPLICABILITY",
+    "requirement": "Do not determine Book Issue eligibility exclusively through the operator's active Department.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-253",
+    "part": 3,
+    "step": 253,
+    "section": "COMPLETE BOOK RETURN REQUIREMENT",
+    "requirement": "Require Field Executive and PRO profiles to return all previously issued outstanding physical books before receiving a normal new Book Issue.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-254",
+    "part": 3,
+    "step": 254,
+    "section": "COMPLETE BOOK RETURN REQUIREMENT",
+    "requirement": "Apply this requirement across all Book Types.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-255",
+    "part": 3,
+    "step": 255,
+    "section": "COMPLETE BOOK RETURN REQUIREMENT",
+    "requirement": "Check all outstanding Book Issue records belonging to the selected Profile.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-256",
+    "part": 3,
+    "step": 256,
+    "section": "COMPLETE BOOK RETURN REQUIREMENT",
+    "requirement": "Include outstanding books from previous Issue dates.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-257",
+    "part": 3,
+    "step": 257,
+    "section": "COMPLETE BOOK RETURN REQUIREMENT",
+    "requirement": "Include outstanding books from previous months.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-258",
+    "part": 3,
+    "step": 258,
+    "section": "COMPLETE BOOK RETURN REQUIREMENT",
+    "requirement": "Include outstanding books from all applicable Groups.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-259",
+    "part": 3,
+    "step": 259,
+    "section": "COMPLETE BOOK RETURN REQUIREMENT",
+    "requirement": "Include outstanding books from previous Urgent Issues.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-260",
+    "part": 3,
+    "step": 260,
+    "section": "COMPLETE BOOK RETURN REQUIREMENT",
+    "requirement": "Block normal Book Issue if even one physical book remains outstanding.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-261",
+    "part": 3,
+    "step": 261,
+    "section": "COMPLETE BOOK RETURN REQUIREMENT",
+    "requirement": "Do not restrict the outstanding-book check to the newly requested Book Type.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-262",
+    "part": 3,
+    "step": 262,
+    "section": "COMPLETE BOOK RETURN REQUIREMENT",
+    "requirement": "Do not restrict the outstanding-book check to the latest Issue record.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-263",
+    "part": 3,
+    "step": 263,
+    "section": "COMPLETE BOOK RETURN REQUIREMENT",
+    "requirement": "Do not allow partial replacement Book Issue under the normal Field Executive or PRO workflow.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-264",
+    "part": 3,
+    "step": 264,
+    "section": "COMPLETE BOOK RETURN REQUIREMENT",
+    "requirement": "Allow partial Book Return without granting normal new Book Issue eligibility.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-265",
+    "part": 3,
+    "step": 265,
+    "section": "COMPLETE BOOK RETURN REQUIREMENT",
+    "requirement": "Restore normal Book Issue eligibility after all outstanding physical books have been returned.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-266",
+    "part": 3,
+    "step": 266,
+    "section": "COMPLETE BOOK RETURN REQUIREMENT",
+    "requirement": "Allow same-day complete Return and new Issue, subject to other applicable validations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-267",
+    "part": 3,
+    "step": 267,
+    "section": "COMPLETE BOOK RETURN REQUIREMENT",
+    "requirement": "Preserve existing applicable Debt and Permission Letter validations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-268",
+    "part": 3,
+    "step": 268,
+    "section": "COMPLETE BOOK RETURN REQUIREMENT",
+    "requirement": "Preserve existing applicable month-end return requirements.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-269",
+    "part": 3,
+    "step": 269,
+    "section": "COMPLETE BOOK RETURN REQUIREMENT",
+    "requirement": "Do not allow a new month to reset outstanding Book Issue restrictions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-270",
+    "part": 3,
+    "step": 270,
+    "section": "COMPLETE BOOK RETURN REQUIREMENT",
+    "requirement": "Do not allow a Period change to reset outstanding Book Issue restrictions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-271",
+    "part": 3,
+    "step": 271,
+    "section": "COMPLETE BOOK RETURN REQUIREMENT",
+    "requirement": "Do not allow a Department Switch to bypass applicable Book Issue restrictions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-272",
+    "part": 3,
+    "step": 272,
+    "section": "BOOK ISSUE VALIDATION",
+    "requirement": "Validate the selected Profile before processing Book Issue.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-273",
+    "part": 3,
+    "step": 273,
+    "section": "BOOK ISSUE VALIDATION",
+    "requirement": "Validate the Profile's applicable Department business rules.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-274",
+    "part": 3,
+    "step": 274,
+    "section": "BOOK ISSUE VALIDATION",
+    "requirement": "Validate the Profile's active or archived status.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-275",
+    "part": 3,
+    "step": 275,
+    "section": "BOOK ISSUE VALIDATION",
+    "requirement": "Validate outstanding physical books.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-276",
+    "part": 3,
+    "step": 276,
+    "section": "BOOK ISSUE VALIDATION",
+    "requirement": "Validate applicable Debt restrictions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-277",
+    "part": 3,
+    "step": 277,
+    "section": "BOOK ISSUE VALIDATION",
+    "requirement": "Validate applicable Permission Letter requirements.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-278",
+    "part": 3,
+    "step": 278,
+    "section": "BOOK ISSUE VALIDATION",
+    "requirement": "Validate available Book stock.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-279",
+    "part": 3,
+    "step": 279,
+    "section": "BOOK ISSUE VALIDATION",
+    "requirement": "Validate the selected Book Type.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-280",
+    "part": 3,
+    "step": 280,
+    "section": "BOOK ISSUE VALIDATION",
+    "requirement": "Validate Book Number and Serial Number wherever applicable.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-281",
+    "part": 3,
+    "step": 281,
+    "section": "BOOK ISSUE VALIDATION",
+    "requirement": "Prevent issuing unavailable books.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-282",
+    "part": 3,
+    "step": 282,
+    "section": "BOOK ISSUE VALIDATION",
+    "requirement": "Prevent duplicate Book Issue.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-283",
+    "part": 3,
+    "step": 283,
+    "section": "BOOK ISSUE VALIDATION",
+    "requirement": "Display a clear reason when normal Book Issue is blocked.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-284",
+    "part": 3,
+    "step": 284,
+    "section": "BOOK ISSUE VALIDATION",
+    "requirement": "Display relevant outstanding Book information.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-285",
+    "part": 3,
+    "step": 285,
+    "section": "BOOK ISSUE VALIDATION",
+    "requirement": "Do not create a Book Issue record when validation fails.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-286",
+    "part": 3,
+    "step": 286,
+    "section": "BOOK ISSUE VALIDATION",
+    "requirement": "Preserve existing valid stock and transaction records when an Issue is blocked.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-287",
+    "part": 3,
+    "step": 287,
+    "section": "URGENT BOOK ISSUE",
+    "requirement": "Provide the existing Urgent Book Issue exception for Field Executive and PRO profiles.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-288",
+    "part": 3,
+    "step": 288,
+    "section": "URGENT BOOK ISSUE",
+    "requirement": "Allow only authorized Admin users to perform Urgent Book Issue.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-289",
+    "part": 3,
+    "step": 289,
+    "section": "URGENT BOOK ISSUE",
+    "requirement": "Allow authorized Urgent Issue when previous physical books remain outstanding.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-290",
+    "part": 3,
+    "step": 290,
+    "section": "URGENT BOOK ISSUE",
+    "requirement": "Treat Urgent Issue as an explicit exception to the complete-return requirement.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-291",
+    "part": 3,
+    "step": 291,
+    "section": "URGENT BOOK ISSUE",
+    "requirement": "Do not treat Urgent Issue as a normal Book Issue.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-292",
+    "part": 3,
+    "step": 292,
+    "section": "URGENT BOOK ISSUE",
+    "requirement": "Preserve all other applicable validations unless explicitly exempted by an authorized rule.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-293",
+    "part": 3,
+    "step": 293,
+    "section": "URGENT BOOK ISSUE",
+    "requirement": "Record the Urgent Issue reason.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-294",
+    "part": 3,
+    "step": 294,
+    "section": "URGENT BOOK ISSUE",
+    "requirement": "Record the actual authorized operator.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-295",
+    "part": 3,
+    "step": 295,
+    "section": "URGENT BOOK ISSUE",
+    "requirement": "Record the Urgent Issue date and time.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-296",
+    "part": 3,
+    "step": 296,
+    "section": "URGENT BOOK ISSUE",
+    "requirement": "Record the selected Profile.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-297",
+    "part": 3,
+    "step": 297,
+    "section": "URGENT BOOK ISSUE",
+    "requirement": "Record the newly issued books.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-298",
+    "part": 3,
+    "step": 298,
+    "section": "URGENT BOOK ISSUE",
+    "requirement": "Preserve all previously outstanding Book Issue records.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-299",
+    "part": 3,
+    "step": 299,
+    "section": "URGENT BOOK ISSUE",
+    "requirement": "Do not mark previously outstanding books as returned automatically.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-300",
+    "part": 3,
+    "step": 300,
+    "section": "URGENT BOOK ISSUE",
+    "requirement": "Do not cancel previously outstanding Book Issue records.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-301",
+    "part": 3,
+    "step": 301,
+    "section": "URGENT BOOK ISSUE",
+    "requirement": "Do not reset the original Issue Date of outstanding books.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-302",
+    "part": 3,
+    "step": 302,
+    "section": "URGENT BOOK ISSUE",
+    "requirement": "Do not reset the original return deadline of outstanding books.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-303",
+    "part": 3,
+    "step": 303,
+    "section": "URGENT BOOK ISSUE",
+    "requirement": "Do not reset existing overdue status.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-304",
+    "part": 3,
+    "step": 304,
+    "section": "URGENT BOOK ISSUE",
+    "requirement": "Do not remove existing applicable Allowance deductions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-305",
+    "part": 3,
+    "step": 305,
+    "section": "URGENT BOOK ISSUE",
+    "requirement": "Do not remove existing applicable Category consequences.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-306",
+    "part": 3,
+    "step": 306,
+    "section": "URGENT BOOK ISSUE",
+    "requirement": "Assign newly issued books their own Issue Date.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-307",
+    "part": 3,
+    "step": 307,
+    "section": "URGENT BOOK ISSUE",
+    "requirement": "Assign newly issued books their own applicable Period and Group.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-308",
+    "part": 3,
+    "step": 308,
+    "section": "URGENT BOOK ISSUE",
+    "requirement": "Calculate deadlines for newly issued books independently.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-309",
+    "part": 3,
+    "step": 309,
+    "section": "URGENT BOOK ISSUE",
+    "requirement": "Preserve separate tracking of previous and new Issue records.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-310",
+    "part": 3,
+    "step": 310,
+    "section": "URGENT BOOK ISSUE",
+    "requirement": "Include all outstanding books when evaluating subsequent normal Book Issue eligibility.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-311",
+    "part": 3,
+    "step": 311,
+    "section": "URGENT BOOK ISSUE",
+    "requirement": "Do not automatically provide Urgent Issue applicability to Office, Management, Cashier or Other Departments.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-312",
+    "part": 3,
+    "step": 312,
+    "section": "URGENT BOOK ISSUE",
+    "requirement": "Preserve the separately specified Book Issue rules of those Departments.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-313",
+    "part": 3,
+    "step": 313,
+    "section": "PERIOD CONFIGURATION",
+    "requirement": "Maintain Period configuration under Profile → Salary Information → Period.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-314",
+    "part": 3,
+    "step": 314,
+    "section": "PERIOD CONFIGURATION",
+    "requirement": "Preserve Period One and Period Two.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-315",
+    "part": 3,
+    "step": 315,
+    "section": "PERIOD CONFIGURATION",
+    "requirement": "Map Period One to Group One.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-316",
+    "part": 3,
+    "step": 316,
+    "section": "PERIOD CONFIGURATION",
+    "requirement": "Map Period Two to Group Two.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-317",
+    "part": 3,
+    "step": 317,
+    "section": "PERIOD CONFIGURATION",
+    "requirement": "Allow authorized configuration of Period One only.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-318",
+    "part": 3,
+    "step": 318,
+    "section": "PERIOD CONFIGURATION",
+    "requirement": "Allow authorized configuration of Period Two only.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-319",
+    "part": 3,
+    "step": 319,
+    "section": "PERIOD CONFIGURATION",
+    "requirement": "Allow authorized configuration of both Periods.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-320",
+    "part": 3,
+    "step": 320,
+    "section": "PERIOD CONFIGURATION",
+    "requirement": "Preserve the latest saved Period configuration.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-321",
+    "part": 3,
+    "step": 321,
+    "section": "PERIOD CONFIGURATION",
+    "requirement": "Do not automatically change a saved Period configuration.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-322",
+    "part": 3,
+    "step": 322,
+    "section": "PERIOD CONFIGURATION",
+    "requirement": "Use the latest applicable saved Period configuration for new Book Issue operations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-323",
+    "part": 3,
+    "step": 323,
+    "section": "PERIOD CONFIGURATION",
+    "requirement": "Preserve previous Issue records when Period configuration changes.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-324",
+    "part": 3,
+    "step": 324,
+    "section": "PERIOD CONFIGURATION",
+    "requirement": "Do not retrospectively apply newly selected Periods to previous Issue records.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-325",
+    "part": 3,
+    "step": 325,
+    "section": "PERIOD CONFIGURATION",
+    "requirement": "Restrict Period configuration changes to authorized users.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-326",
+    "part": 3,
+    "step": 326,
+    "section": "PERIOD CONFIGURATION",
+    "requirement": "Preserve Period configuration history.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-327",
+    "part": 3,
+    "step": 327,
+    "section": "PERIOD DEADLINES",
+    "requirement": "Set the Period One return deadline to 40 days.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-328",
+    "part": 3,
+    "step": 328,
+    "section": "PERIOD DEADLINES",
+    "requirement": "Set the Period Two return deadline to 70 days.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-329",
+    "part": 3,
+    "step": 329,
+    "section": "PERIOD DEADLINES",
+    "requirement": "Calculate each deadline from the original Book Issue Date.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-330",
+    "part": 3,
+    "step": 330,
+    "section": "PERIOD DEADLINES",
+    "requirement": "Treat returns within the applicable 40-day or 70-day limit as timely.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-331",
+    "part": 3,
+    "step": 331,
+    "section": "PERIOD DEADLINES",
+    "requirement": "Include the final applicable deadline day within the timely return period.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-332",
+    "part": 3,
+    "step": 332,
+    "section": "PERIOD DEADLINES",
+    "requirement": "Treat returns after the applicable deadline as overdue.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-333",
+    "part": 3,
+    "step": 333,
+    "section": "PERIOD DEADLINES",
+    "requirement": "Use the actual applicable Bill or Return Date when evaluating timeliness.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-334",
+    "part": 3,
+    "step": 334,
+    "section": "PERIOD DEADLINES",
+    "requirement": "Recalculate overdue status when an authorized Bill Date is changed.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-335",
+    "part": 3,
+    "step": 335,
+    "section": "PERIOD DEADLINES",
+    "requirement": "Calculate overdue status independently for each Book Issue record.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-336",
+    "part": 3,
+    "step": 336,
+    "section": "PERIOD DEADLINES",
+    "requirement": "Calculate overdue status independently for each applicable Group.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-337",
+    "part": 3,
+    "step": 337,
+    "section": "PERIOD DEADLINES",
+    "requirement": "Do not use the latest Profile Period to recalculate historical Issue deadlines.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-338",
+    "part": 3,
+    "step": 338,
+    "section": "PERIOD DEADLINES",
+    "requirement": "Do not reset deadlines after partial Book Return.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-339",
+    "part": 3,
+    "step": 339,
+    "section": "PERIOD DEADLINES",
+    "requirement": "Do not reset deadlines after Urgent Book Issue.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-340",
+    "part": 3,
+    "step": 340,
+    "section": "PERIOD DEADLINES",
+    "requirement": "Do not reset deadlines when a new month begins.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-341",
+    "part": 3,
+    "step": 341,
+    "section": "PERIOD DEADLINES",
+    "requirement": "Preserve original deadlines until the applicable books are returned.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-342",
+    "part": 3,
+    "step": 342,
+    "section": "GROUP SELECTION DURING BOOK ISSUE",
+    "requirement": "Preserve the existing Book Issue table.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-343",
+    "part": 3,
+    "step": 343,
+    "section": "GROUP SELECTION DURING BOOK ISSUE",
+    "requirement": "Provide compact Group selection for each selected book.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-344",
+    "part": 3,
+    "step": 344,
+    "section": "GROUP SELECTION DURING BOOK ISSUE",
+    "requirement": "When only Period One is configured, assign Group One automatically.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-345",
+    "part": 3,
+    "step": 345,
+    "section": "GROUP SELECTION DURING BOOK ISSUE",
+    "requirement": "Do not allow Group Two selection when only Period One is applicable.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-346",
+    "part": 3,
+    "step": 346,
+    "section": "GROUP SELECTION DURING BOOK ISSUE",
+    "requirement": "When only Period Two is configured, assign Group Two automatically.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-347",
+    "part": 3,
+    "step": 347,
+    "section": "GROUP SELECTION DURING BOOK ISSUE",
+    "requirement": "Do not allow Group One selection when only Period Two is applicable.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-348",
+    "part": 3,
+    "step": 348,
+    "section": "GROUP SELECTION DURING BOOK ISSUE",
+    "requirement": "When both Periods are configured, allow Group One or Group Two selection.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-349",
+    "part": 3,
+    "step": 349,
+    "section": "GROUP SELECTION DURING BOOK ISSUE",
+    "requirement": "Use Group One as the default when both Periods are available.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-350",
+    "part": 3,
+    "step": 350,
+    "section": "GROUP SELECTION DURING BOOK ISSUE",
+    "requirement": "Allow authorized selection of Group Two where applicable.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-351",
+    "part": 3,
+    "step": 351,
+    "section": "GROUP SELECTION DURING BOOK ISSUE",
+    "requirement": "Apply valid default Group assignments when Select All is used.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-352",
+    "part": 3,
+    "step": 352,
+    "section": "GROUP SELECTION DURING BOOK ISSUE",
+    "requirement": "Preserve individual Group selections before Issue confirmation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-353",
+    "part": 3,
+    "step": 353,
+    "section": "GROUP SELECTION DURING BOOK ISSUE",
+    "requirement": "Validate every selected Group against the applicable Period configuration.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-354",
+    "part": 3,
+    "step": 354,
+    "section": "GROUP SELECTION DURING BOOK ISSUE",
+    "requirement": "Do not combine Group One and Group Two records incorrectly.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-355",
+    "part": 3,
+    "step": 355,
+    "section": "BOOK ISSUE SNAPSHOT",
+    "requirement": "Create an independent historical snapshot for each confirmed Book Issue.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-356",
+    "part": 3,
+    "step": 356,
+    "section": "BOOK ISSUE SNAPSHOT",
+    "requirement": "Record the unique Book ID.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-357",
+    "part": 3,
+    "step": 357,
+    "section": "BOOK ISSUE SNAPSHOT",
+    "requirement": "Record the Book Number.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-358",
+    "part": 3,
+    "step": 358,
+    "section": "BOOK ISSUE SNAPSHOT",
+    "requirement": "Record the Book Serial Number wherever applicable.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-359",
+    "part": 3,
+    "step": 359,
+    "section": "BOOK ISSUE SNAPSHOT",
+    "requirement": "Record the Book Type.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-360",
+    "part": 3,
+    "step": 360,
+    "section": "BOOK ISSUE SNAPSHOT",
+    "requirement": "Record the recipient Profile ID.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-361",
+    "part": 3,
+    "step": 361,
+    "section": "BOOK ISSUE SNAPSHOT",
+    "requirement": "Record the applicable Department identity.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-362",
+    "part": 3,
+    "step": 362,
+    "section": "BOOK ISSUE SNAPSHOT",
+    "requirement": "Record the actual Issue Date.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-363",
+    "part": 3,
+    "step": 363,
+    "section": "BOOK ISSUE SNAPSHOT",
+    "requirement": "Record the selected Group.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-364",
+    "part": 3,
+    "step": 364,
+    "section": "BOOK ISSUE SNAPSHOT",
+    "requirement": "Record the applicable Period.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-365",
+    "part": 3,
+    "step": 365,
+    "section": "BOOK ISSUE SNAPSHOT",
+    "requirement": "Record the applicable return deadline.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-366",
+    "part": 3,
+    "step": 366,
+    "section": "BOOK ISSUE SNAPSHOT",
+    "requirement": "Record the applicable business rule version.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-367",
+    "part": 3,
+    "step": 367,
+    "section": "BOOK ISSUE SNAPSHOT",
+    "requirement": "Record whether the Issue is Normal or Urgent.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-368",
+    "part": 3,
+    "step": 368,
+    "section": "BOOK ISSUE SNAPSHOT",
+    "requirement": "Record the actual operator.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-369",
+    "part": 3,
+    "step": 369,
+    "section": "BOOK ISSUE SNAPSHOT",
+    "requirement": "Preserve the original Issue snapshot.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-370",
+    "part": 3,
+    "step": 370,
+    "section": "BOOK ISSUE SNAPSHOT",
+    "requirement": "Do not overwrite historical Issue snapshots when Profile settings change.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-371",
+    "part": 3,
+    "step": 371,
+    "section": "BOOK ISSUE SNAPSHOT",
+    "requirement": "Create a new Issue record whenever a returned book is reissued.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-372",
+    "part": 3,
+    "step": 372,
+    "section": "BOOK ISSUE SNAPSHOT",
+    "requirement": "Preserve the previous Issue and Return history of reissued books.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-373",
+    "part": 3,
+    "step": 373,
+    "section": "BOOK RETURN AND BILL PROCESSING",
+    "requirement": "Process applicable Field Executive and PRO Book Returns through the existing Field Bill workflow.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-374",
+    "part": 3,
+    "step": 374,
+    "section": "BOOK RETURN AND BILL PROCESSING",
+    "requirement": "Use the original Book Issue record when processing a Return.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-375",
+    "part": 3,
+    "step": 375,
+    "section": "BOOK RETURN AND BILL PROCESSING",
+    "requirement": "Retrieve the Group saved during Book Issue.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-376",
+    "part": 3,
+    "step": 376,
+    "section": "BOOK RETURN AND BILL PROCESSING",
+    "requirement": "Retrieve the Period saved during Book Issue.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-377",
+    "part": 3,
+    "step": 377,
+    "section": "BOOK RETURN AND BILL PROCESSING",
+    "requirement": "Retrieve the original Issue Date.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-378",
+    "part": 3,
+    "step": 378,
+    "section": "BOOK RETURN AND BILL PROCESSING",
+    "requirement": "Retrieve the original return deadline.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-379",
+    "part": 3,
+    "step": 379,
+    "section": "BOOK RETURN AND BILL PROCESSING",
+    "requirement": "Do not replace historical Group assignments with the latest Profile settings.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-380",
+    "part": 3,
+    "step": 380,
+    "section": "BOOK RETURN AND BILL PROCESSING",
+    "requirement": "Allow partial Book Returns.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-381",
+    "part": 3,
+    "step": 381,
+    "section": "BOOK RETURN AND BILL PROCESSING",
+    "requirement": "Record each partial Return independently.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-382",
+    "part": 3,
+    "step": 382,
+    "section": "BOOK RETURN AND BILL PROCESSING",
+    "requirement": "Preserve the outstanding quantity after a partial Return.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-383",
+    "part": 3,
+    "step": 383,
+    "section": "BOOK RETURN AND BILL PROCESSING",
+    "requirement": "Preserve Partial status while applicable books remain partially returned.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-384",
+    "part": 3,
+    "step": 384,
+    "section": "BOOK RETURN AND BILL PROCESSING",
+    "requirement": "Do not incorrectly reset an existing Partial status to Non-collected.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-385",
+    "part": 3,
+    "step": 385,
+    "section": "BOOK RETURN AND BILL PROCESSING",
+    "requirement": "Mark books as fully returned only after successful completion of the applicable Return transaction.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-386",
+    "part": 3,
+    "step": 386,
+    "section": "BOOK RETURN AND BILL PROCESSING",
+    "requirement": "Update available physical stock after confirmed Return.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-387",
+    "part": 3,
+    "step": 387,
+    "section": "BOOK RETURN AND BILL PROCESSING",
+    "requirement": "Prevent returning the same book more than once against the same Issue.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-388",
+    "part": 3,
+    "step": 388,
+    "section": "BOOK RETURN AND BILL PROCESSING",
+    "requirement": "Prevent returning books against an incorrect Issue record.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-389",
+    "part": 3,
+    "step": 389,
+    "section": "BOOK RETURN AND BILL PROCESSING",
+    "requirement": "Preserve Book Return dates and history.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-390",
+    "part": 3,
+    "step": 390,
+    "section": "BOOK RETURN AND BILL PROCESSING",
+    "requirement": "Preserve the original Issue Date after every Return.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-391",
+    "part": 3,
+    "step": 391,
+    "section": "PENDING BILL AND RETURN CONSISTENCY",
+    "requirement": "Preserve the existing Pending Bill workflow.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-392",
+    "part": 3,
+    "step": 392,
+    "section": "PENDING BILL AND RETURN CONSISTENCY",
+    "requirement": "Move incomplete Bills to Pending when required by the existing workflow.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-393",
+    "part": 3,
+    "step": 393,
+    "section": "PENDING BILL AND RETURN CONSISTENCY",
+    "requirement": "Allow authorized retrieval of Pending Bills.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-394",
+    "part": 3,
+    "step": 394,
+    "section": "PENDING BILL AND RETURN CONSISTENCY",
+    "requirement": "Preserve entered Bill and Return information.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-395",
+    "part": 3,
+    "step": 395,
+    "section": "PENDING BILL AND RETURN CONSISTENCY",
+    "requirement": "Update the applicable Bill Date to the completion date when completing a Pending Bill, according to the existing rule.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-396",
+    "part": 3,
+    "step": 396,
+    "section": "PENDING BILL AND RETURN CONSISTENCY",
+    "requirement": "Recalculate overdue status using the applicable completion date.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-397",
+    "part": 3,
+    "step": 397,
+    "section": "PENDING BILL AND RETURN CONSISTENCY",
+    "requirement": "Recalculate all affected financial values before final confirmation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-398",
+    "part": 3,
+    "step": 398,
+    "section": "PENDING BILL AND RETURN CONSISTENCY",
+    "requirement": "Do not create duplicate Return records when reopening a Pending Bill.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-399",
+    "part": 3,
+    "step": 399,
+    "section": "PENDING BILL AND RETURN CONSISTENCY",
+    "requirement": "Do not incorrectly restore normal Book Issue eligibility through an incomplete Return.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-400",
+    "part": 3,
+    "step": 400,
+    "section": "PENDING BILL AND RETURN CONSISTENCY",
+    "requirement": "Apply stock and eligibility updates consistently when the Return transaction is successfully completed.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-401",
+    "part": 3,
+    "step": 401,
+    "section": "OVERDUE BOOK IDENTIFICATION",
+    "requirement": "Identify overdue books individually using their saved Issue records.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-402",
+    "part": 3,
+    "step": 402,
+    "section": "OVERDUE BOOK IDENTIFICATION",
+    "requirement": "Display Overdue status in red.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-403",
+    "part": 3,
+    "step": 403,
+    "section": "OVERDUE BOOK IDENTIFICATION",
+    "requirement": "Distinguish timely returned books from overdue returned books.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-404",
+    "part": 3,
+    "step": 404,
+    "section": "OVERDUE BOOK IDENTIFICATION",
+    "requirement": "Distinguish outstanding overdue books from timely outstanding books.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-405",
+    "part": 3,
+    "step": 405,
+    "section": "OVERDUE BOOK IDENTIFICATION",
+    "requirement": "Include overdue books remaining from previous Urgent Issues.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-406",
+    "part": 3,
+    "step": 406,
+    "section": "OVERDUE BOOK IDENTIFICATION",
+    "requirement": "Preserve overdue status across all applicable screens.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-407",
+    "part": 3,
+    "step": 407,
+    "section": "OVERDUE BOOK IDENTIFICATION",
+    "requirement": "Keep Book Issue, Bill, Calendar and History overdue information consistent.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-408",
+    "part": 3,
+    "step": 408,
+    "section": "OVERDUE BOOK IDENTIFICATION",
+    "requirement": "Pass the correct overdue Book information to Allowance calculations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-409",
+    "part": 3,
+    "step": 409,
+    "section": "OVERDUE BOOK IDENTIFICATION",
+    "requirement": "Pass the correct overdue Book information to Category calculations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-410",
+    "part": 3,
+    "step": 410,
+    "section": "OVERDUE BOOK IDENTIFICATION",
+    "requirement": "Preserve the financial distinction between timely and overdue Book collections.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-411",
+    "part": 3,
+    "step": 411,
+    "section": "OVERDUE BOOK IDENTIFICATION",
+    "requirement": "Do not deduct Allowance indiscriminately from timely books merely because another book is overdue.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-412",
+    "part": 3,
+    "step": 412,
+    "section": "OVERDUE BOOK IDENTIFICATION",
+    "requirement": "Apply the detailed Allowance and Category rules specified in Part 04.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-413",
+    "part": 3,
+    "step": 413,
+    "section": "DATA INTEGRITY AND REGRESSION",
+    "requirement": "Maintain correct issued, returned and outstanding Book quantities.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-414",
+    "part": 3,
+    "step": 414,
+    "section": "DATA INTEGRITY AND REGRESSION",
+    "requirement": "Maintain correct physical Book stock.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-415",
+    "part": 3,
+    "step": 415,
+    "section": "DATA INTEGRITY AND REGRESSION",
+    "requirement": "Maintain independent Group One and Group Two records.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-416",
+    "part": 3,
+    "step": 416,
+    "section": "DATA INTEGRITY AND REGRESSION",
+    "requirement": "Maintain independent Period One and Period Two records.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-417",
+    "part": 3,
+    "step": 417,
+    "section": "DATA INTEGRITY AND REGRESSION",
+    "requirement": "Preserve all original Book Issue and Return histories.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-418",
+    "part": 3,
+    "step": 418,
+    "section": "DATA INTEGRITY AND REGRESSION",
+    "requirement": "Prevent duplicate Issue and Return transactions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-419",
+    "part": 3,
+    "step": 419,
+    "section": "DATA INTEGRITY AND REGRESSION",
+    "requirement": "Prevent cancelled or failed transactions from incorrectly updating stock.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-420",
+    "part": 3,
+    "step": 420,
+    "section": "DATA INTEGRITY AND REGRESSION",
+    "requirement": "Preserve applicable Book Issue restrictions after synchronization.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-421",
+    "part": 3,
+    "step": 421,
+    "section": "DATA INTEGRITY AND REGRESSION",
+    "requirement": "Preserve applicable Book Issue restrictions after Backup and Restore.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-422",
+    "part": 3,
+    "step": 422,
+    "section": "DATA INTEGRITY AND REGRESSION",
+    "requirement": "Apply these rules consistently in all authorized Book Issue entry points.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-423",
+    "part": 3,
+    "step": 423,
+    "section": "DATA INTEGRITY AND REGRESSION",
+    "requirement": "Do not apply the complete physical Book Return requirement to Boxes.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-424",
+    "part": 3,
+    "step": 424,
+    "section": "DATA INTEGRITY AND REGRESSION",
+    "requirement": "Preserve the separately specified Other Department Type-wise replacement rules.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P03-425",
+    "part": 3,
+    "step": 425,
+    "section": "DATA INTEGRITY AND REGRESSION",
+    "requirement": "Include every applicable requirement in the cumulative Master Checklist.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  }
+]

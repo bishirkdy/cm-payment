@@ -1,0 +1,2522 @@
+[
+  {
+    "id": "CM-P11-2038",
+    "part": 11,
+    "step": 2038,
+    "section": "GENERAL MODULE APPLICABILITY",
+    "requirement": "Apply Department-wise restrictions consistently throughout all applicable modules.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2039",
+    "part": 11,
+    "step": 2039,
+    "section": "GENERAL MODULE APPLICABILITY",
+    "requirement": "Maintain independent Department Applicability configurations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2040",
+    "part": 11,
+    "step": 2040,
+    "section": "GENERAL MODULE APPLICABILITY",
+    "requirement": "Maintain independent User Access Permission configurations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2041",
+    "part": 11,
+    "step": 2041,
+    "section": "GENERAL MODULE APPLICABILITY",
+    "requirement": "Maintain independent Department Business Rule configurations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2042",
+    "part": 11,
+    "step": 2042,
+    "section": "GENERAL MODULE APPLICABILITY",
+    "requirement": "Determine Profile eligibility using the applicable configured Department rules.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2043",
+    "part": 11,
+    "step": 2043,
+    "section": "GENERAL MODULE APPLICABILITY",
+    "requirement": "Determine operational authority using the authenticated User's permissions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2044",
+    "part": 11,
+    "step": 2044,
+    "section": "GENERAL MODULE APPLICABILITY",
+    "requirement": "Apply the currently active operational Department's permissions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2045",
+    "part": 11,
+    "step": 2045,
+    "section": "GENERAL MODULE APPLICABILITY",
+    "requirement": "Do not grant operational authority merely because a Profile is eligible for a transaction.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2046",
+    "part": 11,
+    "step": 2046,
+    "section": "GENERAL MODULE APPLICABILITY",
+    "requirement": "Preserve authorized Admin operations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2047",
+    "part": 11,
+    "step": 2047,
+    "section": "GENERAL MODULE APPLICABILITY",
+    "requirement": "Preserve Management's complete applicable View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2048",
+    "part": 11,
+    "step": 2048,
+    "section": "GENERAL MODULE APPLICABILITY",
+    "requirement": "Preserve Cashier's exclusive Handover Done authority.\nTRANSACTIONS — CREATE BILL",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2049",
+    "part": 11,
+    "step": 2049,
+    "section": "GENERAL MODULE APPLICABILITY",
+    "requirement": "Preserve Transactions → Create Bill.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2050",
+    "part": 11,
+    "step": 2050,
+    "section": "GENERAL MODULE APPLICABILITY",
+    "requirement": "Preserve the Field Bill option.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2051",
+    "part": 11,
+    "step": 2051,
+    "section": "GENERAL MODULE APPLICABILITY",
+    "requirement": "Preserve the Non-Field Bill option.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2052",
+    "part": 11,
+    "step": 2052,
+    "section": "GENERAL MODULE APPLICABILITY",
+    "requirement": "Maintain separate Field and Non-Field Bill applicability.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2053",
+    "part": 11,
+    "step": 2053,
+    "section": "GENERAL MODULE APPLICABILITY",
+    "requirement": "Apply the correct Department restrictions to each Bill option.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2054",
+    "part": 11,
+    "step": 2054,
+    "section": "GENERAL MODULE APPLICABILITY",
+    "requirement": "Preserve existing valid Bill entry fields.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2055",
+    "part": 11,
+    "step": 2055,
+    "section": "GENERAL MODULE APPLICABILITY",
+    "requirement": "Preserve existing applicable Bill calculations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2056",
+    "part": 11,
+    "step": 2056,
+    "section": "GENERAL MODULE APPLICABILITY",
+    "requirement": "Preserve existing applicable Bill validations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2057",
+    "part": 11,
+    "step": 2057,
+    "section": "GENERAL MODULE APPLICABILITY",
+    "requirement": "Preserve existing applicable Bill History.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2058",
+    "part": 11,
+    "step": 2058,
+    "section": "GENERAL MODULE APPLICABILITY",
+    "requirement": "Preserve existing applicable Pending Bill functionality.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2059",
+    "part": 11,
+    "step": 2059,
+    "section": "FIELD BILL APPLICABILITY",
+    "requirement": "Restrict Field Bill Profile eligibility to Field Executive and PRO.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2060",
+    "part": 11,
+    "step": 2060,
+    "section": "FIELD BILL APPLICABILITY",
+    "requirement": "Include eligible Field Executive profiles.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2061",
+    "part": 11,
+    "step": 2061,
+    "section": "FIELD BILL APPLICABILITY",
+    "requirement": "Include eligible PRO profiles.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2062",
+    "part": 11,
+    "step": 2062,
+    "section": "FIELD BILL APPLICABILITY",
+    "requirement": "Exclude Office profiles from new Field Bill eligibility.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2063",
+    "part": 11,
+    "step": 2063,
+    "section": "FIELD BILL APPLICABILITY",
+    "requirement": "Exclude Management profiles from new Field Bill eligibility unless an additional applicable Field Department assignment exists.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2064",
+    "part": 11,
+    "step": 2064,
+    "section": "FIELD BILL APPLICABILITY",
+    "requirement": "Exclude Cashier-only profiles from new Field Bill eligibility.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2065",
+    "part": 11,
+    "step": 2065,
+    "section": "FIELD BILL APPLICABILITY",
+    "requirement": "Exclude Other Department profiles from new Field Bill eligibility.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2066",
+    "part": 11,
+    "step": 2066,
+    "section": "FIELD BILL APPLICABILITY",
+    "requirement": "Allow authorized Admin users to create applicable Field Bills.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2067",
+    "part": 11,
+    "step": 2067,
+    "section": "FIELD BILL APPLICABILITY",
+    "requirement": "Do not grant Field Executive users administrative Field Bill creation authority.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2068",
+    "part": 11,
+    "step": 2068,
+    "section": "FIELD BILL APPLICABILITY",
+    "requirement": "Do not grant PRO users administrative Field Bill creation authority.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2069",
+    "part": 11,
+    "step": 2069,
+    "section": "FIELD BILL APPLICABILITY",
+    "requirement": "Provide Management with applicable Field Bill View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2070",
+    "part": 11,
+    "step": 2070,
+    "section": "FIELD BILL APPLICABILITY",
+    "requirement": "Do not grant Management administrative Field Bill creation authority.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2071",
+    "part": 11,
+    "step": 2071,
+    "section": "FIELD BILL APPLICABILITY",
+    "requirement": "Apply the Physical Book rules specified in Part 03.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2072",
+    "part": 11,
+    "step": 2072,
+    "section": "FIELD BILL APPLICABILITY",
+    "requirement": "Apply the Commission and Allowance rules specified in Part 04.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2073",
+    "part": 11,
+    "step": 2073,
+    "section": "FIELD BILL APPLICABILITY",
+    "requirement": "Apply the applicable Period One and Period Two deadlines.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2074",
+    "part": 11,
+    "step": 2074,
+    "section": "FIELD BILL APPLICABILITY",
+    "requirement": "Apply independent Group One and Group Two calculations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2075",
+    "part": 11,
+    "step": 2075,
+    "section": "FIELD BILL APPLICABILITY",
+    "requirement": "Apply applicable overdue calculations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2076",
+    "part": 11,
+    "step": 2076,
+    "section": "FIELD BILL APPLICABILITY",
+    "requirement": "Apply applicable Debt-related Allowance deductions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2077",
+    "part": 11,
+    "step": 2077,
+    "section": "FIELD BILL APPLICABILITY",
+    "requirement": "Apply applicable Category calculations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2078",
+    "part": 11,
+    "step": 2078,
+    "section": "FIELD BILL APPLICABILITY",
+    "requirement": "Preserve the original Book Issue and Period snapshots.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2079",
+    "part": 11,
+    "step": 2079,
+    "section": "FIELD BILL APPLICABILITY",
+    "requirement": "Preserve completed Field Bill financial records.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2080",
+    "part": 11,
+    "step": 2080,
+    "section": "FIELD BILL APPLICABILITY",
+    "requirement": "Preserve historical Field Bills after Department changes.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2081",
+    "part": 11,
+    "step": 2081,
+    "section": "NON-FIELD BILL APPLICABILITY",
+    "requirement": "Provide Non-Field Bill eligibility to applicable Office profiles.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2082",
+    "part": 11,
+    "step": 2082,
+    "section": "NON-FIELD BILL APPLICABILITY",
+    "requirement": "Provide Non-Field Bill eligibility to applicable Management profiles.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2083",
+    "part": 11,
+    "step": 2083,
+    "section": "NON-FIELD BILL APPLICABILITY",
+    "requirement": "Provide Non-Field Bill eligibility to applicable Other Department profiles.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2084",
+    "part": 11,
+    "step": 2084,
+    "section": "NON-FIELD BILL APPLICABILITY",
+    "requirement": "Exclude Cashier-only profiles from new unrelated Non-Field Bill operations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2085",
+    "part": 11,
+    "step": 2085,
+    "section": "NON-FIELD BILL APPLICABILITY",
+    "requirement": "Do not process Field Executive or PRO Field transactions through Non-Field Bill.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2086",
+    "part": 11,
+    "step": 2086,
+    "section": "NON-FIELD BILL APPLICABILITY",
+    "requirement": "Preserve applicable multi-Department Profile eligibility.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2087",
+    "part": 11,
+    "step": 2087,
+    "section": "NON-FIELD BILL APPLICABILITY",
+    "requirement": "Determine the applicable business rules for the selected transaction.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2088",
+    "part": 11,
+    "step": 2088,
+    "section": "NON-FIELD BILL APPLICABILITY",
+    "requirement": "Allow authorized Admin users to create applicable Non-Field Bills.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2089",
+    "part": 11,
+    "step": 2089,
+    "section": "NON-FIELD BILL APPLICABILITY",
+    "requirement": "Preserve existing valid Non-Field Bill calculations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2090",
+    "part": 11,
+    "step": 2090,
+    "section": "NON-FIELD BILL APPLICABILITY",
+    "requirement": "Preserve existing applicable Physical Book Return processing.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2091",
+    "part": 11,
+    "step": 2091,
+    "section": "NON-FIELD BILL APPLICABILITY",
+    "requirement": "Apply the existing valid Office Book rules to applicable Office transactions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2092",
+    "part": 11,
+    "step": 2092,
+    "section": "NON-FIELD BILL APPLICABILITY",
+    "requirement": "Apply the existing valid Management Book rules to applicable Management transactions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2093",
+    "part": 11,
+    "step": 2093,
+    "section": "NON-FIELD BILL APPLICABILITY",
+    "requirement": "Apply Type-wise replacement rules to applicable Other Department transactions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2094",
+    "part": 11,
+    "step": 2094,
+    "section": "NON-FIELD BILL APPLICABILITY",
+    "requirement": "Do not automatically apply Field Commission rules to Non-Field Bills.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2095",
+    "part": 11,
+    "step": 2095,
+    "section": "NON-FIELD BILL APPLICABILITY",
+    "requirement": "Do not automatically apply Field Allowance rules to Non-Field Bills.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2096",
+    "part": 11,
+    "step": 2096,
+    "section": "NON-FIELD BILL APPLICABILITY",
+    "requirement": "Do not automatically apply Field Period deadlines to Non-Field Bills.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2097",
+    "part": 11,
+    "step": 2097,
+    "section": "NON-FIELD BILL APPLICABILITY",
+    "requirement": "Do not automatically apply Field Category rules to Non-Field Bills.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2098",
+    "part": 11,
+    "step": 2098,
+    "section": "NON-FIELD BILL APPLICABILITY",
+    "requirement": "Do not grant Office users administrative Non-Field Bill creation authority.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2099",
+    "part": 11,
+    "step": 2099,
+    "section": "NON-FIELD BILL APPLICABILITY",
+    "requirement": "Do not grant Management users administrative Non-Field Bill creation authority.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2100",
+    "part": 11,
+    "step": 2100,
+    "section": "NON-FIELD BILL APPLICABILITY",
+    "requirement": "Do not grant Other Department users administrative Non-Field Bill creation authority.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2101",
+    "part": 11,
+    "step": 2101,
+    "section": "NON-FIELD BILL APPLICABILITY",
+    "requirement": "Preserve applicable historical Non-Field Bills.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2102",
+    "part": 11,
+    "step": 2102,
+    "section": "PENDING BILL AND HISTORICAL TRANSACTIONS",
+    "requirement": "Preserve the existing Pending Bill workflow.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2103",
+    "part": 11,
+    "step": 2103,
+    "section": "PENDING BILL AND HISTORICAL TRANSACTIONS",
+    "requirement": "Preserve the original selected Profile.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2104",
+    "part": 11,
+    "step": 2104,
+    "section": "PENDING BILL AND HISTORICAL TRANSACTIONS",
+    "requirement": "Preserve the applicable transaction Department.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2105",
+    "part": 11,
+    "step": 2105,
+    "section": "PENDING BILL AND HISTORICAL TRANSACTIONS",
+    "requirement": "Preserve the original Book Issue references.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2106",
+    "part": 11,
+    "step": 2106,
+    "section": "PENDING BILL AND HISTORICAL TRANSACTIONS",
+    "requirement": "Preserve entered financial information.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2107",
+    "part": 11,
+    "step": 2107,
+    "section": "PENDING BILL AND HISTORICAL TRANSACTIONS",
+    "requirement": "Preserve the original transaction operator information.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2108",
+    "part": 11,
+    "step": 2108,
+    "section": "PENDING BILL AND HISTORICAL TRANSACTIONS",
+    "requirement": "Allow only authorized retrieval and completion of Pending Bills.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2109",
+    "part": 11,
+    "step": 2109,
+    "section": "PENDING BILL AND HISTORICAL TRANSACTIONS",
+    "requirement": "Revalidate current operational permissions before completion.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2110",
+    "part": 11,
+    "step": 2110,
+    "section": "PENDING BILL AND HISTORICAL TRANSACTIONS",
+    "requirement": "Apply the applicable historical business rules to existing Book Issue records.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2111",
+    "part": 11,
+    "step": 2111,
+    "section": "PENDING BILL AND HISTORICAL TRANSACTIONS",
+    "requirement": "Do not silently change a Pending Bill's applicable business rules through Department Switching.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2112",
+    "part": 11,
+    "step": 2112,
+    "section": "PENDING BILL AND HISTORICAL TRANSACTIONS",
+    "requirement": "Apply the existing completion-date rule to applicable Pending Bills.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2113",
+    "part": 11,
+    "step": 2113,
+    "section": "PENDING BILL AND HISTORICAL TRANSACTIONS",
+    "requirement": "Recalculate affected overdue and financial values before confirmation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2114",
+    "part": 11,
+    "step": 2114,
+    "section": "PENDING BILL AND HISTORICAL TRANSACTIONS",
+    "requirement": "Prevent duplicate Bill completion.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2115",
+    "part": 11,
+    "step": 2115,
+    "section": "PENDING BILL AND HISTORICAL TRANSACTIONS",
+    "requirement": "Prevent duplicate Book Return processing.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2116",
+    "part": 11,
+    "step": 2116,
+    "section": "PENDING BILL AND HISTORICAL TRANSACTIONS",
+    "requirement": "Preserve historical Bills when a Profile changes Department.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2117",
+    "part": 11,
+    "step": 2117,
+    "section": "PENDING BILL AND HISTORICAL TRANSACTIONS",
+    "requirement": "Do not remove valid historical records from authorized History views.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2118",
+    "part": 11,
+    "step": 2118,
+    "section": "PENDING BILL AND HISTORICAL TRANSACTIONS",
+    "requirement": "Preserve authorized administrative reconciliation of historical obligations.\nTRANSACTIONS — DIGITAL PAYMENT",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2119",
+    "part": 11,
+    "step": 2119,
+    "section": "PENDING BILL AND HISTORICAL TRANSACTIONS",
+    "requirement": "Provide authorized Digital Payment operational access to Office.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2120",
+    "part": 11,
+    "step": 2120,
+    "section": "PENDING BILL AND HISTORICAL TRANSACTIONS",
+    "requirement": "Provide inherited Office Digital Payment operational access to Management.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2121",
+    "part": 11,
+    "step": 2121,
+    "section": "PENDING BILL AND HISTORICAL TRANSACTIONS",
+    "requirement": "Restrict Digital Payment receipt creation to authorized allocated receipt stock.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2122",
+    "part": 11,
+    "step": 2122,
+    "section": "PENDING BILL AND HISTORICAL TRANSACTIONS",
+    "requirement": "Preserve Office and Management Customer access as specified in Part 07.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2123",
+    "part": 11,
+    "step": 2123,
+    "section": "PENDING BILL AND HISTORICAL TRANSACTIONS",
+    "requirement": "Preserve Office and Management Collection View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2124",
+    "part": 11,
+    "step": 2124,
+    "section": "PENDING BILL AND HISTORICAL TRANSACTIONS",
+    "requirement": "Exclude Other Departments from Digital Payment access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2125",
+    "part": 11,
+    "step": 2125,
+    "section": "PENDING BILL AND HISTORICAL TRANSACTIONS",
+    "requirement": "Exclude Field Executive and PRO from unauthorized Digital Payment operations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2126",
+    "part": 11,
+    "step": 2126,
+    "section": "PENDING BILL AND HISTORICAL TRANSACTIONS",
+    "requirement": "Restrict Cashier Digital Payment access to Handover.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2127",
+    "part": 11,
+    "step": 2127,
+    "section": "PENDING BILL AND HISTORICAL TRANSACTIONS",
+    "requirement": "Preserve authorized administrative Digital Payment operations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2128",
+    "part": 11,
+    "step": 2128,
+    "section": "PENDING BILL AND HISTORICAL TRANSACTIONS",
+    "requirement": "Preserve exclusive Cashier Handover Done authority.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2129",
+    "part": 11,
+    "step": 2129,
+    "section": "PENDING BILL AND HISTORICAL TRANSACTIONS",
+    "requirement": "Do not confuse Digital Payment with the separate Payments module.\nPAYMENTS — RECEIVE",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2130",
+    "part": 11,
+    "step": 2130,
+    "section": "PENDING BILL AND HISTORICAL TRANSACTIONS",
+    "requirement": "Preserve the separate Payments module.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2131",
+    "part": 11,
+    "step": 2131,
+    "section": "PENDING BILL AND HISTORICAL TRANSACTIONS",
+    "requirement": "Preserve the Profile-based Receive workflow.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2132",
+    "part": 11,
+    "step": 2132,
+    "section": "PENDING BILL AND HISTORICAL TRANSACTIONS",
+    "requirement": "Restrict the specified Receive Profile eligibility to Field Executive and PRO.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2133",
+    "part": 11,
+    "step": 2133,
+    "section": "PENDING BILL AND HISTORICAL TRANSACTIONS",
+    "requirement": "Include eligible Field Executive profiles.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2134",
+    "part": 11,
+    "step": 2134,
+    "section": "PENDING BILL AND HISTORICAL TRANSACTIONS",
+    "requirement": "Include eligible PRO profiles.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2135",
+    "part": 11,
+    "step": 2135,
+    "section": "PENDING BILL AND HISTORICAL TRANSACTIONS",
+    "requirement": "Exclude Office-only profiles.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2136",
+    "part": 11,
+    "step": 2136,
+    "section": "PENDING BILL AND HISTORICAL TRANSACTIONS",
+    "requirement": "Exclude Management-only profiles.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2137",
+    "part": 11,
+    "step": 2137,
+    "section": "PENDING BILL AND HISTORICAL TRANSACTIONS",
+    "requirement": "Exclude Cashier-only profiles.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2138",
+    "part": 11,
+    "step": 2138,
+    "section": "PENDING BILL AND HISTORICAL TRANSACTIONS",
+    "requirement": "Exclude Other Department-only profiles.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2139",
+    "part": 11,
+    "step": 2139,
+    "section": "PENDING BILL AND HISTORICAL TRANSACTIONS",
+    "requirement": "Preserve applicable eligibility through additional authorized Field Department assignments.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2140",
+    "part": 11,
+    "step": 2140,
+    "section": "PENDING BILL AND HISTORICAL TRANSACTIONS",
+    "requirement": "Allow authorized Admin users to perform applicable Receive operations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2141",
+    "part": 11,
+    "step": 2141,
+    "section": "PENDING BILL AND HISTORICAL TRANSACTIONS",
+    "requirement": "Preserve existing valid Receive calculations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2142",
+    "part": 11,
+    "step": 2142,
+    "section": "PENDING BILL AND HISTORICAL TRANSACTIONS",
+    "requirement": "Preserve applicable Balance and Advance handling.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2143",
+    "part": 11,
+    "step": 2143,
+    "section": "PENDING BILL AND HISTORICAL TRANSACTIONS",
+    "requirement": "Preserve applicable Agreement and Ledger relationships.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2144",
+    "part": 11,
+    "step": 2144,
+    "section": "PENDING BILL AND HISTORICAL TRANSACTIONS",
+    "requirement": "Preserve applicable Payment dates.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2145",
+    "part": 11,
+    "step": 2145,
+    "section": "PENDING BILL AND HISTORICAL TRANSACTIONS",
+    "requirement": "Preserve applicable Payment History.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2146",
+    "part": 11,
+    "step": 2146,
+    "section": "PENDING BILL AND HISTORICAL TRANSACTIONS",
+    "requirement": "Preserve existing applicable receipt generation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2147",
+    "part": 11,
+    "step": 2147,
+    "section": "PENDING BILL AND HISTORICAL TRANSACTIONS",
+    "requirement": "Preserve applicable PDF-only receipt export requirements.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2148",
+    "part": 11,
+    "step": 2148,
+    "section": "PENDING BILL AND HISTORICAL TRANSACTIONS",
+    "requirement": "Prevent duplicate Receive transactions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2149",
+    "part": 11,
+    "step": 2149,
+    "section": "PENDING BILL AND HISTORICAL TRANSACTIONS",
+    "requirement": "Prevent unauthorized financial modifications.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2150",
+    "part": 11,
+    "step": 2150,
+    "section": "PENDING BILL AND HISTORICAL TRANSACTIONS",
+    "requirement": "Provide Management with applicable Payments View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2151",
+    "part": 11,
+    "step": 2151,
+    "section": "PENDING BILL AND HISTORICAL TRANSACTIONS",
+    "requirement": "Do not grant Management administrative Receive authority.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2152",
+    "part": 11,
+    "step": 2152,
+    "section": "PENDING BILL AND HISTORICAL TRANSACTIONS",
+    "requirement": "Do not grant Field Executive or PRO users administrative Receive authority.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2153",
+    "part": 11,
+    "step": 2153,
+    "section": "PENDING BILL AND HISTORICAL TRANSACTIONS",
+    "requirement": "Do not grant Office users access to the separate administrative Payments module.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2154",
+    "part": 11,
+    "step": 2154,
+    "section": "PENDING BILL AND HISTORICAL TRANSACTIONS",
+    "requirement": "Do not grant Other Department users access to the separate administrative Payments module.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2155",
+    "part": 11,
+    "step": 2155,
+    "section": "PENDING BILL AND HISTORICAL TRANSACTIONS",
+    "requirement": "Do not grant Cashier access to unrelated Payments operations.\nVOUCHERS — PEOPLE AND PROFILE",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2156",
+    "part": 11,
+    "step": 2156,
+    "section": "PENDING BILL AND HISTORICAL TRANSACTIONS",
+    "requirement": "Preserve the existing Vouchers module.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2157",
+    "part": 11,
+    "step": 2157,
+    "section": "PENDING BILL AND HISTORICAL TRANSACTIONS",
+    "requirement": "Preserve People-based Voucher operations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2158",
+    "part": 11,
+    "step": 2158,
+    "section": "PENDING BILL AND HISTORICAL TRANSACTIONS",
+    "requirement": "Preserve Profile-based Voucher operations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2159",
+    "part": 11,
+    "step": 2159,
+    "section": "PENDING BILL AND HISTORICAL TRANSACTIONS",
+    "requirement": "Preserve the distinction between People and Profile records.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2160",
+    "part": 11,
+    "step": 2160,
+    "section": "PENDING BILL AND HISTORICAL TRANSACTIONS",
+    "requirement": "Do not restrict all Voucher Profile selection exclusively to Field Executive and PRO.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2161",
+    "part": 11,
+    "step": 2161,
+    "section": "PENDING BILL AND HISTORICAL TRANSACTIONS",
+    "requirement": "Preserve legitimate authorized Voucher eligibility across applicable Departments.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2162",
+    "part": 11,
+    "step": 2162,
+    "section": "PENDING BILL AND HISTORICAL TRANSACTIONS",
+    "requirement": "Preserve applicable Office Profile Voucher eligibility.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2163",
+    "part": 11,
+    "step": 2163,
+    "section": "PENDING BILL AND HISTORICAL TRANSACTIONS",
+    "requirement": "Preserve applicable Management Profile Voucher eligibility.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2164",
+    "part": 11,
+    "step": 2164,
+    "section": "PENDING BILL AND HISTORICAL TRANSACTIONS",
+    "requirement": "Preserve applicable Other Department Profile Voucher eligibility.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2165",
+    "part": 11,
+    "step": 2165,
+    "section": "PENDING BILL AND HISTORICAL TRANSACTIONS",
+    "requirement": "Preserve legitimate historical Voucher records involving Cashier profiles.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2166",
+    "part": 11,
+    "step": 2166,
+    "section": "PENDING BILL AND HISTORICAL TRANSACTIONS",
+    "requirement": "Do not grant Cashier unrelated Voucher operational access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2167",
+    "part": 11,
+    "step": 2167,
+    "section": "PENDING BILL AND HISTORICAL TRANSACTIONS",
+    "requirement": "Allow authorized Admin users to create applicable Vouchers.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2168",
+    "part": 11,
+    "step": 2168,
+    "section": "PENDING BILL AND HISTORICAL TRANSACTIONS",
+    "requirement": "Preserve existing applicable Voucher Types.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2169",
+    "part": 11,
+    "step": 2169,
+    "section": "PENDING BILL AND HISTORICAL TRANSACTIONS",
+    "requirement": "Preserve existing applicable Voucher calculations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2170",
+    "part": 11,
+    "step": 2170,
+    "section": "PENDING BILL AND HISTORICAL TRANSACTIONS",
+    "requirement": "Preserve existing applicable Voucher validation rules.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2171",
+    "part": 11,
+    "step": 2171,
+    "section": "PENDING BILL AND HISTORICAL TRANSACTIONS",
+    "requirement": "Preserve existing applicable Voucher History.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2172",
+    "part": 11,
+    "step": 2172,
+    "section": "PENDING BILL AND HISTORICAL TRANSACTIONS",
+    "requirement": "Preserve applicable Cashbook integration.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2173",
+    "part": 11,
+    "step": 2173,
+    "section": "PENDING BILL AND HISTORICAL TRANSACTIONS",
+    "requirement": "Preserve applicable People and Profile financial relationships.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2174",
+    "part": 11,
+    "step": 2174,
+    "section": "PENDING BILL AND HISTORICAL TRANSACTIONS",
+    "requirement": "Preserve authorized Voucher Print functionality.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2175",
+    "part": 11,
+    "step": 2175,
+    "section": "PENDING BILL AND HISTORICAL TRANSACTIONS",
+    "requirement": "Preserve authorized Voucher Download functionality.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2176",
+    "part": 11,
+    "step": 2176,
+    "section": "PENDING BILL AND HISTORICAL TRANSACTIONS",
+    "requirement": "Preserve authorized Voucher Share functionality.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2177",
+    "part": 11,
+    "step": 2177,
+    "section": "PENDING BILL AND HISTORICAL TRANSACTIONS",
+    "requirement": "Provide Management with applicable Voucher View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2178",
+    "part": 11,
+    "step": 2178,
+    "section": "PENDING BILL AND HISTORICAL TRANSACTIONS",
+    "requirement": "Do not grant Management unauthorized Voucher creation authority.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2179",
+    "part": 11,
+    "step": 2179,
+    "section": "PENDING BILL AND HISTORICAL TRANSACTIONS",
+    "requirement": "Do not grant Office users administrative Voucher operational access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2180",
+    "part": 11,
+    "step": 2180,
+    "section": "PENDING BILL AND HISTORICAL TRANSACTIONS",
+    "requirement": "Do not grant Field Executive or PRO users administrative Voucher operational access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2181",
+    "part": 11,
+    "step": 2181,
+    "section": "PENDING BILL AND HISTORICAL TRANSACTIONS",
+    "requirement": "Do not grant Other Department users administrative Voucher operational access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2182",
+    "part": 11,
+    "step": 2182,
+    "section": "PENDING BILL AND HISTORICAL TRANSACTIONS",
+    "requirement": "Prevent unauthorized Voucher editing.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2183",
+    "part": 11,
+    "step": 2183,
+    "section": "PENDING BILL AND HISTORICAL TRANSACTIONS",
+    "requirement": "Prevent unauthorized Voucher deletion.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2184",
+    "part": 11,
+    "step": 2184,
+    "section": "PENDING BILL AND HISTORICAL TRANSACTIONS",
+    "requirement": "Prevent duplicate Voucher financial entries.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2185",
+    "part": 11,
+    "step": 2185,
+    "section": "SLR APPLICABILITY",
+    "requirement": "Restrict the specified SLR Profile applicability to Field Executive and PRO.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2186",
+    "part": 11,
+    "step": 2186,
+    "section": "SLR APPLICABILITY",
+    "requirement": "Preserve the actual existing SLR-related modules.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2187",
+    "part": 11,
+    "step": 2187,
+    "section": "SLR APPLICABILITY",
+    "requirement": "Preserve applicable SLR Advance functionality.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2188",
+    "part": 11,
+    "step": 2188,
+    "section": "SLR APPLICABILITY",
+    "requirement": "Preserve applicable SLR Attendance functionality.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2189",
+    "part": 11,
+    "step": 2189,
+    "section": "SLR APPLICABILITY",
+    "requirement": "Preserve applicable SLR Cash Payment functionality.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2190",
+    "part": 11,
+    "step": 2190,
+    "section": "SLR APPLICABILITY",
+    "requirement": "Allow authorized Admin users to perform applicable SLR operations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2191",
+    "part": 11,
+    "step": 2191,
+    "section": "SLR APPLICABILITY",
+    "requirement": "Hide SLR operational tabs from Field Executive and PRO users.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2192",
+    "part": 11,
+    "step": 2192,
+    "section": "SLR APPLICABILITY",
+    "requirement": "Exclude Office-only profiles from new SLR eligibility.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2193",
+    "part": 11,
+    "step": 2193,
+    "section": "SLR APPLICABILITY",
+    "requirement": "Exclude Management-only profiles from new SLR eligibility.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2194",
+    "part": 11,
+    "step": 2194,
+    "section": "SLR APPLICABILITY",
+    "requirement": "Exclude Cashier-only profiles from new SLR eligibility.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2195",
+    "part": 11,
+    "step": 2195,
+    "section": "SLR APPLICABILITY",
+    "requirement": "Exclude Other Department-only profiles from new SLR eligibility.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2196",
+    "part": 11,
+    "step": 2196,
+    "section": "SLR APPLICABILITY",
+    "requirement": "Preserve applicable Management SLR View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2197",
+    "part": 11,
+    "step": 2197,
+    "section": "SLR APPLICABILITY",
+    "requirement": "Do not grant Management unauthorized SLR operational authority.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2198",
+    "part": 11,
+    "step": 2198,
+    "section": "SLR APPLICABILITY",
+    "requirement": "Preserve historical SLR records after Department changes.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2199",
+    "part": 11,
+    "step": 2199,
+    "section": "SLR APPLICABILITY",
+    "requirement": "Do not create duplicate SLR modules.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2200",
+    "part": 11,
+    "step": 2200,
+    "section": "MANAGEMENT CATEGORY APPLICABILITY",
+    "requirement": "Restrict the specified Field Category calculations to Field Executive and PRO profiles.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2201",
+    "part": 11,
+    "step": 2201,
+    "section": "MANAGEMENT CATEGORY APPLICABILITY",
+    "requirement": "Preserve applicable Group One Category calculations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2202",
+    "part": 11,
+    "step": 2202,
+    "section": "MANAGEMENT CATEGORY APPLICABILITY",
+    "requirement": "Preserve applicable Group Two Category calculations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2203",
+    "part": 11,
+    "step": 2203,
+    "section": "MANAGEMENT CATEGORY APPLICABILITY",
+    "requirement": "Preserve configured Category thresholds.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2204",
+    "part": 11,
+    "step": 2204,
+    "section": "MANAGEMENT CATEGORY APPLICABILITY",
+    "requirement": "Preserve C1 through C5 and UN Categories.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2205",
+    "part": 11,
+    "step": 2205,
+    "section": "MANAGEMENT CATEGORY APPLICABILITY",
+    "requirement": "Preserve C1X through C5X and UNX Categories.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2206",
+    "part": 11,
+    "step": 2206,
+    "section": "MANAGEMENT CATEGORY APPLICABILITY",
+    "requirement": "Apply the detailed Category rules specified in Part 04.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2207",
+    "part": 11,
+    "step": 2207,
+    "section": "MANAGEMENT CATEGORY APPLICABILITY",
+    "requirement": "Preserve authorized Admin Category operations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2208",
+    "part": 11,
+    "step": 2208,
+    "section": "MANAGEMENT CATEGORY APPLICABILITY",
+    "requirement": "Provide Management with applicable Category View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2209",
+    "part": 11,
+    "step": 2209,
+    "section": "MANAGEMENT CATEGORY APPLICABILITY",
+    "requirement": "Do not grant Management unauthorized Category modification authority.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2210",
+    "part": 11,
+    "step": 2210,
+    "section": "MANAGEMENT CATEGORY APPLICABILITY",
+    "requirement": "Do not grant Field Executive or PRO users administrative Category modification authority.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2211",
+    "part": 11,
+    "step": 2211,
+    "section": "MANAGEMENT CATEGORY APPLICABILITY",
+    "requirement": "Do not automatically apply Field Category calculations to Office.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2212",
+    "part": 11,
+    "step": 2212,
+    "section": "MANAGEMENT CATEGORY APPLICABILITY",
+    "requirement": "Do not automatically apply Field Category calculations to Management.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2213",
+    "part": 11,
+    "step": 2213,
+    "section": "MANAGEMENT CATEGORY APPLICABILITY",
+    "requirement": "Do not automatically apply Field Category calculations to Cashier.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2214",
+    "part": 11,
+    "step": 2214,
+    "section": "MANAGEMENT CATEGORY APPLICABILITY",
+    "requirement": "Do not automatically apply Field Category calculations to Other Departments.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2215",
+    "part": 11,
+    "step": 2215,
+    "section": "MANAGEMENT CATEGORY APPLICABILITY",
+    "requirement": "Preserve historical Category records after Department changes.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2216",
+    "part": 11,
+    "step": 2216,
+    "section": "TRANSFER APPLICABILITY",
+    "requirement": "Preserve the existing restricted Field Transfer functionality.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2217",
+    "part": 11,
+    "step": 2217,
+    "section": "TRANSFER APPLICABILITY",
+    "requirement": "Apply the specified Field Transfer eligibility to Field Executive and PRO profiles.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2218",
+    "part": 11,
+    "step": 2218,
+    "section": "TRANSFER APPLICABILITY",
+    "requirement": "Restrict applicable Profile selection accordingly.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2219",
+    "part": 11,
+    "step": 2219,
+    "section": "TRANSFER APPLICABILITY",
+    "requirement": "Allow authorized Admin users to perform applicable Transfer operations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2220",
+    "part": 11,
+    "step": 2220,
+    "section": "TRANSFER APPLICABILITY",
+    "requirement": "Preserve existing valid Transfer calculations and validations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2221",
+    "part": 11,
+    "step": 2221,
+    "section": "TRANSFER APPLICABILITY",
+    "requirement": "Preserve existing applicable Transfer History.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2222",
+    "part": 11,
+    "step": 2222,
+    "section": "TRANSFER APPLICABILITY",
+    "requirement": "Provide Management with applicable Transfer View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2223",
+    "part": 11,
+    "step": 2223,
+    "section": "TRANSFER APPLICABILITY",
+    "requirement": "Do not grant Management unauthorized Transfer operational authority.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2224",
+    "part": 11,
+    "step": 2224,
+    "section": "TRANSFER APPLICABILITY",
+    "requirement": "Do not grant Field Executive or PRO users administrative Transfer operational authority.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2225",
+    "part": 11,
+    "step": 2225,
+    "section": "TRANSFER APPLICABILITY",
+    "requirement": "Do not grant Office users restricted Field Transfer operational authority.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2226",
+    "part": 11,
+    "step": 2226,
+    "section": "TRANSFER APPLICABILITY",
+    "requirement": "Do not grant Cashier restricted Field Transfer operational authority.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2227",
+    "part": 11,
+    "step": 2227,
+    "section": "TRANSFER APPLICABILITY",
+    "requirement": "Do not grant Other Department users restricted Field Transfer operational authority.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2228",
+    "part": 11,
+    "step": 2228,
+    "section": "TRANSFER APPLICABILITY",
+    "requirement": "Preserve unrelated authorized stock and Customer movement operations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2229",
+    "part": 11,
+    "step": 2229,
+    "section": "TRANSFER APPLICABILITY",
+    "requirement": "Do not confuse Field Transfer restrictions with inter-profile Box Return operations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2230",
+    "part": 11,
+    "step": 2230,
+    "section": "TRANSFER APPLICABILITY",
+    "requirement": "Do not confuse Field Transfer restrictions with administrative Department reassignment.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2231",
+    "part": 11,
+    "step": 2231,
+    "section": "TRANSFER APPLICABILITY",
+    "requirement": "Preserve historical Transfer records after Department changes.\nSEARCH — PHYSICAL BOOKS AND DIGITAL BOOKS",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2232",
+    "part": 11,
+    "step": 2232,
+    "section": "TRANSFER APPLICABILITY",
+    "requirement": "Preserve existing Physical Book Search.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2233",
+    "part": 11,
+    "step": 2233,
+    "section": "TRANSFER APPLICABILITY",
+    "requirement": "Preserve existing Digital Book Search.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2234",
+    "part": 11,
+    "step": 2234,
+    "section": "TRANSFER APPLICABILITY",
+    "requirement": "Preserve existing Leaf Number Search.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2235",
+    "part": 11,
+    "step": 2235,
+    "section": "TRANSFER APPLICABILITY",
+    "requirement": "Provide authorized Admin Search access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2236",
+    "part": 11,
+    "step": 2236,
+    "section": "TRANSFER APPLICABILITY",
+    "requirement": "Provide complete applicable Management Search access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2237",
+    "part": 11,
+    "step": 2237,
+    "section": "TRANSFER APPLICABILITY",
+    "requirement": "Provide the specified Office Search permissions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2238",
+    "part": 11,
+    "step": 2238,
+    "section": "TRANSFER APPLICABILITY",
+    "requirement": "Provide the specified Other Department Search permissions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2239",
+    "part": 11,
+    "step": 2239,
+    "section": "TRANSFER APPLICABILITY",
+    "requirement": "Allow applicable Office and Other Department Book searches across all Departments.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2240",
+    "part": 11,
+    "step": 2240,
+    "section": "TRANSFER APPLICABILITY",
+    "requirement": "Preserve existing applicable search fields.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2241",
+    "part": 11,
+    "step": 2241,
+    "section": "TRANSFER APPLICABILITY",
+    "requirement": "Support applicable Book Number searches.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2242",
+    "part": 11,
+    "step": 2242,
+    "section": "TRANSFER APPLICABILITY",
+    "requirement": "Support applicable Book Serial Number searches.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2243",
+    "part": 11,
+    "step": 2243,
+    "section": "TRANSFER APPLICABILITY",
+    "requirement": "Support applicable Digital Book Number searches.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2244",
+    "part": 11,
+    "step": 2244,
+    "section": "TRANSFER APPLICABILITY",
+    "requirement": "Support applicable Leaf Number searches.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2245",
+    "part": 11,
+    "step": 2245,
+    "section": "TRANSFER APPLICABILITY",
+    "requirement": "Display authorized matching results.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2246",
+    "part": 11,
+    "step": 2246,
+    "section": "TRANSFER APPLICABILITY",
+    "requirement": "Preserve applicable Book Type information.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2247",
+    "part": 11,
+    "step": 2247,
+    "section": "TRANSFER APPLICABILITY",
+    "requirement": "Preserve applicable Book Status information.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2248",
+    "part": 11,
+    "step": 2248,
+    "section": "TRANSFER APPLICABILITY",
+    "requirement": "Preserve applicable current holder information within authorized search scope.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2249",
+    "part": 11,
+    "step": 2249,
+    "section": "TRANSFER APPLICABILITY",
+    "requirement": "Preserve applicable Issue and Return information within authorized search scope.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2250",
+    "part": 11,
+    "step": 2250,
+    "section": "TRANSFER APPLICABILITY",
+    "requirement": "Do not grant administrative Book Issue authority through Search.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2251",
+    "part": 11,
+    "step": 2251,
+    "section": "TRANSFER APPLICABILITY",
+    "requirement": "Do not grant administrative Book Return authority through Search.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2252",
+    "part": 11,
+    "step": 2252,
+    "section": "TRANSFER APPLICABILITY",
+    "requirement": "Do not grant Digital Payment operational authority through Digital Book Search.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2253",
+    "part": 11,
+    "step": 2253,
+    "section": "TRANSFER APPLICABILITY",
+    "requirement": "Do not grant unrestricted private Profile access through Search.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2254",
+    "part": 11,
+    "step": 2254,
+    "section": "TRANSFER APPLICABILITY",
+    "requirement": "Restrict Cashier search functionality to necessary Handover Profile search.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2255",
+    "part": 11,
+    "step": 2255,
+    "section": "LOCATION SEARCH",
+    "requirement": "Preserve the existing Location Search functionality.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2256",
+    "part": 11,
+    "step": 2256,
+    "section": "LOCATION SEARCH",
+    "requirement": "Provide authorized Admin Location Search across all Departments.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2257",
+    "part": 11,
+    "step": 2257,
+    "section": "LOCATION SEARCH",
+    "requirement": "Provide applicable Management Location Search across all Departments.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2258",
+    "part": 11,
+    "step": 2258,
+    "section": "LOCATION SEARCH",
+    "requirement": "Provide applicable Office Location Search across all Departments.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2259",
+    "part": 11,
+    "step": 2259,
+    "section": "LOCATION SEARCH",
+    "requirement": "Provide applicable Other Department Location Search across all Departments.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2260",
+    "part": 11,
+    "step": 2260,
+    "section": "LOCATION SEARCH",
+    "requirement": "Preserve applicable Location search fields.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2261",
+    "part": 11,
+    "step": 2261,
+    "section": "LOCATION SEARCH",
+    "requirement": "Preserve applicable Location database relationships.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2262",
+    "part": 11,
+    "step": 2262,
+    "section": "LOCATION SEARCH",
+    "requirement": "Preserve applicable Work Location information.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2263",
+    "part": 11,
+    "step": 2263,
+    "section": "LOCATION SEARCH",
+    "requirement": "Preserve applicable search filters.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2264",
+    "part": 11,
+    "step": 2264,
+    "section": "LOCATION SEARCH",
+    "requirement": "Display authorized matching Location results.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2265",
+    "part": 11,
+    "step": 2265,
+    "section": "LOCATION SEARCH",
+    "requirement": "Do not restrict Location Search incorrectly to the operator's own Department.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2266",
+    "part": 11,
+    "step": 2266,
+    "section": "LOCATION SEARCH",
+    "requirement": "Do not grant unauthorized Location creation through Search.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2267",
+    "part": 11,
+    "step": 2267,
+    "section": "LOCATION SEARCH",
+    "requirement": "Do not grant unauthorized Location editing through Search.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2268",
+    "part": 11,
+    "step": 2268,
+    "section": "LOCATION SEARCH",
+    "requirement": "Do not grant unauthorized Work Location reassignment through Search.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2269",
+    "part": 11,
+    "step": 2269,
+    "section": "LOCATION SEARCH",
+    "requirement": "Do not grant unrestricted access to protected Profile information.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2270",
+    "part": 11,
+    "step": 2270,
+    "section": "LOCATION SEARCH",
+    "requirement": "Preserve authorized administrative Location management.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2271",
+    "part": 11,
+    "step": 2271,
+    "section": "DEPARTMENT-WISE PROFILE SELECTION",
+    "requirement": "Apply Department Applicability to every affected Profile selection field.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2272",
+    "part": 11,
+    "step": 2272,
+    "section": "DEPARTMENT-WISE PROFILE SELECTION",
+    "requirement": "Apply Department Applicability to search suggestions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2273",
+    "part": 11,
+    "step": 2273,
+    "section": "DEPARTMENT-WISE PROFILE SELECTION",
+    "requirement": "Apply Department Applicability to dropdown options.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2274",
+    "part": 11,
+    "step": 2274,
+    "section": "DEPARTMENT-WISE PROFILE SELECTION",
+    "requirement": "Apply Department Applicability to applicable selection filters.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2275",
+    "part": 11,
+    "step": 2275,
+    "section": "DEPARTMENT-WISE PROFILE SELECTION",
+    "requirement": "Display actual configured Department names.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2276",
+    "part": 11,
+    "step": 2276,
+    "section": "DEPARTMENT-WISE PROFILE SELECTION",
+    "requirement": "Use a generic Search Profile label where multiple Departments are applicable.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2277",
+    "part": 11,
+    "step": 2277,
+    "section": "DEPARTMENT-WISE PROFILE SELECTION",
+    "requirement": "Use the actual applicable Department name where only one Department is applicable and the existing interface requires a Department-specific label.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2278",
+    "part": 11,
+    "step": 2278,
+    "section": "DEPARTMENT-WISE PROFILE SELECTION",
+    "requirement": "Do not display ineligible Profiles as valid transaction recipients.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2279",
+    "part": 11,
+    "step": 2279,
+    "section": "DEPARTMENT-WISE PROFILE SELECTION",
+    "requirement": "Do not create duplicate Profile entries for multi-Department users.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2280",
+    "part": 11,
+    "step": 2280,
+    "section": "DEPARTMENT-WISE PROFILE SELECTION",
+    "requirement": "Identify the applicable Department context for multi-Department Profile transactions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2281",
+    "part": 11,
+    "step": 2281,
+    "section": "DEPARTMENT-WISE PROFILE SELECTION",
+    "requirement": "Validate Profile eligibility again before transaction confirmation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2282",
+    "part": 11,
+    "step": 2282,
+    "section": "DEPARTMENT-WISE PROFILE SELECTION",
+    "requirement": "Preserve applicable historical Profile selection references.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2283",
+    "part": 11,
+    "step": 2283,
+    "section": "DEPARTMENT-WISE PROFILE SELECTION",
+    "requirement": "Preserve authorized historical record viewing independently of new transaction eligibility.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2284",
+    "part": 11,
+    "step": 2284,
+    "section": "CROSS-MODULE CONSISTENCY",
+    "requirement": "Apply the same Department restrictions across all authorized entry points.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2285",
+    "part": 11,
+    "step": 2285,
+    "section": "CROSS-MODULE CONSISTENCY",
+    "requirement": "Prevent alternative navigation from bypassing Department restrictions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2286",
+    "part": 11,
+    "step": 2286,
+    "section": "CROSS-MODULE CONSISTENCY",
+    "requirement": "Prevent Search results from bypassing operational permissions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2287",
+    "part": 11,
+    "step": 2287,
+    "section": "CROSS-MODULE CONSISTENCY",
+    "requirement": "Prevent Reports from bypassing operational permissions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2288",
+    "part": 11,
+    "step": 2288,
+    "section": "CROSS-MODULE CONSISTENCY",
+    "requirement": "Prevent History views from bypassing operational permissions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2289",
+    "part": 11,
+    "step": 2289,
+    "section": "CROSS-MODULE CONSISTENCY",
+    "requirement": "Prevent direct function execution from bypassing operational permissions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2290",
+    "part": 11,
+    "step": 2290,
+    "section": "CROSS-MODULE CONSISTENCY",
+    "requirement": "Prevent outdated screens from retaining revoked permissions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2291",
+    "part": 11,
+    "step": 2291,
+    "section": "CROSS-MODULE CONSISTENCY",
+    "requirement": "Preserve original transaction ownership.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2292",
+    "part": 11,
+    "step": 2292,
+    "section": "CROSS-MODULE CONSISTENCY",
+    "requirement": "Preserve actual User and Profile attribution.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2293",
+    "part": 11,
+    "step": 2293,
+    "section": "CROSS-MODULE CONSISTENCY",
+    "requirement": "Preserve active operational Department attribution.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2294",
+    "part": 11,
+    "step": 2294,
+    "section": "CROSS-MODULE CONSISTENCY",
+    "requirement": "Preserve applicable historical business rule versions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2295",
+    "part": 11,
+    "step": 2295,
+    "section": "CROSS-MODULE CONSISTENCY",
+    "requirement": "Preserve completed financial records after Department changes.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2296",
+    "part": 11,
+    "step": 2296,
+    "section": "CROSS-MODULE CONSISTENCY",
+    "requirement": "Prevent duplicate financial transactions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2297",
+    "part": 11,
+    "step": 2297,
+    "section": "CROSS-MODULE CONSISTENCY",
+    "requirement": "Prevent duplicate inventory transactions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2298",
+    "part": 11,
+    "step": 2298,
+    "section": "CROSS-MODULE CONSISTENCY",
+    "requirement": "Preserve applicable offline transaction integrity.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2299",
+    "part": 11,
+    "step": 2299,
+    "section": "CROSS-MODULE CONSISTENCY",
+    "requirement": "Preserve applicable synchronization integrity.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2300",
+    "part": 11,
+    "step": 2300,
+    "section": "CROSS-MODULE CONSISTENCY",
+    "requirement": "Preserve applicable Backup and Restore functionality.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2301",
+    "part": 11,
+    "step": 2301,
+    "section": "MODULE-WISE FINAL VALIDATION",
+    "requirement": "Verify Field Bill eligibility independently.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2302",
+    "part": 11,
+    "step": 2302,
+    "section": "MODULE-WISE FINAL VALIDATION",
+    "requirement": "Verify Non-Field Bill eligibility independently.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2303",
+    "part": 11,
+    "step": 2303,
+    "section": "MODULE-WISE FINAL VALIDATION",
+    "requirement": "Verify Digital Payment operational permissions independently.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2304",
+    "part": 11,
+    "step": 2304,
+    "section": "MODULE-WISE FINAL VALIDATION",
+    "requirement": "Verify Payments Receive eligibility independently.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2305",
+    "part": 11,
+    "step": 2305,
+    "section": "MODULE-WISE FINAL VALIDATION",
+    "requirement": "Verify People-based Voucher operations independently.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2306",
+    "part": 11,
+    "step": 2306,
+    "section": "MODULE-WISE FINAL VALIDATION",
+    "requirement": "Verify Profile-based Voucher operations independently.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2307",
+    "part": 11,
+    "step": 2307,
+    "section": "MODULE-WISE FINAL VALIDATION",
+    "requirement": "Verify SLR applicability independently.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2308",
+    "part": 11,
+    "step": 2308,
+    "section": "MODULE-WISE FINAL VALIDATION",
+    "requirement": "Verify Category applicability independently.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2309",
+    "part": 11,
+    "step": 2309,
+    "section": "MODULE-WISE FINAL VALIDATION",
+    "requirement": "Verify Transfer applicability independently.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2310",
+    "part": 11,
+    "step": 2310,
+    "section": "MODULE-WISE FINAL VALIDATION",
+    "requirement": "Verify Physical Book Search permissions independently.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2311",
+    "part": 11,
+    "step": 2311,
+    "section": "MODULE-WISE FINAL VALIDATION",
+    "requirement": "Verify Digital Book Search permissions independently.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2312",
+    "part": 11,
+    "step": 2312,
+    "section": "MODULE-WISE FINAL VALIDATION",
+    "requirement": "Verify Leaf Number Search permissions independently.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2313",
+    "part": 11,
+    "step": 2313,
+    "section": "MODULE-WISE FINAL VALIDATION",
+    "requirement": "Verify Location Search permissions independently.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2314",
+    "part": 11,
+    "step": 2314,
+    "section": "MODULE-WISE FINAL VALIDATION",
+    "requirement": "Verify historical record preservation after Department changes.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2315",
+    "part": 11,
+    "step": 2315,
+    "section": "MODULE-WISE FINAL VALIDATION",
+    "requirement": "Verify multi-Department Profile selection without duplicate records.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2316",
+    "part": 11,
+    "step": 2316,
+    "section": "MODULE-WISE FINAL VALIDATION",
+    "requirement": "Verify that View Access does not grant unauthorized operational authority.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P11-2317",
+    "part": 11,
+    "step": 2317,
+    "section": "MODULE-WISE FINAL VALIDATION",
+    "requirement": "Include every applicable module restriction in the cumulative Master Checklist.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  }
+]

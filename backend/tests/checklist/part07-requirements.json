@@ -1,0 +1,2063 @@
+[
+  {
+    "id": "CM-P07-1059",
+    "part": 7,
+    "step": 1059,
+    "section": "DIGITAL PAYMENT ACCESS",
+    "requirement": "Provide authorized Digital Payment access to Office users.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1060",
+    "part": 7,
+    "step": 1060,
+    "section": "DIGITAL PAYMENT ACCESS",
+    "requirement": "Locate Digital Payment under Transactions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1061",
+    "part": 7,
+    "step": 1061,
+    "section": "DIGITAL PAYMENT ACCESS",
+    "requirement": "Preserve the existing Digital Payment module.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1062",
+    "part": 7,
+    "step": 1062,
+    "section": "DIGITAL PAYMENT ACCESS",
+    "requirement": "Preserve the existing Digital Payment navigation structure.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1063",
+    "part": 7,
+    "step": 1063,
+    "section": "DIGITAL PAYMENT ACCESS",
+    "requirement": "Provide Payment access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1064",
+    "part": 7,
+    "step": 1064,
+    "section": "DIGITAL PAYMENT ACCESS",
+    "requirement": "Provide Customers access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1065",
+    "part": 7,
+    "step": 1065,
+    "section": "DIGITAL PAYMENT ACCESS",
+    "requirement": "Provide Collection View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1066",
+    "part": 7,
+    "step": 1066,
+    "section": "DIGITAL PAYMENT ACCESS",
+    "requirement": "Provide own Handover View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1067",
+    "part": 7,
+    "step": 1067,
+    "section": "DIGITAL PAYMENT ACCESS",
+    "requirement": "Hide the Purpose management section from Office users.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1068",
+    "part": 7,
+    "step": 1068,
+    "section": "DIGITAL PAYMENT ACCESS",
+    "requirement": "Apply Office Digital Payment permissions only within the authorized operational scope.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1069",
+    "part": 7,
+    "step": 1069,
+    "section": "DIGITAL PAYMENT ACCESS",
+    "requirement": "Do not grant unrestricted administrative Transactions access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1070",
+    "part": 7,
+    "step": 1070,
+    "section": "DIGITAL PAYMENT ACCESS",
+    "requirement": "Preserve Management's inherited Office operational permissions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1071",
+    "part": 7,
+    "step": 1071,
+    "section": "DIGITAL PAYMENT ACCESS",
+    "requirement": "Preserve Cashier's separately specified Handover-only permissions.\nDIGITAL PAYMENT — PAYMENT",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1072",
+    "part": 7,
+    "step": 1072,
+    "section": "DIGITAL PAYMENT ACCESS",
+    "requirement": "Allow Office users to operate the authorized Payment section.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1073",
+    "part": 7,
+    "step": 1073,
+    "section": "DIGITAL PAYMENT ACCESS",
+    "requirement": "Allow Office users to create applicable Digital Payment receipts.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1074",
+    "part": 7,
+    "step": 1074,
+    "section": "DIGITAL PAYMENT ACCESS",
+    "requirement": "Allow receipt creation using Digital Books issued to their own Profile.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1075",
+    "part": 7,
+    "step": 1075,
+    "section": "DIGITAL PAYMENT ACCESS",
+    "requirement": "Allow receipt creation using authorized available receipt stock.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1076",
+    "part": 7,
+    "step": 1076,
+    "section": "DIGITAL PAYMENT ACCESS",
+    "requirement": "Restrict receipt creation to the User's authorized Digital Book allocation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1077",
+    "part": 7,
+    "step": 1077,
+    "section": "DIGITAL PAYMENT ACCESS",
+    "requirement": "Do not allow Office users to use Digital Books issued to another Profile.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1078",
+    "part": 7,
+    "step": 1078,
+    "section": "DIGITAL PAYMENT ACCESS",
+    "requirement": "Do not allow Office users to use another Profile's receipt stock.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1079",
+    "part": 7,
+    "step": 1079,
+    "section": "DIGITAL PAYMENT ACCESS",
+    "requirement": "Display applicable available Digital Books.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1080",
+    "part": 7,
+    "step": 1080,
+    "section": "DIGITAL PAYMENT ACCESS",
+    "requirement": "Display applicable available receipt numbers.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1081",
+    "part": 7,
+    "step": 1081,
+    "section": "DIGITAL PAYMENT ACCESS",
+    "requirement": "Display applicable available leaf numbers.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1082",
+    "part": 7,
+    "step": 1082,
+    "section": "DIGITAL PAYMENT ACCESS",
+    "requirement": "Preserve existing valid Payment entry fields.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1083",
+    "part": 7,
+    "step": 1083,
+    "section": "DIGITAL PAYMENT ACCESS",
+    "requirement": "Preserve existing valid Payment calculations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1084",
+    "part": 7,
+    "step": 1084,
+    "section": "DIGITAL PAYMENT ACCESS",
+    "requirement": "Preserve applicable Cash Payment options.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1085",
+    "part": 7,
+    "step": 1085,
+    "section": "DIGITAL PAYMENT ACCESS",
+    "requirement": "Preserve applicable Bank Payment options.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1086",
+    "part": 7,
+    "step": 1086,
+    "section": "DIGITAL PAYMENT ACCESS",
+    "requirement": "Preserve existing applicable Payment validation rules.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1087",
+    "part": 7,
+    "step": 1087,
+    "section": "DIGITAL PAYMENT ACCESS",
+    "requirement": "Validate the selected Customer.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1088",
+    "part": 7,
+    "step": 1088,
+    "section": "DIGITAL PAYMENT ACCESS",
+    "requirement": "Validate the selected Digital Book.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1089",
+    "part": 7,
+    "step": 1089,
+    "section": "DIGITAL PAYMENT ACCESS",
+    "requirement": "Validate the applicable receipt number.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1090",
+    "part": 7,
+    "step": 1090,
+    "section": "DIGITAL PAYMENT ACCESS",
+    "requirement": "Validate the applicable leaf number.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1091",
+    "part": 7,
+    "step": 1091,
+    "section": "DIGITAL PAYMENT ACCESS",
+    "requirement": "Validate the available receipt stock.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1092",
+    "part": 7,
+    "step": 1092,
+    "section": "DIGITAL PAYMENT ACCESS",
+    "requirement": "Validate the entered Payment amount.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1093",
+    "part": 7,
+    "step": 1093,
+    "section": "DIGITAL PAYMENT ACCESS",
+    "requirement": "Validate the applicable Payment method.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1094",
+    "part": 7,
+    "step": 1094,
+    "section": "DIGITAL PAYMENT ACCESS",
+    "requirement": "Validate the actual operator's permissions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1095",
+    "part": 7,
+    "step": 1095,
+    "section": "DIGITAL PAYMENT ACCESS",
+    "requirement": "Prevent duplicate receipt creation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1096",
+    "part": 7,
+    "step": 1096,
+    "section": "DIGITAL PAYMENT ACCESS",
+    "requirement": "Prevent unauthorized receipt number usage.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1097",
+    "part": 7,
+    "step": 1097,
+    "section": "DIGITAL PAYMENT ACCESS",
+    "requirement": "Prevent unauthorized Digital Book usage.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1098",
+    "part": 7,
+    "step": 1098,
+    "section": "DIGITAL PAYMENT ACCESS",
+    "requirement": "Prevent unauthorized financial record modification.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1099",
+    "part": 7,
+    "step": 1099,
+    "section": "DIGITAL PAYMENT ACCESS",
+    "requirement": "Update applicable receipt stock after successful receipt creation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1100",
+    "part": 7,
+    "step": 1100,
+    "section": "DIGITAL PAYMENT ACCESS",
+    "requirement": "Update applicable Customer Payment records.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1101",
+    "part": 7,
+    "step": 1101,
+    "section": "DIGITAL PAYMENT ACCESS",
+    "requirement": "Update applicable Collection records.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1102",
+    "part": 7,
+    "step": 1102,
+    "section": "DIGITAL PAYMENT ACCESS",
+    "requirement": "Update applicable Handover balances.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1103",
+    "part": 7,
+    "step": 1103,
+    "section": "DIGITAL PAYMENT ACCESS",
+    "requirement": "Preserve existing applicable financial integrations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1104",
+    "part": 7,
+    "step": 1104,
+    "section": "DIGITAL PAYMENT ACCESS",
+    "requirement": "Preserve the complete Digital Payment transaction history.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1105",
+    "part": 7,
+    "step": 1105,
+    "section": "DIGITAL BOOK ADMINISTRATION",
+    "requirement": "Preserve the existing Digital Book Inventory module.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1106",
+    "part": 7,
+    "step": 1106,
+    "section": "DIGITAL BOOK ADMINISTRATION",
+    "requirement": "Preserve authorized administrative Digital Book Issue operations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1107",
+    "part": 7,
+    "step": 1107,
+    "section": "DIGITAL BOOK ADMINISTRATION",
+    "requirement": "Preserve authorized administrative Digital Book Return operations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1108",
+    "part": 7,
+    "step": 1108,
+    "section": "DIGITAL BOOK ADMINISTRATION",
+    "requirement": "Allow applicable Digital Book Issue to Office profiles.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1109",
+    "part": 7,
+    "step": 1109,
+    "section": "DIGITAL BOOK ADMINISTRATION",
+    "requirement": "Allow applicable Digital Book Issue to Management profiles.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1110",
+    "part": 7,
+    "step": 1110,
+    "section": "DIGITAL BOOK ADMINISTRATION",
+    "requirement": "Exclude Cashier-only profiles from Digital Book Issue eligibility.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1111",
+    "part": 7,
+    "step": 1111,
+    "section": "DIGITAL BOOK ADMINISTRATION",
+    "requirement": "Do not automatically grant Digital Book Issue eligibility to Other Departments.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1112",
+    "part": 7,
+    "step": 1112,
+    "section": "DIGITAL BOOK ADMINISTRATION",
+    "requirement": "Preserve existing Digital Book Type configuration.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1113",
+    "part": 7,
+    "step": 1113,
+    "section": "DIGITAL BOOK ADMINISTRATION",
+    "requirement": "Preserve the First Book Number field.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1114",
+    "part": 7,
+    "step": 1114,
+    "section": "DIGITAL BOOK ADMINISTRATION",
+    "requirement": "Preserve the Book Account field.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1115",
+    "part": 7,
+    "step": 1115,
+    "section": "DIGITAL BOOK ADMINISTRATION",
+    "requirement": "Preserve the First Leaf field.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1116",
+    "part": 7,
+    "step": 1116,
+    "section": "DIGITAL BOOK ADMINISTRATION",
+    "requirement": "Preserve the Leaves per Book field.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1117",
+    "part": 7,
+    "step": 1117,
+    "section": "DIGITAL BOOK ADMINISTRATION",
+    "requirement": "Preserve existing applicable Digital Book generation functionality.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1118",
+    "part": 7,
+    "step": 1118,
+    "section": "DIGITAL BOOK ADMINISTRATION",
+    "requirement": "Maintain unique Digital Book identities.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1119",
+    "part": 7,
+    "step": 1119,
+    "section": "DIGITAL BOOK ADMINISTRATION",
+    "requirement": "Maintain unique applicable receipt and leaf identities.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1120",
+    "part": 7,
+    "step": 1120,
+    "section": "DIGITAL BOOK ADMINISTRATION",
+    "requirement": "Preserve the existing one-Digital-Book-per-Type-per-Profile restriction.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1121",
+    "part": 7,
+    "step": 1121,
+    "section": "DIGITAL BOOK ADMINISTRATION",
+    "requirement": "Require the applicable Digital Book Return before reissuing the same Type where required by the existing rule.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1122",
+    "part": 7,
+    "step": 1122,
+    "section": "DIGITAL BOOK ADMINISTRATION",
+    "requirement": "Maintain Digital Book Issue eligibility independently of Physical Book Issue eligibility.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1123",
+    "part": 7,
+    "step": 1123,
+    "section": "DIGITAL BOOK ADMINISTRATION",
+    "requirement": "Do not apply Field Executive and PRO complete physical Book Return rules to Digital Books.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1124",
+    "part": 7,
+    "step": 1124,
+    "section": "DIGITAL BOOK ADMINISTRATION",
+    "requirement": "Do not apply Other Department physical Book replacement rules to Digital Books.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1125",
+    "part": 7,
+    "step": 1125,
+    "section": "DIGITAL BOOK ADMINISTRATION",
+    "requirement": "Preserve existing valid Digital Book stock calculations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1126",
+    "part": 7,
+    "step": 1126,
+    "section": "DIGITAL BOOK ADMINISTRATION",
+    "requirement": "Preserve existing Digital Book Issue and Return validations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1127",
+    "part": 7,
+    "step": 1127,
+    "section": "DIGITAL BOOK ADMINISTRATION",
+    "requirement": "Prevent duplicate Digital Book allocation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1128",
+    "part": 7,
+    "step": 1128,
+    "section": "DIGITAL BOOK ADMINISTRATION",
+    "requirement": "Prevent the same receipt stock from being assigned to multiple Profiles simultaneously.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1129",
+    "part": 7,
+    "step": 1129,
+    "section": "DIGITAL BOOK ADMINISTRATION",
+    "requirement": "Preserve the original Digital Book Issue record.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1130",
+    "part": 7,
+    "step": 1130,
+    "section": "DIGITAL BOOK ADMINISTRATION",
+    "requirement": "Preserve Digital Book Return history.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1131",
+    "part": 7,
+    "step": 1131,
+    "section": "DIGITAL BOOK ADMINISTRATION",
+    "requirement": "Do not grant Office users administrative Digital Book Issue authority.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1132",
+    "part": 7,
+    "step": 1132,
+    "section": "DIGITAL BOOK ADMINISTRATION",
+    "requirement": "Do not grant Office users administrative Digital Book Return authority.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1133",
+    "part": 7,
+    "step": 1133,
+    "section": "DIGITAL BOOK HISTORY AND OVERVIEW",
+    "requirement": "Preserve the existing Digital Book History.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1134",
+    "part": 7,
+    "step": 1134,
+    "section": "DIGITAL BOOK HISTORY AND OVERVIEW",
+    "requirement": "Preserve applicable Date information.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1135",
+    "part": 7,
+    "step": 1135,
+    "section": "DIGITAL BOOK HISTORY AND OVERVIEW",
+    "requirement": "Preserve applicable Returned information.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1136",
+    "part": 7,
+    "step": 1136,
+    "section": "DIGITAL BOOK HISTORY AND OVERVIEW",
+    "requirement": "Preserve applicable Balance information.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1137",
+    "part": 7,
+    "step": 1137,
+    "section": "DIGITAL BOOK HISTORY AND OVERVIEW",
+    "requirement": "Preserve applicable Issued information.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1138",
+    "part": 7,
+    "step": 1138,
+    "section": "DIGITAL BOOK HISTORY AND OVERVIEW",
+    "requirement": "Preserve the existing Digital Book Overview.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1139",
+    "part": 7,
+    "step": 1139,
+    "section": "DIGITAL BOOK HISTORY AND OVERVIEW",
+    "requirement": "Maintain accurate Non-collected counts.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1140",
+    "part": 7,
+    "step": 1140,
+    "section": "DIGITAL BOOK HISTORY AND OVERVIEW",
+    "requirement": "Maintain accurate Issued counts.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1141",
+    "part": 7,
+    "step": 1141,
+    "section": "DIGITAL BOOK HISTORY AND OVERVIEW",
+    "requirement": "Maintain accurate Collected counts.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1142",
+    "part": 7,
+    "step": 1142,
+    "section": "DIGITAL BOOK HISTORY AND OVERVIEW",
+    "requirement": "Preserve the Issued filter.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1143",
+    "part": 7,
+    "step": 1143,
+    "section": "DIGITAL BOOK HISTORY AND OVERVIEW",
+    "requirement": "Preserve the Non-issued filter.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1144",
+    "part": 7,
+    "step": 1144,
+    "section": "DIGITAL BOOK HISTORY AND OVERVIEW",
+    "requirement": "Preserve the Collected filter.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1145",
+    "part": 7,
+    "step": 1145,
+    "section": "DIGITAL BOOK HISTORY AND OVERVIEW",
+    "requirement": "Preserve the All filter.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1146",
+    "part": 7,
+    "step": 1146,
+    "section": "DIGITAL BOOK HISTORY AND OVERVIEW",
+    "requirement": "Restrict Digital Book Profile selection to eligible Profiles.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1147",
+    "part": 7,
+    "step": 1147,
+    "section": "DIGITAL BOOK HISTORY AND OVERVIEW",
+    "requirement": "Preserve applicable Office and Management Profile eligibility.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1148",
+    "part": 7,
+    "step": 1148,
+    "section": "DIGITAL BOOK HISTORY AND OVERVIEW",
+    "requirement": "Maintain accurate available Digital Book balances.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1149",
+    "part": 7,
+    "step": 1149,
+    "section": "DIGITAL BOOK HISTORY AND OVERVIEW",
+    "requirement": "Maintain accurate available receipt balances.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1150",
+    "part": 7,
+    "step": 1150,
+    "section": "DIGITAL BOOK HISTORY AND OVERVIEW",
+    "requirement": "Preserve all historical Digital Book records.\nDIGITAL PAYMENT — CUSTOMERS",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1151",
+    "part": 7,
+    "step": 1151,
+    "section": "DIGITAL BOOK HISTORY AND OVERVIEW",
+    "requirement": "Provide Customers access within Digital Payment.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1152",
+    "part": 7,
+    "step": 1152,
+    "section": "DIGITAL BOOK HISTORY AND OVERVIEW",
+    "requirement": "Allow Office users to view all applicable Digital Payment Customers.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1153",
+    "part": 7,
+    "step": 1153,
+    "section": "DIGITAL BOOK HISTORY AND OVERVIEW",
+    "requirement": "Do not restrict Digital Payment Customers exclusively to Customers created by the current Office Profile.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1154",
+    "part": 7,
+    "step": 1154,
+    "section": "DIGITAL BOOK HISTORY AND OVERVIEW",
+    "requirement": "Allow authorized search across applicable Customer records.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1155",
+    "part": 7,
+    "step": 1155,
+    "section": "DIGITAL BOOK HISTORY AND OVERVIEW",
+    "requirement": "Support existing Customer Name search.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1156",
+    "part": 7,
+    "step": 1156,
+    "section": "DIGITAL BOOK HISTORY AND OVERVIEW",
+    "requirement": "Support existing Mobile Number search.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1157",
+    "part": 7,
+    "step": 1157,
+    "section": "DIGITAL BOOK HISTORY AND OVERVIEW",
+    "requirement": "Preserve other existing applicable Customer search fields.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1158",
+    "part": 7,
+    "step": 1158,
+    "section": "DIGITAL BOOK HISTORY AND OVERVIEW",
+    "requirement": "Display matching Customer suggestions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1159",
+    "part": 7,
+    "step": 1159,
+    "section": "DIGITAL BOOK HISTORY AND OVERVIEW",
+    "requirement": "Allow selection of an existing Customer for authorized Payment operations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1160",
+    "part": 7,
+    "step": 1160,
+    "section": "DIGITAL BOOK HISTORY AND OVERVIEW",
+    "requirement": "Preserve the selected Customer's unique identity.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1161",
+    "part": 7,
+    "step": 1161,
+    "section": "DIGITAL BOOK HISTORY AND OVERVIEW",
+    "requirement": "Preserve original Customer ownership.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1162",
+    "part": 7,
+    "step": 1162,
+    "section": "DIGITAL BOOK HISTORY AND OVERVIEW",
+    "requirement": "Preserve original Customer creation information.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1163",
+    "part": 7,
+    "step": 1163,
+    "section": "DIGITAL BOOK HISTORY AND OVERVIEW",
+    "requirement": "Record the actual operator separately from the Customer owner.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1164",
+    "part": 7,
+    "step": 1164,
+    "section": "DIGITAL BOOK HISTORY AND OVERVIEW",
+    "requirement": "Do not create duplicate Customer records merely because another Office User receives a Payment.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1165",
+    "part": 7,
+    "step": 1165,
+    "section": "DIGITAL BOOK HISTORY AND OVERVIEW",
+    "requirement": "Preserve existing authorized Customer creation functionality where applicable.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1166",
+    "part": 7,
+    "step": 1166,
+    "section": "DIGITAL BOOK HISTORY AND OVERVIEW",
+    "requirement": "Prevent unrestricted Customer editing.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1167",
+    "part": 7,
+    "step": 1167,
+    "section": "DIGITAL BOOK HISTORY AND OVERVIEW",
+    "requirement": "Prevent unauthorized Customer deletion.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1168",
+    "part": 7,
+    "step": 1168,
+    "section": "DIGITAL BOOK HISTORY AND OVERVIEW",
+    "requirement": "Prevent unauthorized Customer ownership changes.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1169",
+    "part": 7,
+    "step": 1169,
+    "section": "DIGITAL BOOK HISTORY AND OVERVIEW",
+    "requirement": "Preserve the existing Customer transaction history.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1170",
+    "part": 7,
+    "step": 1170,
+    "section": "DIGITAL BOOK HISTORY AND OVERVIEW",
+    "requirement": "Distinguish Digital Payment Customers from Profile-level Customer list permissions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1171",
+    "part": 7,
+    "step": 1171,
+    "section": "DIGITAL BOOK HISTORY AND OVERVIEW",
+    "requirement": "Preserve the common Boxes Customer rules specified in Part 05.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1172",
+    "part": 7,
+    "step": 1172,
+    "section": "DIGITAL BOOK HISTORY AND OVERVIEW",
+    "requirement": "Do not grant unrestricted access to another Profile through Digital Payment Customers.\nDIGITAL PAYMENT — COLLECTION",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1173",
+    "part": 7,
+    "step": 1173,
+    "section": "DIGITAL BOOK HISTORY AND OVERVIEW",
+    "requirement": "Provide Collection View Access within Digital Payment.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1174",
+    "part": 7,
+    "step": 1174,
+    "section": "DIGITAL BOOK HISTORY AND OVERVIEW",
+    "requirement": "Allow Office users to view all applicable Digital Payment Customer Collections.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1175",
+    "part": 7,
+    "step": 1175,
+    "section": "DIGITAL BOOK HISTORY AND OVERVIEW",
+    "requirement": "Do not restrict Digital Payment Collection viewing exclusively to Collections performed by the current Office Profile.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1176",
+    "part": 7,
+    "step": 1176,
+    "section": "DIGITAL BOOK HISTORY AND OVERVIEW",
+    "requirement": "Preserve existing Collection information.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1177",
+    "part": 7,
+    "step": 1177,
+    "section": "DIGITAL BOOK HISTORY AND OVERVIEW",
+    "requirement": "Preserve applicable Customer information.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1178",
+    "part": 7,
+    "step": 1178,
+    "section": "DIGITAL BOOK HISTORY AND OVERVIEW",
+    "requirement": "Preserve applicable receipt information.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1179",
+    "part": 7,
+    "step": 1179,
+    "section": "DIGITAL BOOK HISTORY AND OVERVIEW",
+    "requirement": "Preserve applicable Collection amounts.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1180",
+    "part": 7,
+    "step": 1180,
+    "section": "DIGITAL BOOK HISTORY AND OVERVIEW",
+    "requirement": "Preserve applicable Collection dates.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1181",
+    "part": 7,
+    "step": 1181,
+    "section": "DIGITAL BOOK HISTORY AND OVERVIEW",
+    "requirement": "Preserve applicable collecting Profile information.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1182",
+    "part": 7,
+    "step": 1182,
+    "section": "DIGITAL BOOK HISTORY AND OVERVIEW",
+    "requirement": "Preserve applicable Payment method information.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1183",
+    "part": 7,
+    "step": 1183,
+    "section": "DIGITAL BOOK HISTORY AND OVERVIEW",
+    "requirement": "Preserve existing Collection search functionality.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1184",
+    "part": 7,
+    "step": 1184,
+    "section": "DIGITAL BOOK HISTORY AND OVERVIEW",
+    "requirement": "Preserve existing Collection filters.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1185",
+    "part": 7,
+    "step": 1185,
+    "section": "DIGITAL BOOK HISTORY AND OVERVIEW",
+    "requirement": "Preserve applicable authorized export functionality.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1186",
+    "part": 7,
+    "step": 1186,
+    "section": "DIGITAL BOOK HISTORY AND OVERVIEW",
+    "requirement": "Keep Digital Payment Collection View Access separate from Payment operational access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1187",
+    "part": 7,
+    "step": 1187,
+    "section": "DIGITAL BOOK HISTORY AND OVERVIEW",
+    "requirement": "Do not grant unauthorized Collection editing.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1188",
+    "part": 7,
+    "step": 1188,
+    "section": "DIGITAL BOOK HISTORY AND OVERVIEW",
+    "requirement": "Do not grant unauthorized Collection deletion.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1189",
+    "part": 7,
+    "step": 1189,
+    "section": "DIGITAL BOOK HISTORY AND OVERVIEW",
+    "requirement": "Do not grant unauthorized financial adjustments.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1190",
+    "part": 7,
+    "step": 1190,
+    "section": "DIGITAL BOOK HISTORY AND OVERVIEW",
+    "requirement": "Do not confuse Digital Payment Collection access with the Office Profile's own Collection section.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1191",
+    "part": 7,
+    "step": 1191,
+    "section": "DIGITAL BOOK HISTORY AND OVERVIEW",
+    "requirement": "Preserve the Office Profile Collection section as View Only.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1192",
+    "part": 7,
+    "step": 1192,
+    "section": "DIGITAL BOOK HISTORY AND OVERVIEW",
+    "requirement": "Maintain consistent information between Payment records and Collection records.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1193",
+    "part": 7,
+    "step": 1193,
+    "section": "DIGITAL BOOK HISTORY AND OVERVIEW",
+    "requirement": "Do not create duplicate financial entries when displaying Collections in multiple sections.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1194",
+    "part": 7,
+    "step": 1194,
+    "section": "PURPOSE CONFIGURATION",
+    "requirement": "Preserve the existing Digital Payment Purpose configuration.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1195",
+    "part": 7,
+    "step": 1195,
+    "section": "PURPOSE CONFIGURATION",
+    "requirement": "Preserve existing configured Purpose records.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1196",
+    "part": 7,
+    "step": 1196,
+    "section": "PURPOSE CONFIGURATION",
+    "requirement": "Preserve authorized administrative Purpose management.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1197",
+    "part": 7,
+    "step": 1197,
+    "section": "PURPOSE CONFIGURATION",
+    "requirement": "Hide the Purpose management tab from Office users.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1198",
+    "part": 7,
+    "step": 1198,
+    "section": "PURPOSE CONFIGURATION",
+    "requirement": "Do not allow Office users to create unauthorized Purpose configurations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1199",
+    "part": 7,
+    "step": 1199,
+    "section": "PURPOSE CONFIGURATION",
+    "requirement": "Do not allow Office users to edit configured Purpose records.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1200",
+    "part": 7,
+    "step": 1200,
+    "section": "PURPOSE CONFIGURATION",
+    "requirement": "Do not allow Office users to delete configured Purpose records.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1201",
+    "part": 7,
+    "step": 1201,
+    "section": "PURPOSE CONFIGURATION",
+    "requirement": "Display applicable configured Purpose options during authorized receipt creation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1202",
+    "part": 7,
+    "step": 1202,
+    "section": "PURPOSE CONFIGURATION",
+    "requirement": "Allow Office users to select applicable configured Purpose options.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1203",
+    "part": 7,
+    "step": 1203,
+    "section": "PURPOSE CONFIGURATION",
+    "requirement": "Preserve applicable Purpose-related receipt fields.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1204",
+    "part": 7,
+    "step": 1204,
+    "section": "PURPOSE CONFIGURATION",
+    "requirement": "Preserve applicable Purpose notes.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1205",
+    "part": 7,
+    "step": 1205,
+    "section": "PURPOSE CONFIGURATION",
+    "requirement": "Include the selected Purpose information in the applicable receipt.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1206",
+    "part": 7,
+    "step": 1206,
+    "section": "PURPOSE CONFIGURATION",
+    "requirement": "Include applicable Purpose notes when sharing the Customer receipt through the existing WhatsApp sharing workflow.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1207",
+    "part": 7,
+    "step": 1207,
+    "section": "PURPOSE CONFIGURATION",
+    "requirement": "Preserve the existing supported receipt-sharing format.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1208",
+    "part": 7,
+    "step": 1208,
+    "section": "PURPOSE CONFIGURATION",
+    "requirement": "Preserve historical Purpose information in completed receipts.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1209",
+    "part": 7,
+    "step": 1209,
+    "section": "PURPOSE CONFIGURATION",
+    "requirement": "Do not retrospectively change completed receipt Purpose information when configurations change.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1210",
+    "part": 7,
+    "step": 1210,
+    "section": "PURPOSE CONFIGURATION",
+    "requirement": "Preserve Management's Purpose management View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1211",
+    "part": 7,
+    "step": 1211,
+    "section": "PURPOSE CONFIGURATION",
+    "requirement": "Do not grant Management additional Purpose management operations beyond its authorized permissions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1212",
+    "part": 7,
+    "step": 1212,
+    "section": "PURPOSE CONFIGURATION",
+    "requirement": "Distinguish using a configured Purpose from managing Purpose configurations.\nDIGITAL PAYMENT — HANDOVER",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1213",
+    "part": 7,
+    "step": 1213,
+    "section": "PURPOSE CONFIGURATION",
+    "requirement": "Provide Office users with their own Digital Payment Handover View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1214",
+    "part": 7,
+    "step": 1214,
+    "section": "PURPOSE CONFIGURATION",
+    "requirement": "Display the applicable Office Profile's Handover information.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1215",
+    "part": 7,
+    "step": 1215,
+    "section": "PURPOSE CONFIGURATION",
+    "requirement": "Display applicable Cash balances.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1216",
+    "part": 7,
+    "step": 1216,
+    "section": "PURPOSE CONFIGURATION",
+    "requirement": "Display applicable Bank balances.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1217",
+    "part": 7,
+    "step": 1217,
+    "section": "PURPOSE CONFIGURATION",
+    "requirement": "Display applicable Handover status.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1218",
+    "part": 7,
+    "step": 1218,
+    "section": "PURPOSE CONFIGURATION",
+    "requirement": "Preserve applicable Handover History.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1219",
+    "part": 7,
+    "step": 1219,
+    "section": "PURPOSE CONFIGURATION",
+    "requirement": "Restrict Office Handover viewing to its authorized scope.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1220",
+    "part": 7,
+    "step": 1220,
+    "section": "PURPOSE CONFIGURATION",
+    "requirement": "Do not grant Office users Handover Done permission.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1221",
+    "part": 7,
+    "step": 1221,
+    "section": "PURPOSE CONFIGURATION",
+    "requirement": "Do not allow Office users to confirm Handover completion.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1222",
+    "part": 7,
+    "step": 1222,
+    "section": "PURPOSE CONFIGURATION",
+    "requirement": "Do not allow Office users to reset Handover balances manually.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1223",
+    "part": 7,
+    "step": 1223,
+    "section": "PURPOSE CONFIGURATION",
+    "requirement": "Do not allow Office users to modify confirmed Handover records.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1224",
+    "part": 7,
+    "step": 1224,
+    "section": "PURPOSE CONFIGURATION",
+    "requirement": "Preserve Cashier's exclusive Handover Done authority.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1225",
+    "part": 7,
+    "step": 1225,
+    "section": "PURPOSE CONFIGURATION",
+    "requirement": "Preserve Management's additional Handover View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1226",
+    "part": 7,
+    "step": 1226,
+    "section": "PURPOSE CONFIGURATION",
+    "requirement": "Preserve Admin Handover View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1227",
+    "part": 7,
+    "step": 1227,
+    "section": "PURPOSE CONFIGURATION",
+    "requirement": "Apply the detailed Handover rules specified in Part 09.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1228",
+    "part": 7,
+    "step": 1228,
+    "section": "RECEIPT PRINTING AND SHARING",
+    "requirement": "Preserve existing authorized receipt viewing.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1229",
+    "part": 7,
+    "step": 1229,
+    "section": "RECEIPT PRINTING AND SHARING",
+    "requirement": "Preserve applicable receipt Print functionality.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1230",
+    "part": 7,
+    "step": 1230,
+    "section": "RECEIPT PRINTING AND SHARING",
+    "requirement": "Preserve applicable receipt Download functionality.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1231",
+    "part": 7,
+    "step": 1231,
+    "section": "RECEIPT PRINTING AND SHARING",
+    "requirement": "Preserve applicable receipt Share functionality.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1232",
+    "part": 7,
+    "step": 1232,
+    "section": "RECEIPT PRINTING AND SHARING",
+    "requirement": "Preserve applicable PDF receipt generation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1233",
+    "part": 7,
+    "step": 1233,
+    "section": "RECEIPT PRINTING AND SHARING",
+    "requirement": "Include the correct Customer information in receipts.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1234",
+    "part": 7,
+    "step": 1234,
+    "section": "RECEIPT PRINTING AND SHARING",
+    "requirement": "Include the correct receipt number.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1235",
+    "part": 7,
+    "step": 1235,
+    "section": "RECEIPT PRINTING AND SHARING",
+    "requirement": "Include the correct Payment amount.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1236",
+    "part": 7,
+    "step": 1236,
+    "section": "RECEIPT PRINTING AND SHARING",
+    "requirement": "Include the correct Payment date.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1237",
+    "part": 7,
+    "step": 1237,
+    "section": "RECEIPT PRINTING AND SHARING",
+    "requirement": "Include applicable Purpose information.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1238",
+    "part": 7,
+    "step": 1238,
+    "section": "RECEIPT PRINTING AND SHARING",
+    "requirement": "Include applicable Purpose notes.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1239",
+    "part": 7,
+    "step": 1239,
+    "section": "RECEIPT PRINTING AND SHARING",
+    "requirement": "Preserve actual transaction operator attribution.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1240",
+    "part": 7,
+    "step": 1240,
+    "section": "RECEIPT PRINTING AND SHARING",
+    "requirement": "Preserve the existing supported WhatsApp sharing workflow.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1241",
+    "part": 7,
+    "step": 1241,
+    "section": "RECEIPT PRINTING AND SHARING",
+    "requirement": "Use actual supported device-sharing functionality.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1242",
+    "part": 7,
+    "step": 1242,
+    "section": "RECEIPT PRINTING AND SHARING",
+    "requirement": "Provide the existing applicable download-and-attach fallback when direct file sharing is unavailable.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1243",
+    "part": 7,
+    "step": 1243,
+    "section": "RECEIPT PRINTING AND SHARING",
+    "requirement": "Do not claim that a receipt was successfully delivered without confirmation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1244",
+    "part": 7,
+    "step": 1244,
+    "section": "RECEIPT PRINTING AND SHARING",
+    "requirement": "Do not generate duplicate Payment transactions when printing or sharing a receipt.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1245",
+    "part": 7,
+    "step": 1245,
+    "section": "DEPARTMENT ACCESS RESTRICTIONS",
+    "requirement": "Provide the specified Digital Payment operational permissions to Office.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1246",
+    "part": 7,
+    "step": 1246,
+    "section": "DEPARTMENT ACCESS RESTRICTIONS",
+    "requirement": "Provide the same authorized Office operational permissions to Management.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1247",
+    "part": 7,
+    "step": 1247,
+    "section": "DEPARTMENT ACCESS RESTRICTIONS",
+    "requirement": "Do not expand Management receipt stock usage beyond its authorized allocation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1248",
+    "part": 7,
+    "step": 1248,
+    "section": "DEPARTMENT ACCESS RESTRICTIONS",
+    "requirement": "Exclude Field Executive users from unauthorized Digital Payment operations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1249",
+    "part": 7,
+    "step": 1249,
+    "section": "DEPARTMENT ACCESS RESTRICTIONS",
+    "requirement": "Exclude PRO users from unauthorized Digital Payment operations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1250",
+    "part": 7,
+    "step": 1250,
+    "section": "DEPARTMENT ACCESS RESTRICTIONS",
+    "requirement": "Exclude Other Departments from Digital Payment access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1251",
+    "part": 7,
+    "step": 1251,
+    "section": "DEPARTMENT ACCESS RESTRICTIONS",
+    "requirement": "Restrict Cashier Digital Payment access exclusively to Handover.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1252",
+    "part": 7,
+    "step": 1252,
+    "section": "DEPARTMENT ACCESS RESTRICTIONS",
+    "requirement": "Do not grant Cashier access to Payment creation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1253",
+    "part": 7,
+    "step": 1253,
+    "section": "DEPARTMENT ACCESS RESTRICTIONS",
+    "requirement": "Do not grant Cashier access to Digital Payment Customers outside necessary Handover information.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1254",
+    "part": 7,
+    "step": 1254,
+    "section": "DEPARTMENT ACCESS RESTRICTIONS",
+    "requirement": "Do not grant Cashier access to unrelated Collection operations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1255",
+    "part": 7,
+    "step": 1255,
+    "section": "DEPARTMENT ACCESS RESTRICTIONS",
+    "requirement": "Do not grant Cashier Purpose management access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1256",
+    "part": 7,
+    "step": 1256,
+    "section": "DEPARTMENT ACCESS RESTRICTIONS",
+    "requirement": "Do not grant Cashier Digital Book stock usage.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1257",
+    "part": 7,
+    "step": 1257,
+    "section": "DEPARTMENT ACCESS RESTRICTIONS",
+    "requirement": "Apply only the currently active Department's operational permissions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1258",
+    "part": 7,
+    "step": 1258,
+    "section": "DEPARTMENT ACCESS RESTRICTIONS",
+    "requirement": "Prevent unauthorized Digital Payment operations through Department Switching.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1259",
+    "part": 7,
+    "step": 1259,
+    "section": "DEPARTMENT ACCESS RESTRICTIONS",
+    "requirement": "Preserve authorized administrative Digital Payment functions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1260",
+    "part": 7,
+    "step": 1260,
+    "section": "DEPARTMENT ACCESS RESTRICTIONS",
+    "requirement": "Preserve the exclusive Cashier Handover Done restriction even for Admin.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1261",
+    "part": 7,
+    "step": 1261,
+    "section": "DATA INTEGRITY AND VALIDATION",
+    "requirement": "Record the actual User ID for every Digital Payment transaction.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1262",
+    "part": 7,
+    "step": 1262,
+    "section": "DATA INTEGRITY AND VALIDATION",
+    "requirement": "Record the actual operating Profile ID.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1263",
+    "part": 7,
+    "step": 1263,
+    "section": "DATA INTEGRITY AND VALIDATION",
+    "requirement": "Record the active operational Department.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1264",
+    "part": 7,
+    "step": 1264,
+    "section": "DATA INTEGRITY AND VALIDATION",
+    "requirement": "Record the applicable Digital Book ID.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1265",
+    "part": 7,
+    "step": 1265,
+    "section": "DATA INTEGRITY AND VALIDATION",
+    "requirement": "Record the applicable receipt identity.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1266",
+    "part": 7,
+    "step": 1266,
+    "section": "DATA INTEGRITY AND VALIDATION",
+    "requirement": "Record the applicable Customer ID.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1267",
+    "part": 7,
+    "step": 1267,
+    "section": "DATA INTEGRITY AND VALIDATION",
+    "requirement": "Record the transaction date and time.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1268",
+    "part": 7,
+    "step": 1268,
+    "section": "DATA INTEGRITY AND VALIDATION",
+    "requirement": "Preserve the original Customer ownership.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1269",
+    "part": 7,
+    "step": 1269,
+    "section": "DATA INTEGRITY AND VALIDATION",
+    "requirement": "Preserve original transaction attribution after Department Switching.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1270",
+    "part": 7,
+    "step": 1270,
+    "section": "DATA INTEGRITY AND VALIDATION",
+    "requirement": "Prevent duplicate receipt stock deductions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1271",
+    "part": 7,
+    "step": 1271,
+    "section": "DATA INTEGRITY AND VALIDATION",
+    "requirement": "Prevent duplicate financial entries.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1272",
+    "part": 7,
+    "step": 1272,
+    "section": "DATA INTEGRITY AND VALIDATION",
+    "requirement": "Prevent duplicate Collection entries.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1273",
+    "part": 7,
+    "step": 1273,
+    "section": "DATA INTEGRITY AND VALIDATION",
+    "requirement": "Prevent duplicate Handover balance updates.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1274",
+    "part": 7,
+    "step": 1274,
+    "section": "DATA INTEGRITY AND VALIDATION",
+    "requirement": "Preserve valid receipt stock when a transaction fails.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1275",
+    "part": 7,
+    "step": 1275,
+    "section": "DATA INTEGRITY AND VALIDATION",
+    "requirement": "Preserve valid financial balances when a transaction fails.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1276",
+    "part": 7,
+    "step": 1276,
+    "section": "DATA INTEGRITY AND VALIDATION",
+    "requirement": "Process related financial and stock updates consistently and atomically wherever supported.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1277",
+    "part": 7,
+    "step": 1277,
+    "section": "DATA INTEGRITY AND VALIDATION",
+    "requirement": "Preserve existing valid offline Digital Payment functionality.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1278",
+    "part": 7,
+    "step": 1278,
+    "section": "DATA INTEGRITY AND VALIDATION",
+    "requirement": "Preserve original transaction attribution during synchronization.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1279",
+    "part": 7,
+    "step": 1279,
+    "section": "DATA INTEGRITY AND VALIDATION",
+    "requirement": "Prevent duplicate transactions during synchronization retries.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1280",
+    "part": 7,
+    "step": 1280,
+    "section": "DATA INTEGRITY AND VALIDATION",
+    "requirement": "Preserve Digital Book and receipt records during Backup and Restore.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1281",
+    "part": 7,
+    "step": 1281,
+    "section": "DATA INTEGRITY AND VALIDATION",
+    "requirement": "Preserve completed Digital Payment transaction history.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1282",
+    "part": 7,
+    "step": 1282,
+    "section": "DATA INTEGRITY AND VALIDATION",
+    "requirement": "Preserve existing applicable Digital Payment Reports.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1283",
+    "part": 7,
+    "step": 1283,
+    "section": "DATA INTEGRITY AND VALIDATION",
+    "requirement": "Maintain consistent financial information across Payment, Collection, Handover and Reports.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1284",
+    "part": 7,
+    "step": 1284,
+    "section": "DATA INTEGRITY AND VALIDATION",
+    "requirement": "Enforce permissions at the actual operation level.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1285",
+    "part": 7,
+    "step": 1285,
+    "section": "DATA INTEGRITY AND VALIDATION",
+    "requirement": "Prevent unauthorized access through direct navigation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1286",
+    "part": 7,
+    "step": 1286,
+    "section": "DATA INTEGRITY AND VALIDATION",
+    "requirement": "Prevent unauthorized access through previously opened screens.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P07-1287",
+    "part": 7,
+    "step": 1287,
+    "section": "DATA INTEGRITY AND VALIDATION",
+    "requirement": "Include every applicable Digital Payment requirement in the cumulative Master Checklist.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  }
+]

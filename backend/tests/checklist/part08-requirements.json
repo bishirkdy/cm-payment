@@ -1,0 +1,2405 @@
+[
+  {
+    "id": "CM-P08-1288",
+    "part": 8,
+    "step": 1288,
+    "section": "MANAGEMENT ACCESS PRINCIPLE",
+    "requirement": "Provide complete Software View Access to the Management Department.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1289",
+    "part": 8,
+    "step": 1289,
+    "section": "MANAGEMENT ACCESS PRINCIPLE",
+    "requirement": "Provide all authorized Office Department operational permissions to Management.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1290",
+    "part": 8,
+    "step": 1290,
+    "section": "MANAGEMENT ACCESS PRINCIPLE",
+    "requirement": "Combine complete Software View Access with Office operational permissions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1291",
+    "part": 8,
+    "step": 1291,
+    "section": "MANAGEMENT ACCESS PRINCIPLE",
+    "requirement": "Do not interpret complete Software View Access as complete operational authority.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1292",
+    "part": 8,
+    "step": 1292,
+    "section": "MANAGEMENT ACCESS PRINCIPLE",
+    "requirement": "Do not grant Management unrestricted administrative authority.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1293",
+    "part": 8,
+    "step": 1293,
+    "section": "MANAGEMENT ACCESS PRINCIPLE",
+    "requirement": "Apply Management permissions when Management is the active operational Department.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1294",
+    "part": 8,
+    "step": 1294,
+    "section": "MANAGEMENT ACCESS PRINCIPLE",
+    "requirement": "Preserve Management as an independent Department configuration.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1295",
+    "part": 8,
+    "step": 1295,
+    "section": "MANAGEMENT ACCESS PRINCIPLE",
+    "requirement": "Maintain the distinction between Management User permissions and Management Profile business rules.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1296",
+    "part": 8,
+    "step": 1296,
+    "section": "COMPLETE SOFTWARE VIEW ACCESS",
+    "requirement": "Provide View Access to all applicable existing Main Tabs.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1297",
+    "part": 8,
+    "step": 1297,
+    "section": "COMPLETE SOFTWARE VIEW ACCESS",
+    "requirement": "Provide View Access to all applicable existing Sub Tabs.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1298",
+    "part": 8,
+    "step": 1298,
+    "section": "COMPLETE SOFTWARE VIEW ACCESS",
+    "requirement": "Provide View Access to all applicable existing Subdivisions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1299",
+    "part": 8,
+    "step": 1299,
+    "section": "COMPLETE SOFTWARE VIEW ACCESS",
+    "requirement": "Provide View Access to all applicable existing Subheadings.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1300",
+    "part": 8,
+    "step": 1300,
+    "section": "COMPLETE SOFTWARE VIEW ACCESS",
+    "requirement": "Provide View Access to applicable records across all Departments.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1301",
+    "part": 8,
+    "step": 1301,
+    "section": "COMPLETE SOFTWARE VIEW ACCESS",
+    "requirement": "Provide View Access to Field Executive records.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1302",
+    "part": 8,
+    "step": 1302,
+    "section": "COMPLETE SOFTWARE VIEW ACCESS",
+    "requirement": "Provide View Access to PRO records.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1303",
+    "part": 8,
+    "step": 1303,
+    "section": "COMPLETE SOFTWARE VIEW ACCESS",
+    "requirement": "Provide View Access to Office records.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1304",
+    "part": 8,
+    "step": 1304,
+    "section": "COMPLETE SOFTWARE VIEW ACCESS",
+    "requirement": "Provide View Access to Management records.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1305",
+    "part": 8,
+    "step": 1305,
+    "section": "COMPLETE SOFTWARE VIEW ACCESS",
+    "requirement": "Provide View Access to applicable Cashier records.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1306",
+    "part": 8,
+    "step": 1306,
+    "section": "COMPLETE SOFTWARE VIEW ACCESS",
+    "requirement": "Provide View Access to applicable Other Department records.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1307",
+    "part": 8,
+    "step": 1307,
+    "section": "COMPLETE SOFTWARE VIEW ACCESS",
+    "requirement": "Preserve existing Department-specific record applicability.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1308",
+    "part": 8,
+    "step": 1308,
+    "section": "COMPLETE SOFTWARE VIEW ACCESS",
+    "requirement": "Do not create nonexistent records merely to provide View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1309",
+    "part": 8,
+    "step": 1309,
+    "section": "COMPLETE SOFTWARE VIEW ACCESS",
+    "requirement": "Extend applicable Management View Access to future software sections.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1310",
+    "part": 8,
+    "step": 1310,
+    "section": "COMPLETE SOFTWARE VIEW ACCESS",
+    "requirement": "Do not expose passwords.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1311",
+    "part": 8,
+    "step": 1311,
+    "section": "COMPLETE SOFTWARE VIEW ACCESS",
+    "requirement": "Do not expose authentication secrets.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1312",
+    "part": 8,
+    "step": 1312,
+    "section": "COMPLETE SOFTWARE VIEW ACCESS",
+    "requirement": "Do not expose protected security credentials.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1313",
+    "part": 8,
+    "step": 1313,
+    "section": "CONTACTS AND PROFILE ACCESS",
+    "requirement": "Provide the complete Contacts section.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1314",
+    "part": 8,
+    "step": 1314,
+    "section": "CONTACTS AND PROFILE ACCESS",
+    "requirement": "Provide the People list.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1315",
+    "part": 8,
+    "step": 1315,
+    "section": "CONTACTS AND PROFILE ACCESS",
+    "requirement": "Provide the Profile list.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1316",
+    "part": 8,
+    "step": 1316,
+    "section": "CONTACTS AND PROFILE ACCESS",
+    "requirement": "Allow Management to view applicable People records.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1317",
+    "part": 8,
+    "step": 1317,
+    "section": "CONTACTS AND PROFILE ACCESS",
+    "requirement": "Allow Management to view applicable Profile records.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1318",
+    "part": 8,
+    "step": 1318,
+    "section": "CONTACTS AND PROFILE ACCESS",
+    "requirement": "Allow Management to view Profiles across all Departments.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1319",
+    "part": 8,
+    "step": 1319,
+    "section": "CONTACTS AND PROFILE ACCESS",
+    "requirement": "Do not restrict Management viewing exclusively to its own Profile.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1320",
+    "part": 8,
+    "step": 1320,
+    "section": "CONTACTS AND PROFILE ACCESS",
+    "requirement": "Provide complete applicable Personal Information View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1321",
+    "part": 8,
+    "step": 1321,
+    "section": "CONTACTS AND PROFILE ACCESS",
+    "requirement": "Provide complete applicable Work Information View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1322",
+    "part": 8,
+    "step": 1322,
+    "section": "CONTACTS AND PROFILE ACCESS",
+    "requirement": "Provide Department information View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1323",
+    "part": 8,
+    "step": 1323,
+    "section": "CONTACTS AND PROFILE ACCESS",
+    "requirement": "Provide Location information View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1324",
+    "part": 8,
+    "step": 1324,
+    "section": "CONTACTS AND PROFILE ACCESS",
+    "requirement": "Provide Work Location information View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1325",
+    "part": 8,
+    "step": 1325,
+    "section": "CONTACTS AND PROFILE ACCESS",
+    "requirement": "Provide Salary Information View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1326",
+    "part": 8,
+    "step": 1326,
+    "section": "CONTACTS AND PROFILE ACCESS",
+    "requirement": "Provide Period configuration View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1327",
+    "part": 8,
+    "step": 1327,
+    "section": "CONTACTS AND PROFILE ACCESS",
+    "requirement": "Provide General Commission View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1328",
+    "part": 8,
+    "step": 1328,
+    "section": "CONTACTS AND PROFILE ACCESS",
+    "requirement": "Provide Special Commission View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1329",
+    "part": 8,
+    "step": 1329,
+    "section": "CONTACTS AND PROFILE ACCESS",
+    "requirement": "Provide Allowance information View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1330",
+    "part": 8,
+    "step": 1330,
+    "section": "CONTACTS AND PROFILE ACCESS",
+    "requirement": "Provide Partner Ledger View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1331",
+    "part": 8,
+    "step": 1331,
+    "section": "CONTACTS AND PROFILE ACCESS",
+    "requirement": "Provide Boxes View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1332",
+    "part": 8,
+    "step": 1332,
+    "section": "CONTACTS AND PROFILE ACCESS",
+    "requirement": "Provide Collection View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1333",
+    "part": 8,
+    "step": 1333,
+    "section": "CONTACTS AND PROFILE ACCESS",
+    "requirement": "Provide Bank information View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1334",
+    "part": 8,
+    "step": 1334,
+    "section": "CONTACTS AND PROFILE ACCESS",
+    "requirement": "Provide Old Balance View Access wherever applicable.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1335",
+    "part": 8,
+    "step": 1335,
+    "section": "CONTACTS AND PROFILE ACCESS",
+    "requirement": "Provide Attendance View Access wherever applicable.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1336",
+    "part": 8,
+    "step": 1336,
+    "section": "CONTACTS AND PROFILE ACCESS",
+    "requirement": "Provide special Calendar View Access wherever applicable.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1337",
+    "part": 8,
+    "step": 1337,
+    "section": "CONTACTS AND PROFILE ACCESS",
+    "requirement": "Preserve other existing applicable Profile sections.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1338",
+    "part": 8,
+    "step": 1338,
+    "section": "CONTACTS AND PROFILE ACCESS",
+    "requirement": "Preserve historical Profile information after Department changes.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1339",
+    "part": 8,
+    "step": 1339,
+    "section": "CONTACTS AND PROFILE ACCESS",
+    "requirement": "Do not grant unauthorized Profile editing.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1340",
+    "part": 8,
+    "step": 1340,
+    "section": "CONTACTS AND PROFILE ACCESS",
+    "requirement": "Do not grant unauthorized Profile deletion.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1341",
+    "part": 8,
+    "step": 1341,
+    "section": "CONTACTS AND PROFILE ACCESS",
+    "requirement": "Do not grant unauthorized Department reassignment.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1342",
+    "part": 8,
+    "step": 1342,
+    "section": "CONTACTS AND PROFILE ACCESS",
+    "requirement": "Do not grant unauthorized Salary Information modification.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1343",
+    "part": 8,
+    "step": 1343,
+    "section": "CONTACTS AND PROFILE ACCESS",
+    "requirement": "Do not grant unauthorized Period modification.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1344",
+    "part": 8,
+    "step": 1344,
+    "section": "CONTACTS AND PROFILE ACCESS",
+    "requirement": "Do not grant unauthorized Commission modification.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1345",
+    "part": 8,
+    "step": 1345,
+    "section": "CONTACTS AND PROFILE ACCESS",
+    "requirement": "Do not grant unauthorized Allowance modification.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1346",
+    "part": 8,
+    "step": 1346,
+    "section": "CONTACTS AND PROFILE ACCESS",
+    "requirement": "Do not grant unauthorized Bank information modification.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1347",
+    "part": 8,
+    "step": 1347,
+    "section": "OFFICE OPERATIONAL PERMISSION INHERITANCE",
+    "requirement": "Grant Management all authorized Office operational permissions specified in Parts 05, 06 and 07.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1348",
+    "part": 8,
+    "step": 1348,
+    "section": "OFFICE OPERATIONAL PERMISSION INHERITANCE",
+    "requirement": "Preserve the operational restrictions associated with those Office permissions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1349",
+    "part": 8,
+    "step": 1349,
+    "section": "OFFICE OPERATIONAL PERMISSION INHERITANCE",
+    "requirement": "Preserve the authorized record scope associated with each inherited operation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1350",
+    "part": 8,
+    "step": 1350,
+    "section": "OFFICE OPERATIONAL PERMISSION INHERITANCE",
+    "requirement": "Preserve the applicable validation rules associated with each inherited operation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1351",
+    "part": 8,
+    "step": 1351,
+    "section": "OFFICE OPERATIONAL PERMISSION INHERITANCE",
+    "requirement": "Apply future authorized Office operational permission changes to Management.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1352",
+    "part": 8,
+    "step": 1352,
+    "section": "OFFICE OPERATIONAL PERMISSION INHERITANCE",
+    "requirement": "Do not automatically inherit unrelated administrative permissions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1353",
+    "part": 8,
+    "step": 1353,
+    "section": "OFFICE OPERATIONAL PERMISSION INHERITANCE",
+    "requirement": "Do not automatically inherit Field Executive or PRO-specific business rules.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1354",
+    "part": 8,
+    "step": 1354,
+    "section": "OFFICE OPERATIONAL PERMISSION INHERITANCE",
+    "requirement": "Do not automatically inherit Other Department Type-wise Book replacement rules.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1355",
+    "part": 8,
+    "step": 1355,
+    "section": "OFFICE OPERATIONAL PERMISSION INHERITANCE",
+    "requirement": "Preserve existing valid Management Profile business rules unless explicitly changed.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1356",
+    "part": 8,
+    "step": 1356,
+    "section": "MANAGEMENT BOXES OPERATIONS",
+    "requirement": "Provide the complete common Boxes operational permissions specified in Part 05.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1357",
+    "part": 8,
+    "step": 1357,
+    "section": "MANAGEMENT BOXES OPERATIONS",
+    "requirement": "Allow authorized Box Order operations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1358",
+    "part": 8,
+    "step": 1358,
+    "section": "MANAGEMENT BOXES OPERATIONS",
+    "requirement": "Allow authorized Customer Box Issue.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1359",
+    "part": 8,
+    "step": 1359,
+    "section": "MANAGEMENT BOXES OPERATIONS",
+    "requirement": "Allow authorized Customer Box Return.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1360",
+    "part": 8,
+    "step": 1360,
+    "section": "MANAGEMENT BOXES OPERATIONS",
+    "requirement": "Allow authorized Add Collection operations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1361",
+    "part": 8,
+    "step": 1361,
+    "section": "MANAGEMENT BOXES OPERATIONS",
+    "requirement": "Allow Customer Box Issue from the Management Profile's authorized available stock.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1362",
+    "part": 8,
+    "step": 1362,
+    "section": "MANAGEMENT BOXES OPERATIONS",
+    "requirement": "Do not allow unauthorized use of another Profile's available Box stock.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1363",
+    "part": 8,
+    "step": 1363,
+    "section": "MANAGEMENT BOXES OPERATIONS",
+    "requirement": "Allow authorized cross-profile Customer search.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1364",
+    "part": 8,
+    "step": 1364,
+    "section": "MANAGEMENT BOXES OPERATIONS",
+    "requirement": "Allow authorized cross-profile Customer Box Issue.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1365",
+    "part": 8,
+    "step": 1365,
+    "section": "MANAGEMENT BOXES OPERATIONS",
+    "requirement": "Allow authorized cross-profile Customer Box Return.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1366",
+    "part": 8,
+    "step": 1366,
+    "section": "MANAGEMENT BOXES OPERATIONS",
+    "requirement": "Allow authorized cross-profile Collection.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1367",
+    "part": 8,
+    "step": 1367,
+    "section": "MANAGEMENT BOXES OPERATIONS",
+    "requirement": "Preserve original Customer ownership.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1368",
+    "part": 8,
+    "step": 1368,
+    "section": "MANAGEMENT BOXES OPERATIONS",
+    "requirement": "Preserve original Customer creation information.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1369",
+    "part": 8,
+    "step": 1369,
+    "section": "MANAGEMENT BOXES OPERATIONS",
+    "requirement": "Record the actual operating Profile.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1370",
+    "part": 8,
+    "step": 1370,
+    "section": "MANAGEMENT BOXES OPERATIONS",
+    "requirement": "Record the actual User and active Department.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1371",
+    "part": 8,
+    "step": 1371,
+    "section": "MANAGEMENT BOXES OPERATIONS",
+    "requirement": "Preserve applicable inter-profile Box Return rules.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1372",
+    "part": 8,
+    "step": 1372,
+    "section": "MANAGEMENT BOXES OPERATIONS",
+    "requirement": "Preserve applicable Box stock movement rules.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1373",
+    "part": 8,
+    "step": 1373,
+    "section": "MANAGEMENT BOXES OPERATIONS",
+    "requirement": "Provide complete applicable Issued Boxes View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1374",
+    "part": 8,
+    "step": 1374,
+    "section": "MANAGEMENT BOXES OPERATIONS",
+    "requirement": "Provide complete applicable Box History View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1375",
+    "part": 8,
+    "step": 1375,
+    "section": "MANAGEMENT BOXES OPERATIONS",
+    "requirement": "Provide complete applicable Customer View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1376",
+    "part": 8,
+    "step": 1376,
+    "section": "MANAGEMENT BOXES OPERATIONS",
+    "requirement": "Provide complete applicable Collection Tracking View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1377",
+    "part": 8,
+    "step": 1377,
+    "section": "MANAGEMENT BOXES OPERATIONS",
+    "requirement": "Provide complete applicable Collected by Others View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1378",
+    "part": 8,
+    "step": 1378,
+    "section": "MANAGEMENT BOXES OPERATIONS",
+    "requirement": "Provide applicable Print, Download and Share functionality.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1379",
+    "part": 8,
+    "step": 1379,
+    "section": "MANAGEMENT BOXES OPERATIONS",
+    "requirement": "Do not grant unauthorized administrative Box Issue authority.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1380",
+    "part": 8,
+    "step": 1380,
+    "section": "MANAGEMENT BOXES OPERATIONS",
+    "requirement": "Do not grant unauthorized administrative Box Return authority.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1381",
+    "part": 8,
+    "step": 1381,
+    "section": "MANAGEMENT BOXES OPERATIONS",
+    "requirement": "Do not allow unrestricted Box stock modification.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1382",
+    "part": 8,
+    "step": 1382,
+    "section": "MANAGEMENT DIGITAL PAYMENT OPERATIONS",
+    "requirement": "Provide Transactions → Digital Payment access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1383",
+    "part": 8,
+    "step": 1383,
+    "section": "MANAGEMENT DIGITAL PAYMENT OPERATIONS",
+    "requirement": "Provide the authorized Office Payment operational permissions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1384",
+    "part": 8,
+    "step": 1384,
+    "section": "MANAGEMENT DIGITAL PAYMENT OPERATIONS",
+    "requirement": "Allow receipt creation using the Management Profile's own authorized Digital Book allocation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1385",
+    "part": 8,
+    "step": 1385,
+    "section": "MANAGEMENT DIGITAL PAYMENT OPERATIONS",
+    "requirement": "Allow receipt creation using its authorized available receipt stock.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1386",
+    "part": 8,
+    "step": 1386,
+    "section": "MANAGEMENT DIGITAL PAYMENT OPERATIONS",
+    "requirement": "Do not allow receipt creation using another Profile's Digital Books.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1387",
+    "part": 8,
+    "step": 1387,
+    "section": "MANAGEMENT DIGITAL PAYMENT OPERATIONS",
+    "requirement": "Do not allow unauthorized use of another Profile's receipt stock.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1388",
+    "part": 8,
+    "step": 1388,
+    "section": "MANAGEMENT DIGITAL PAYMENT OPERATIONS",
+    "requirement": "Preserve applicable receipt and leaf number validations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1389",
+    "part": 8,
+    "step": 1389,
+    "section": "MANAGEMENT DIGITAL PAYMENT OPERATIONS",
+    "requirement": "Provide complete applicable Digital Payment Customer View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1390",
+    "part": 8,
+    "step": 1390,
+    "section": "MANAGEMENT DIGITAL PAYMENT OPERATIONS",
+    "requirement": "Allow authorized Customer search and selection.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1391",
+    "part": 8,
+    "step": 1391,
+    "section": "MANAGEMENT DIGITAL PAYMENT OPERATIONS",
+    "requirement": "Provide complete applicable Digital Payment Collection View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1392",
+    "part": 8,
+    "step": 1392,
+    "section": "MANAGEMENT DIGITAL PAYMENT OPERATIONS",
+    "requirement": "Preserve existing authorized Customer operations inherited from Office.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1393",
+    "part": 8,
+    "step": 1393,
+    "section": "MANAGEMENT DIGITAL PAYMENT OPERATIONS",
+    "requirement": "Prevent unauthorized Customer modification.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1394",
+    "part": 8,
+    "step": 1394,
+    "section": "MANAGEMENT DIGITAL PAYMENT OPERATIONS",
+    "requirement": "Prevent unauthorized Customer deletion.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1395",
+    "part": 8,
+    "step": 1395,
+    "section": "MANAGEMENT DIGITAL PAYMENT OPERATIONS",
+    "requirement": "Preserve applicable Digital Payment calculations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1396",
+    "part": 8,
+    "step": 1396,
+    "section": "MANAGEMENT DIGITAL PAYMENT OPERATIONS",
+    "requirement": "Preserve applicable receipt generation functionality.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1397",
+    "part": 8,
+    "step": 1397,
+    "section": "MANAGEMENT DIGITAL PAYMENT OPERATIONS",
+    "requirement": "Preserve applicable receipt Print functionality.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1398",
+    "part": 8,
+    "step": 1398,
+    "section": "MANAGEMENT DIGITAL PAYMENT OPERATIONS",
+    "requirement": "Preserve applicable receipt Download functionality.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1399",
+    "part": 8,
+    "step": 1399,
+    "section": "MANAGEMENT DIGITAL PAYMENT OPERATIONS",
+    "requirement": "Preserve applicable receipt Share functionality.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1400",
+    "part": 8,
+    "step": 1400,
+    "section": "MANAGEMENT DIGITAL PAYMENT OPERATIONS",
+    "requirement": "Provide Purpose configuration View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1401",
+    "part": 8,
+    "step": 1401,
+    "section": "MANAGEMENT DIGITAL PAYMENT OPERATIONS",
+    "requirement": "Do not grant unauthorized Purpose creation authority.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1402",
+    "part": 8,
+    "step": 1402,
+    "section": "MANAGEMENT DIGITAL PAYMENT OPERATIONS",
+    "requirement": "Do not grant unauthorized Purpose modification authority.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1403",
+    "part": 8,
+    "step": 1403,
+    "section": "MANAGEMENT DIGITAL PAYMENT OPERATIONS",
+    "requirement": "Do not grant unauthorized Purpose deletion authority.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1404",
+    "part": 8,
+    "step": 1404,
+    "section": "MANAGEMENT DIGITAL PAYMENT OPERATIONS",
+    "requirement": "Allow selection of configured Purpose options during authorized receipt creation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1405",
+    "part": 8,
+    "step": 1405,
+    "section": "MANAGEMENT DIGITAL PAYMENT OPERATIONS",
+    "requirement": "Preserve applicable Purpose notes.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1406",
+    "part": 8,
+    "step": 1406,
+    "section": "MANAGEMENT DIGITAL PAYMENT OPERATIONS",
+    "requirement": "Include applicable Purpose information in receipt sharing.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1407",
+    "part": 8,
+    "step": 1407,
+    "section": "MANAGEMENT DIGITAL PAYMENT OPERATIONS",
+    "requirement": "Preserve actual supported WhatsApp sharing functionality.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1408",
+    "part": 8,
+    "step": 1408,
+    "section": "MANAGEMENT DIGITAL PAYMENT OPERATIONS",
+    "requirement": "Preserve complete Digital Payment transaction history.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1409",
+    "part": 8,
+    "step": 1409,
+    "section": "INVENTORY VIEW ACCESS",
+    "requirement": "Provide complete applicable Inventory View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1410",
+    "part": 8,
+    "step": 1410,
+    "section": "INVENTORY VIEW ACCESS",
+    "requirement": "Provide Physical Books View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1411",
+    "part": 8,
+    "step": 1411,
+    "section": "INVENTORY VIEW ACCESS",
+    "requirement": "Provide Digital Books View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1412",
+    "part": 8,
+    "step": 1412,
+    "section": "INVENTORY VIEW ACCESS",
+    "requirement": "Provide Boxes View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1413",
+    "part": 8,
+    "step": 1413,
+    "section": "INVENTORY VIEW ACCESS",
+    "requirement": "Provide applicable Book Type View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1414",
+    "part": 8,
+    "step": 1414,
+    "section": "INVENTORY VIEW ACCESS",
+    "requirement": "Provide applicable Book Stock View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1415",
+    "part": 8,
+    "step": 1415,
+    "section": "INVENTORY VIEW ACCESS",
+    "requirement": "Provide applicable Book Issue View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1416",
+    "part": 8,
+    "step": 1416,
+    "section": "INVENTORY VIEW ACCESS",
+    "requirement": "Provide applicable Book Return View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1417",
+    "part": 8,
+    "step": 1417,
+    "section": "INVENTORY VIEW ACCESS",
+    "requirement": "Provide applicable Urgent Issue View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1418",
+    "part": 8,
+    "step": 1418,
+    "section": "INVENTORY VIEW ACCESS",
+    "requirement": "Provide applicable Parcel Generate View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1419",
+    "part": 8,
+    "step": 1419,
+    "section": "INVENTORY VIEW ACCESS",
+    "requirement": "Provide applicable Digital Book Issue and Return View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1420",
+    "part": 8,
+    "step": 1420,
+    "section": "INVENTORY VIEW ACCESS",
+    "requirement": "Provide applicable Box Issue and Return View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1421",
+    "part": 8,
+    "step": 1421,
+    "section": "INVENTORY VIEW ACCESS",
+    "requirement": "Provide applicable Inventory History View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1422",
+    "part": 8,
+    "step": 1422,
+    "section": "INVENTORY VIEW ACCESS",
+    "requirement": "Do not grant administrative Physical Book Issue authority.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1423",
+    "part": 8,
+    "step": 1423,
+    "section": "INVENTORY VIEW ACCESS",
+    "requirement": "Do not grant administrative Physical Book Return authority.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1424",
+    "part": 8,
+    "step": 1424,
+    "section": "INVENTORY VIEW ACCESS",
+    "requirement": "Do not grant administrative Urgent Book Issue authority.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1425",
+    "part": 8,
+    "step": 1425,
+    "section": "INVENTORY VIEW ACCESS",
+    "requirement": "Do not grant administrative Digital Book Issue authority.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1426",
+    "part": 8,
+    "step": 1426,
+    "section": "INVENTORY VIEW ACCESS",
+    "requirement": "Do not grant administrative Digital Book Return authority.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1427",
+    "part": 8,
+    "step": 1427,
+    "section": "INVENTORY VIEW ACCESS",
+    "requirement": "Do not grant unauthorized Inventory generation authority.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1428",
+    "part": 8,
+    "step": 1428,
+    "section": "INVENTORY VIEW ACCESS",
+    "requirement": "Preserve explicitly authorized Office operational exceptions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1429",
+    "part": 8,
+    "step": 1429,
+    "section": "TRANSACTIONS VIEW ACCESS",
+    "requirement": "Provide complete applicable Transactions View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1430",
+    "part": 8,
+    "step": 1430,
+    "section": "TRANSACTIONS VIEW ACCESS",
+    "requirement": "Provide Field Bill View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1431",
+    "part": 8,
+    "step": 1431,
+    "section": "TRANSACTIONS VIEW ACCESS",
+    "requirement": "Provide Non-Field Bill View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1432",
+    "part": 8,
+    "step": 1432,
+    "section": "TRANSACTIONS VIEW ACCESS",
+    "requirement": "Provide Pending Bill View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1433",
+    "part": 8,
+    "step": 1433,
+    "section": "TRANSACTIONS VIEW ACCESS",
+    "requirement": "Provide completed Bill View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1434",
+    "part": 8,
+    "step": 1434,
+    "section": "TRANSACTIONS VIEW ACCESS",
+    "requirement": "Provide applicable Bill History View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1435",
+    "part": 8,
+    "step": 1435,
+    "section": "TRANSACTIONS VIEW ACCESS",
+    "requirement": "Provide applicable Commission and Allowance information.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1436",
+    "part": 8,
+    "step": 1436,
+    "section": "TRANSACTIONS VIEW ACCESS",
+    "requirement": "Provide applicable Debt and Balance information.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1437",
+    "part": 8,
+    "step": 1437,
+    "section": "TRANSACTIONS VIEW ACCESS",
+    "requirement": "Provide applicable Advance information.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1438",
+    "part": 8,
+    "step": 1438,
+    "section": "TRANSACTIONS VIEW ACCESS",
+    "requirement": "Provide applicable Category information.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1439",
+    "part": 8,
+    "step": 1439,
+    "section": "TRANSACTIONS VIEW ACCESS",
+    "requirement": "Provide applicable Permission Letter information.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1440",
+    "part": 8,
+    "step": 1440,
+    "section": "TRANSACTIONS VIEW ACCESS",
+    "requirement": "Do not grant administrative Field Bill creation authority.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1441",
+    "part": 8,
+    "step": 1441,
+    "section": "TRANSACTIONS VIEW ACCESS",
+    "requirement": "Do not grant administrative Non-Field Bill creation authority.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1442",
+    "part": 8,
+    "step": 1442,
+    "section": "TRANSACTIONS VIEW ACCESS",
+    "requirement": "Do not grant unauthorized Bill editing authority.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1443",
+    "part": 8,
+    "step": 1443,
+    "section": "TRANSACTIONS VIEW ACCESS",
+    "requirement": "Do not grant unauthorized Bill completion authority.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1444",
+    "part": 8,
+    "step": 1444,
+    "section": "TRANSACTIONS VIEW ACCESS",
+    "requirement": "Do not grant unauthorized Bill cancellation authority.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1445",
+    "part": 8,
+    "step": 1445,
+    "section": "TRANSACTIONS VIEW ACCESS",
+    "requirement": "Do not grant unauthorized Bill deletion authority.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1446",
+    "part": 8,
+    "step": 1446,
+    "section": "TRANSACTIONS VIEW ACCESS",
+    "requirement": "Preserve authorized Digital Payment receipt operations independently.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1447",
+    "part": 8,
+    "step": 1447,
+    "section": "PAYMENTS, VOUCHERS AND CASHBOOK",
+    "requirement": "Provide complete applicable Payments View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1448",
+    "part": 8,
+    "step": 1448,
+    "section": "PAYMENTS, VOUCHERS AND CASHBOOK",
+    "requirement": "Provide applicable Payments History View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1449",
+    "part": 8,
+    "step": 1449,
+    "section": "PAYMENTS, VOUCHERS AND CASHBOOK",
+    "requirement": "Provide complete applicable Vouchers View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1450",
+    "part": 8,
+    "step": 1450,
+    "section": "PAYMENTS, VOUCHERS AND CASHBOOK",
+    "requirement": "Provide applicable Voucher History View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1451",
+    "part": 8,
+    "step": 1451,
+    "section": "PAYMENTS, VOUCHERS AND CASHBOOK",
+    "requirement": "Provide complete applicable Cashbook View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1452",
+    "part": 8,
+    "step": 1452,
+    "section": "PAYMENTS, VOUCHERS AND CASHBOOK",
+    "requirement": "Provide applicable Opening Balance View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1453",
+    "part": 8,
+    "step": 1453,
+    "section": "PAYMENTS, VOUCHERS AND CASHBOOK",
+    "requirement": "Provide applicable Income and Expense View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1454",
+    "part": 8,
+    "step": 1454,
+    "section": "PAYMENTS, VOUCHERS AND CASHBOOK",
+    "requirement": "Provide applicable Cash and Bank balance View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1455",
+    "part": 8,
+    "step": 1455,
+    "section": "PAYMENTS, VOUCHERS AND CASHBOOK",
+    "requirement": "Provide applicable financial transaction details.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1456",
+    "part": 8,
+    "step": 1456,
+    "section": "PAYMENTS, VOUCHERS AND CASHBOOK",
+    "requirement": "Do not grant administrative Payments operational authority.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1457",
+    "part": 8,
+    "step": 1457,
+    "section": "PAYMENTS, VOUCHERS AND CASHBOOK",
+    "requirement": "Do not grant administrative Voucher creation authority.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1458",
+    "part": 8,
+    "step": 1458,
+    "section": "PAYMENTS, VOUCHERS AND CASHBOOK",
+    "requirement": "Do not grant unauthorized Voucher editing authority.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1459",
+    "part": 8,
+    "step": 1459,
+    "section": "PAYMENTS, VOUCHERS AND CASHBOOK",
+    "requirement": "Do not grant unauthorized Cashbook editing authority.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1460",
+    "part": 8,
+    "step": 1460,
+    "section": "PAYMENTS, VOUCHERS AND CASHBOOK",
+    "requirement": "Do not grant unauthorized Opening Balance modification.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1461",
+    "part": 8,
+    "step": 1461,
+    "section": "PAYMENTS, VOUCHERS AND CASHBOOK",
+    "requirement": "Do not grant unauthorized financial adjustments.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1462",
+    "part": 8,
+    "step": 1462,
+    "section": "SLR, CATEGORY AND TRANSFER",
+    "requirement": "Provide applicable SLR View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1463",
+    "part": 8,
+    "step": 1463,
+    "section": "SLR, CATEGORY AND TRANSFER",
+    "requirement": "Provide applicable SLR Advance View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1464",
+    "part": 8,
+    "step": 1464,
+    "section": "SLR, CATEGORY AND TRANSFER",
+    "requirement": "Provide applicable SLR Attendance View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1465",
+    "part": 8,
+    "step": 1465,
+    "section": "SLR, CATEGORY AND TRANSFER",
+    "requirement": "Preserve the actual existing SLR module structure.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1466",
+    "part": 8,
+    "step": 1466,
+    "section": "SLR, CATEGORY AND TRANSFER",
+    "requirement": "Provide applicable SLR Payment History View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1467",
+    "part": 8,
+    "step": 1467,
+    "section": "SLR, CATEGORY AND TRANSFER",
+    "requirement": "Do not grant SLR operational authority.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1468",
+    "part": 8,
+    "step": 1468,
+    "section": "SLR, CATEGORY AND TRANSFER",
+    "requirement": "Preserve SLR applicability restrictions for Field Executive and PRO profiles.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1469",
+    "part": 8,
+    "step": 1469,
+    "section": "SLR, CATEGORY AND TRANSFER",
+    "requirement": "Provide complete applicable Management Category View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1470",
+    "part": 8,
+    "step": 1470,
+    "section": "SLR, CATEGORY AND TRANSFER",
+    "requirement": "Provide applicable Category History View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1471",
+    "part": 8,
+    "step": 1471,
+    "section": "SLR, CATEGORY AND TRANSFER",
+    "requirement": "Do not grant unauthorized Category modification authority.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1472",
+    "part": 8,
+    "step": 1472,
+    "section": "SLR, CATEGORY AND TRANSFER",
+    "requirement": "Provide applicable Transfer View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1473",
+    "part": 8,
+    "step": 1473,
+    "section": "SLR, CATEGORY AND TRANSFER",
+    "requirement": "Provide applicable Transfer History View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1474",
+    "part": 8,
+    "step": 1474,
+    "section": "SLR, CATEGORY AND TRANSFER",
+    "requirement": "Do not grant unauthorized Transfer operational authority.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1475",
+    "part": 8,
+    "step": 1475,
+    "section": "SLR, CATEGORY AND TRANSFER",
+    "requirement": "Preserve applicable Field Executive and PRO-specific Transfer restrictions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1476",
+    "part": 8,
+    "step": 1476,
+    "section": "HANDOVER VIEW ACCESS",
+    "requirement": "Provide complete applicable Digital Payment Handover View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1477",
+    "part": 8,
+    "step": 1477,
+    "section": "HANDOVER VIEW ACCESS",
+    "requirement": "Provide complete applicable Admin Handover View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1478",
+    "part": 8,
+    "step": 1478,
+    "section": "HANDOVER VIEW ACCESS",
+    "requirement": "Allow Management to view Handover records of all applicable Profiles.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1479",
+    "part": 8,
+    "step": 1479,
+    "section": "HANDOVER VIEW ACCESS",
+    "requirement": "Provide applicable Profile search.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1480",
+    "part": 8,
+    "step": 1480,
+    "section": "HANDOVER VIEW ACCESS",
+    "requirement": "Display applicable Cash balances.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1481",
+    "part": 8,
+    "step": 1481,
+    "section": "HANDOVER VIEW ACCESS",
+    "requirement": "Display applicable Bank balances.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1482",
+    "part": 8,
+    "step": 1482,
+    "section": "HANDOVER VIEW ACCESS",
+    "requirement": "Display applicable Handover status.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1483",
+    "part": 8,
+    "step": 1483,
+    "section": "HANDOVER VIEW ACCESS",
+    "requirement": "Display applicable Handover History.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1484",
+    "part": 8,
+    "step": 1484,
+    "section": "HANDOVER VIEW ACCESS",
+    "requirement": "Do not grant Management Handover Done permission.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1485",
+    "part": 8,
+    "step": 1485,
+    "section": "HANDOVER VIEW ACCESS",
+    "requirement": "Do not allow Management to confirm Handover completion.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1486",
+    "part": 8,
+    "step": 1486,
+    "section": "HANDOVER VIEW ACCESS",
+    "requirement": "Do not allow Management to reset Handover balances.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1487",
+    "part": 8,
+    "step": 1487,
+    "section": "HANDOVER VIEW ACCESS",
+    "requirement": "Do not allow unauthorized Handover creation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1488",
+    "part": 8,
+    "step": 1488,
+    "section": "HANDOVER VIEW ACCESS",
+    "requirement": "Do not allow unauthorized Handover editing.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1489",
+    "part": 8,
+    "step": 1489,
+    "section": "HANDOVER VIEW ACCESS",
+    "requirement": "Do not allow unauthorized Handover approval.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1490",
+    "part": 8,
+    "step": 1490,
+    "section": "HANDOVER VIEW ACCESS",
+    "requirement": "Do not allow unauthorized Handover cancellation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1491",
+    "part": 8,
+    "step": 1491,
+    "section": "HANDOVER VIEW ACCESS",
+    "requirement": "Do not allow unauthorized Handover deletion.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1492",
+    "part": 8,
+    "step": 1492,
+    "section": "HANDOVER VIEW ACCESS",
+    "requirement": "Preserve Cashier's exclusive Handover Done authority.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1493",
+    "part": 8,
+    "step": 1493,
+    "section": "HANDOVER VIEW ACCESS",
+    "requirement": "Do not override Cashier exclusivity through complete Software View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1494",
+    "part": 8,
+    "step": 1494,
+    "section": "REPORTS, SEARCH AND HISTORY",
+    "requirement": "Provide complete applicable Reports View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1495",
+    "part": 8,
+    "step": 1495,
+    "section": "REPORTS, SEARCH AND HISTORY",
+    "requirement": "Provide applicable People and Profile Reports.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1496",
+    "part": 8,
+    "step": 1496,
+    "section": "REPORTS, SEARCH AND HISTORY",
+    "requirement": "Provide applicable Department Reports.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1497",
+    "part": 8,
+    "step": 1497,
+    "section": "REPORTS, SEARCH AND HISTORY",
+    "requirement": "Provide applicable Inventory Reports.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1498",
+    "part": 8,
+    "step": 1498,
+    "section": "REPORTS, SEARCH AND HISTORY",
+    "requirement": "Provide applicable Financial Reports.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1499",
+    "part": 8,
+    "step": 1499,
+    "section": "REPORTS, SEARCH AND HISTORY",
+    "requirement": "Provide applicable Income Reports.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1500",
+    "part": 8,
+    "step": 1500,
+    "section": "REPORTS, SEARCH AND HISTORY",
+    "requirement": "Provide applicable Balance and Advance Reports.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1501",
+    "part": 8,
+    "step": 1501,
+    "section": "REPORTS, SEARCH AND HISTORY",
+    "requirement": "Provide applicable Attendance Reports.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1502",
+    "part": 8,
+    "step": 1502,
+    "section": "REPORTS, SEARCH AND HISTORY",
+    "requirement": "Provide applicable Category Reports.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1503",
+    "part": 8,
+    "step": 1503,
+    "section": "REPORTS, SEARCH AND HISTORY",
+    "requirement": "Provide applicable Book and Box Reports.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1504",
+    "part": 8,
+    "step": 1504,
+    "section": "REPORTS, SEARCH AND HISTORY",
+    "requirement": "Preserve applicable Report filters.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1505",
+    "part": 8,
+    "step": 1505,
+    "section": "REPORTS, SEARCH AND HISTORY",
+    "requirement": "Preserve applicable date range selection.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1506",
+    "part": 8,
+    "step": 1506,
+    "section": "REPORTS, SEARCH AND HISTORY",
+    "requirement": "Provide complete applicable Search access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1507",
+    "part": 8,
+    "step": 1507,
+    "section": "REPORTS, SEARCH AND HISTORY",
+    "requirement": "Provide Physical Book Search.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1508",
+    "part": 8,
+    "step": 1508,
+    "section": "REPORTS, SEARCH AND HISTORY",
+    "requirement": "Provide Digital Book Search.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1509",
+    "part": 8,
+    "step": 1509,
+    "section": "REPORTS, SEARCH AND HISTORY",
+    "requirement": "Provide Leaf Number Search.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1510",
+    "part": 8,
+    "step": 1510,
+    "section": "REPORTS, SEARCH AND HISTORY",
+    "requirement": "Provide applicable Location Search across all Departments.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1511",
+    "part": 8,
+    "step": 1511,
+    "section": "REPORTS, SEARCH AND HISTORY",
+    "requirement": "Provide applicable administrative and transaction History View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1512",
+    "part": 8,
+    "step": 1512,
+    "section": "REPORTS, SEARCH AND HISTORY",
+    "requirement": "Preserve applicable Print functionality.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1513",
+    "part": 8,
+    "step": 1513,
+    "section": "REPORTS, SEARCH AND HISTORY",
+    "requirement": "Preserve applicable Download functionality.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1514",
+    "part": 8,
+    "step": 1514,
+    "section": "REPORTS, SEARCH AND HISTORY",
+    "requirement": "Preserve applicable Share functionality.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1515",
+    "part": 8,
+    "step": 1515,
+    "section": "REPORTS, SEARCH AND HISTORY",
+    "requirement": "Restrict exports to authorized information.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1516",
+    "part": 8,
+    "step": 1516,
+    "section": "REPORTS, SEARCH AND HISTORY",
+    "requirement": "Prevent unauthorized record modification through Reports or Search.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1517",
+    "part": 8,
+    "step": 1517,
+    "section": "ADMINISTRATION AND SECURITY",
+    "requirement": "Provide applicable Administration View Access without exposing protected credentials.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1518",
+    "part": 8,
+    "step": 1518,
+    "section": "ADMINISTRATION AND SECURITY",
+    "requirement": "Provide applicable Department configuration View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1519",
+    "part": 8,
+    "step": 1519,
+    "section": "ADMINISTRATION AND SECURITY",
+    "requirement": "Provide applicable User Management View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1520",
+    "part": 8,
+    "step": 1520,
+    "section": "ADMINISTRATION AND SECURITY",
+    "requirement": "Provide applicable Role and Permission configuration View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1521",
+    "part": 8,
+    "step": 1521,
+    "section": "ADMINISTRATION AND SECURITY",
+    "requirement": "Do not grant unauthorized User creation authority.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1522",
+    "part": 8,
+    "step": 1522,
+    "section": "ADMINISTRATION AND SECURITY",
+    "requirement": "Do not grant unauthorized User modification authority.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1523",
+    "part": 8,
+    "step": 1523,
+    "section": "ADMINISTRATION AND SECURITY",
+    "requirement": "Do not grant unauthorized Department creation authority.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1524",
+    "part": 8,
+    "step": 1524,
+    "section": "ADMINISTRATION AND SECURITY",
+    "requirement": "Do not grant unauthorized Department modification authority.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1525",
+    "part": 8,
+    "step": 1525,
+    "section": "ADMINISTRATION AND SECURITY",
+    "requirement": "Do not grant unauthorized Role modification authority.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1526",
+    "part": 8,
+    "step": 1526,
+    "section": "ADMINISTRATION AND SECURITY",
+    "requirement": "Do not grant unauthorized Permission modification authority.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1527",
+    "part": 8,
+    "step": 1527,
+    "section": "ADMINISTRATION AND SECURITY",
+    "requirement": "Do not allow Management users to increase their own permissions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1528",
+    "part": 8,
+    "step": 1528,
+    "section": "ADMINISTRATION AND SECURITY",
+    "requirement": "Do not allow Management users to assign themselves additional Departments.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1529",
+    "part": 8,
+    "step": 1529,
+    "section": "ADMINISTRATION AND SECURITY",
+    "requirement": "Prevent unauthorized administrative operations through direct navigation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1530",
+    "part": 8,
+    "step": 1530,
+    "section": "ADMINISTRATION AND SECURITY",
+    "requirement": "Prevent unauthorized administrative operations through direct function execution.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1531",
+    "part": 8,
+    "step": 1531,
+    "section": "ADMINISTRATION AND SECURITY",
+    "requirement": "Prevent unauthorized operations through previously opened screens.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1532",
+    "part": 8,
+    "step": 1532,
+    "section": "ADMINISTRATION AND SECURITY",
+    "requirement": "Preserve applicable server-side authorization requirements.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1533",
+    "part": 8,
+    "step": 1533,
+    "section": "ADMINISTRATION AND SECURITY",
+    "requirement": "Do not rely exclusively on hidden buttons for permission enforcement.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1534",
+    "part": 8,
+    "step": 1534,
+    "section": "MULTI-DEPARTMENT MANAGEMENT USERS",
+    "requirement": "Allow a Management User to have additional authorized Department assignments.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1535",
+    "part": 8,
+    "step": 1535,
+    "section": "MULTI-DEPARTMENT MANAGEMENT USERS",
+    "requirement": "Apply Management permissions only when Management is the active operational Department.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1536",
+    "part": 8,
+    "step": 1536,
+    "section": "MULTI-DEPARTMENT MANAGEMENT USERS",
+    "requirement": "Do not combine Management permissions with another Department's permissions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1537",
+    "part": 8,
+    "step": 1537,
+    "section": "MULTI-DEPARTMENT MANAGEMENT USERS",
+    "requirement": "When the same User switches to Cashier, apply Cashier-only access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1538",
+    "part": 8,
+    "step": 1538,
+    "section": "MULTI-DEPARTMENT MANAGEMENT USERS",
+    "requirement": "Do not retain Management's complete Software View Access during the Cashier session.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1539",
+    "part": 8,
+    "step": 1539,
+    "section": "MULTI-DEPARTMENT MANAGEMENT USERS",
+    "requirement": "Do not retain Management's Office operational permissions during the Cashier session.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1540",
+    "part": 8,
+    "step": 1540,
+    "section": "MULTI-DEPARTMENT MANAGEMENT USERS",
+    "requirement": "Allow Handover Done only while the authorized Cashier Department is active.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1541",
+    "part": 8,
+    "step": 1541,
+    "section": "MULTI-DEPARTMENT MANAGEMENT USERS",
+    "requirement": "Remove Handover Done authority when switching back to Management.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1542",
+    "part": 8,
+    "step": 1542,
+    "section": "MULTI-DEPARTMENT MANAGEMENT USERS",
+    "requirement": "Preserve original transaction attribution after Department Switching.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1543",
+    "part": 8,
+    "step": 1543,
+    "section": "MULTI-DEPARTMENT MANAGEMENT USERS",
+    "requirement": "Apply the detailed Multi-Department requirements specified in Part 13.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1544",
+    "part": 8,
+    "step": 1544,
+    "section": "MANAGEMENT FINAL VALIDATION",
+    "requirement": "Verify complete applicable Software View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1545",
+    "part": 8,
+    "step": 1545,
+    "section": "MANAGEMENT FINAL VALIDATION",
+    "requirement": "Verify all inherited Office operational permissions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1546",
+    "part": 8,
+    "step": 1546,
+    "section": "MANAGEMENT FINAL VALIDATION",
+    "requirement": "Verify that additional View Access does not grant unauthorized editing.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1547",
+    "part": 8,
+    "step": 1547,
+    "section": "MANAGEMENT FINAL VALIDATION",
+    "requirement": "Verify that Management cannot perform Handover Done.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1548",
+    "part": 8,
+    "step": 1548,
+    "section": "MANAGEMENT FINAL VALIDATION",
+    "requirement": "Verify that Management cannot modify its own permissions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1549",
+    "part": 8,
+    "step": 1549,
+    "section": "MANAGEMENT FINAL VALIDATION",
+    "requirement": "Verify that Management cannot use another Profile's unauthorized stock.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1550",
+    "part": 8,
+    "step": 1550,
+    "section": "MANAGEMENT FINAL VALIDATION",
+    "requirement": "Preserve existing valid Management Profile business rules.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1551",
+    "part": 8,
+    "step": 1551,
+    "section": "MANAGEMENT FINAL VALIDATION",
+    "requirement": "Preserve historical records and financial transactions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1552",
+    "part": 8,
+    "step": 1552,
+    "section": "MANAGEMENT FINAL VALIDATION",
+    "requirement": "Preserve applicable Backup and Restore functionality.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1553",
+    "part": 8,
+    "step": 1553,
+    "section": "MANAGEMENT FINAL VALIDATION",
+    "requirement": "Preserve applicable synchronization functionality.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P08-1554",
+    "part": 8,
+    "step": 1554,
+    "section": "MANAGEMENT FINAL VALIDATION",
+    "requirement": "Include every applicable Management requirement in the cumulative Master Checklist.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  }
+]

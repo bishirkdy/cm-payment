@@ -1,0 +1,2432 @@
+[
+  {
+    "id": "CM-P010-1768",
+    "part": 10,
+    "step": 1768,
+    "section": "OTHER DEPARTMENT DEFINITION",
+    "requirement": "Apply the Other Department configuration to Departments other than Field Executive, PRO, Office, Management and Cashier.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1769",
+    "part": 10,
+    "step": 1769,
+    "section": "OTHER DEPARTMENT DEFINITION",
+    "requirement": "Preserve Admin as an independent system role.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1770",
+    "part": 10,
+    "step": 1770,
+    "section": "OTHER DEPARTMENT DEFINITION",
+    "requirement": "Support existing and future Other Departments.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1771",
+    "part": 10,
+    "step": 1771,
+    "section": "OTHER DEPARTMENT DEFINITION",
+    "requirement": "Allow Admin to create new Departments manually.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1772",
+    "part": 10,
+    "step": 1772,
+    "section": "OTHER DEPARTMENT DEFINITION",
+    "requirement": "Apply the Other Department default configuration when an applicable new Department is created.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1773",
+    "part": 10,
+    "step": 1773,
+    "section": "OTHER DEPARTMENT DEFINITION",
+    "requirement": "Do not automatically create additional Departments.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1774",
+    "part": 10,
+    "step": 1774,
+    "section": "OTHER DEPARTMENT DEFINITION",
+    "requirement": "Use stable Department IDs.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1775",
+    "part": 10,
+    "step": 1775,
+    "section": "OTHER DEPARTMENT DEFINITION",
+    "requirement": "Preserve Department configuration when its display name changes.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1776",
+    "part": 10,
+    "step": 1776,
+    "section": "OTHER DEPARTMENT DEFINITION",
+    "requirement": "Allow authorized Admin review of Department configurations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1777",
+    "part": 10,
+    "step": 1777,
+    "section": "OTHER DEPARTMENT DEFINITION",
+    "requirement": "Allow authorized customization subject to mandatory business restrictions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1778",
+    "part": 10,
+    "step": 1778,
+    "section": "OTHER DEPARTMENT DEFINITION",
+    "requirement": "Preserve Department configuration history.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1779",
+    "part": 10,
+    "step": 1779,
+    "section": "DEFAULT ACCESS PRINCIPLE",
+    "requirement": "Apply the authorized Office Department access configuration to Other Departments.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1780",
+    "part": 10,
+    "step": 1780,
+    "section": "DEFAULT ACCESS PRINCIPLE",
+    "requirement": "Exclude Digital Payment access from the Other Department default configuration.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1781",
+    "part": 10,
+    "step": 1781,
+    "section": "DEFAULT ACCESS PRINCIPLE",
+    "requirement": "Preserve the separately specified Type-wise Physical Book replacement rules.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1782",
+    "part": 10,
+    "step": 1782,
+    "section": "DEFAULT ACCESS PRINCIPLE",
+    "requirement": "Do not automatically apply Field Executive or PRO business rules.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1783",
+    "part": 10,
+    "step": 1783,
+    "section": "DEFAULT ACCESS PRINCIPLE",
+    "requirement": "Do not automatically grant Management's complete Software View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1784",
+    "part": 10,
+    "step": 1784,
+    "section": "DEFAULT ACCESS PRINCIPLE",
+    "requirement": "Do not automatically grant Cashier Handover permissions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1785",
+    "part": 10,
+    "step": 1785,
+    "section": "DEFAULT ACCESS PRINCIPLE",
+    "requirement": "Apply Other Department permissions only when the applicable Department is active.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1786",
+    "part": 10,
+    "step": 1786,
+    "section": "DEFAULT ACCESS PRINCIPLE",
+    "requirement": "Preserve independent Department Applicability, User Access Permissions and Business Rules.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1787",
+    "part": 10,
+    "step": 1787,
+    "section": "MAIN NAVIGATION AND PROFILE ACCESS",
+    "requirement": "Replace Contacts with Profile in the authorized main navigation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1788",
+    "part": 10,
+    "step": 1788,
+    "section": "MAIN NAVIGATION AND PROFILE ACCESS",
+    "requirement": "Open the User's own Profile directly.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1789",
+    "part": 10,
+    "step": 1789,
+    "section": "MAIN NAVIGATION AND PROFILE ACCESS",
+    "requirement": "Do not display the general People list.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1790",
+    "part": 10,
+    "step": 1790,
+    "section": "MAIN NAVIGATION AND PROFILE ACCESS",
+    "requirement": "Do not display the general Profile list.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1791",
+    "part": 10,
+    "step": 1791,
+    "section": "MAIN NAVIGATION AND PROFILE ACCESS",
+    "requirement": "Do not grant unrestricted access to other Profiles.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1792",
+    "part": 10,
+    "step": 1792,
+    "section": "MAIN NAVIGATION AND PROFILE ACCESS",
+    "requirement": "Provide Personal Information.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1793",
+    "part": 10,
+    "step": 1793,
+    "section": "MAIN NAVIGATION AND PROFILE ACCESS",
+    "requirement": "Provide Work Information.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1794",
+    "part": 10,
+    "step": 1794,
+    "section": "MAIN NAVIGATION AND PROFILE ACCESS",
+    "requirement": "Provide Boxes.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1795",
+    "part": 10,
+    "step": 1795,
+    "section": "MAIN NAVIGATION AND PROFILE ACCESS",
+    "requirement": "Provide Collection.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1796",
+    "part": 10,
+    "step": 1796,
+    "section": "MAIN NAVIGATION AND PROFILE ACCESS",
+    "requirement": "Provide Bank.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1797",
+    "part": 10,
+    "step": 1797,
+    "section": "MAIN NAVIGATION AND PROFILE ACCESS",
+    "requirement": "Display applicable Personal Information.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1798",
+    "part": 10,
+    "step": 1798,
+    "section": "MAIN NAVIGATION AND PROFILE ACCESS",
+    "requirement": "Display Department information under Work Information.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1799",
+    "part": 10,
+    "step": 1799,
+    "section": "MAIN NAVIGATION AND PROFILE ACCESS",
+    "requirement": "Do not display Work Location management.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1800",
+    "part": 10,
+    "step": 1800,
+    "section": "MAIN NAVIGATION AND PROFILE ACCESS",
+    "requirement": "Do not display Add Location.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1801",
+    "part": 10,
+    "step": 1801,
+    "section": "MAIN NAVIGATION AND PROFILE ACCESS",
+    "requirement": "Preserve applicable Personal Information address details.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1802",
+    "part": 10,
+    "step": 1802,
+    "section": "MAIN NAVIGATION AND PROFILE ACCESS",
+    "requirement": "Do not display Salary Information.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1803",
+    "part": 10,
+    "step": 1803,
+    "section": "MAIN NAVIGATION AND PROFILE ACCESS",
+    "requirement": "Do not display Period configuration.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1804",
+    "part": 10,
+    "step": 1804,
+    "section": "MAIN NAVIGATION AND PROFILE ACCESS",
+    "requirement": "Do not display General Commission configuration.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1805",
+    "part": 10,
+    "step": 1805,
+    "section": "MAIN NAVIGATION AND PROFILE ACCESS",
+    "requirement": "Do not display Special Commission configuration.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1806",
+    "part": 10,
+    "step": 1806,
+    "section": "MAIN NAVIGATION AND PROFILE ACCESS",
+    "requirement": "Do not display Allowance configuration.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1807",
+    "part": 10,
+    "step": 1807,
+    "section": "MAIN NAVIGATION AND PROFILE ACCESS",
+    "requirement": "Do not display Partner Ledger.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1808",
+    "part": 10,
+    "step": 1808,
+    "section": "MAIN NAVIGATION AND PROFILE ACCESS",
+    "requirement": "Do not display Old Balance.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1809",
+    "part": 10,
+    "step": 1809,
+    "section": "MAIN NAVIGATION AND PROFILE ACCESS",
+    "requirement": "Do not display the special Field Executive and PRO Calendar.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1810",
+    "part": 10,
+    "step": 1810,
+    "section": "MAIN NAVIGATION AND PROFILE ACCESS",
+    "requirement": "Preserve protected historical information without granting unauthorized viewing.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1811",
+    "part": 10,
+    "step": 1811,
+    "section": "PROFILE OPERATIONAL RESTRICTIONS",
+    "requirement": "Personal Information shall remain View Only.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1812",
+    "part": 10,
+    "step": 1812,
+    "section": "PROFILE OPERATIONAL RESTRICTIONS",
+    "requirement": "Work Information shall remain View Only.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1813",
+    "part": 10,
+    "step": 1813,
+    "section": "PROFILE OPERATIONAL RESTRICTIONS",
+    "requirement": "Department information shall remain View Only.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1814",
+    "part": 10,
+    "step": 1814,
+    "section": "PROFILE OPERATIONAL RESTRICTIONS",
+    "requirement": "Collection shall remain View Only except explicitly authorized Box Collection operations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1815",
+    "part": 10,
+    "step": 1815,
+    "section": "PROFILE OPERATIONAL RESTRICTIONS",
+    "requirement": "Bank information shall remain View Only.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1816",
+    "part": 10,
+    "step": 1816,
+    "section": "PROFILE OPERATIONAL RESTRICTIONS",
+    "requirement": "Boxes shall provide the authorized operational permissions specified in Part 05.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1817",
+    "part": 10,
+    "step": 1817,
+    "section": "PROFILE OPERATIONAL RESTRICTIONS",
+    "requirement": "Prevent unauthorized Profile editing.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1818",
+    "part": 10,
+    "step": 1818,
+    "section": "PROFILE OPERATIONAL RESTRICTIONS",
+    "requirement": "Prevent unauthorized Department changes.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1819",
+    "part": 10,
+    "step": 1819,
+    "section": "PROFILE OPERATIONAL RESTRICTIONS",
+    "requirement": "Prevent unauthorized financial record modification.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1820",
+    "part": 10,
+    "step": 1820,
+    "section": "PROFILE OPERATIONAL RESTRICTIONS",
+    "requirement": "Preserve authorized Admin control over protected Profile information.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1821",
+    "part": 10,
+    "step": 1821,
+    "section": "BOXES AND CUSTOMER OPERATIONS",
+    "requirement": "Apply the complete common Boxes configuration specified in Part 05.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1822",
+    "part": 10,
+    "step": 1822,
+    "section": "BOXES AND CUSTOMER OPERATIONS",
+    "requirement": "Allow authorized Box Order operations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1823",
+    "part": 10,
+    "step": 1823,
+    "section": "BOXES AND CUSTOMER OPERATIONS",
+    "requirement": "Allow authorized Customer Box Issue.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1824",
+    "part": 10,
+    "step": 1824,
+    "section": "BOXES AND CUSTOMER OPERATIONS",
+    "requirement": "Allow authorized Customer Box Return.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1825",
+    "part": 10,
+    "step": 1825,
+    "section": "BOXES AND CUSTOMER OPERATIONS",
+    "requirement": "Allow authorized Add Collection operations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1826",
+    "part": 10,
+    "step": 1826,
+    "section": "BOXES AND CUSTOMER OPERATIONS",
+    "requirement": "Allow Customer Box Issue from the Profile's authorized available stock.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1827",
+    "part": 10,
+    "step": 1827,
+    "section": "BOXES AND CUSTOMER OPERATIONS",
+    "requirement": "Provide Issued Boxes View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1828",
+    "part": 10,
+    "step": 1828,
+    "section": "BOXES AND CUSTOMER OPERATIONS",
+    "requirement": "Provide Box History View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1829",
+    "part": 10,
+    "step": 1829,
+    "section": "BOXES AND CUSTOMER OPERATIONS",
+    "requirement": "Provide applicable Customers access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1830",
+    "part": 10,
+    "step": 1830,
+    "section": "BOXES AND CUSTOMER OPERATIONS",
+    "requirement": "Provide applicable Customer filters.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1831",
+    "part": 10,
+    "step": 1831,
+    "section": "BOXES AND CUSTOMER OPERATIONS",
+    "requirement": "Display applicable Customer Box Account information.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1832",
+    "part": 10,
+    "step": 1832,
+    "section": "BOXES AND CUSTOMER OPERATIONS",
+    "requirement": "Display applicable Customer Full Address information.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1833",
+    "part": 10,
+    "step": 1833,
+    "section": "BOXES AND CUSTOMER OPERATIONS",
+    "requirement": "Provide Collection Tracking View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1834",
+    "part": 10,
+    "step": 1834,
+    "section": "BOXES AND CUSTOMER OPERATIONS",
+    "requirement": "Provide Collected by Others View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1835",
+    "part": 10,
+    "step": 1835,
+    "section": "BOXES AND CUSTOMER OPERATIONS",
+    "requirement": "Provide applicable Print functionality.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1836",
+    "part": 10,
+    "step": 1836,
+    "section": "BOXES AND CUSTOMER OPERATIONS",
+    "requirement": "Provide applicable Download functionality.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1837",
+    "part": 10,
+    "step": 1837,
+    "section": "BOXES AND CUSTOMER OPERATIONS",
+    "requirement": "Provide applicable Share functionality.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1838",
+    "part": 10,
+    "step": 1838,
+    "section": "BOXES AND CUSTOMER OPERATIONS",
+    "requirement": "Allow authorized cross-profile Customer search.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1839",
+    "part": 10,
+    "step": 1839,
+    "section": "BOXES AND CUSTOMER OPERATIONS",
+    "requirement": "Allow authorized cross-profile Customer Box Issue.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1840",
+    "part": 10,
+    "step": 1840,
+    "section": "BOXES AND CUSTOMER OPERATIONS",
+    "requirement": "Allow authorized cross-profile Customer Box Return.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1841",
+    "part": 10,
+    "step": 1841,
+    "section": "BOXES AND CUSTOMER OPERATIONS",
+    "requirement": "Allow authorized cross-profile Collection.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1842",
+    "part": 10,
+    "step": 1842,
+    "section": "BOXES AND CUSTOMER OPERATIONS",
+    "requirement": "Preserve original Customer ownership.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1843",
+    "part": 10,
+    "step": 1843,
+    "section": "BOXES AND CUSTOMER OPERATIONS",
+    "requirement": "Preserve original Customer creation information.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1844",
+    "part": 10,
+    "step": 1844,
+    "section": "BOXES AND CUSTOMER OPERATIONS",
+    "requirement": "Record the actual operating Profile.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1845",
+    "part": 10,
+    "step": 1845,
+    "section": "BOXES AND CUSTOMER OPERATIONS",
+    "requirement": "Record the actual User and active Department.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1846",
+    "part": 10,
+    "step": 1846,
+    "section": "BOXES AND CUSTOMER OPERATIONS",
+    "requirement": "Preserve applicable inter-profile Box Return rules.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1847",
+    "part": 10,
+    "step": 1847,
+    "section": "BOXES AND CUSTOMER OPERATIONS",
+    "requirement": "Preserve applicable Box stock movement rules.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1848",
+    "part": 10,
+    "step": 1848,
+    "section": "BOXES AND CUSTOMER OPERATIONS",
+    "requirement": "Prevent duplicate Customer records.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1849",
+    "part": 10,
+    "step": 1849,
+    "section": "BOXES AND CUSTOMER OPERATIONS",
+    "requirement": "Preserve authorized administrative Box Issue and Return operations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1850",
+    "part": 10,
+    "step": 1850,
+    "section": "BOXES AND CUSTOMER OPERATIONS",
+    "requirement": "Do not apply Physical Book complete-return restrictions to Boxes.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1851",
+    "part": 10,
+    "step": 1851,
+    "section": "BOXES AND CUSTOMER OPERATIONS",
+    "requirement": "Do not apply Physical Book Type-wise replacement restrictions to Boxes.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1852",
+    "part": 10,
+    "step": 1852,
+    "section": "DIGITAL PAYMENT EXCLUSION",
+    "requirement": "Exclude Transactions → Digital Payment from Other Department navigation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1853",
+    "part": 10,
+    "step": 1853,
+    "section": "DIGITAL PAYMENT EXCLUSION",
+    "requirement": "Do not provide Digital Payment Payment access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1854",
+    "part": 10,
+    "step": 1854,
+    "section": "DIGITAL PAYMENT EXCLUSION",
+    "requirement": "Do not provide Digital Payment Customers access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1855",
+    "part": 10,
+    "step": 1855,
+    "section": "DIGITAL PAYMENT EXCLUSION",
+    "requirement": "Do not provide Digital Payment Collection access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1856",
+    "part": 10,
+    "step": 1856,
+    "section": "DIGITAL PAYMENT EXCLUSION",
+    "requirement": "Do not provide Digital Payment Purpose access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1857",
+    "part": 10,
+    "step": 1857,
+    "section": "DIGITAL PAYMENT EXCLUSION",
+    "requirement": "Do not provide Digital Payment Handover access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1858",
+    "part": 10,
+    "step": 1858,
+    "section": "DIGITAL PAYMENT EXCLUSION",
+    "requirement": "Do not grant Digital Payment receipt creation authority.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1859",
+    "part": 10,
+    "step": 1859,
+    "section": "DIGITAL PAYMENT EXCLUSION",
+    "requirement": "Do not grant Digital Book receipt stock usage authority.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1860",
+    "part": 10,
+    "step": 1860,
+    "section": "DIGITAL PAYMENT EXCLUSION",
+    "requirement": "Do not automatically grant Digital Book Issue eligibility.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1861",
+    "part": 10,
+    "step": 1861,
+    "section": "DIGITAL PAYMENT EXCLUSION",
+    "requirement": "Prevent Digital Payment access through direct navigation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1862",
+    "part": 10,
+    "step": 1862,
+    "section": "DIGITAL PAYMENT EXCLUSION",
+    "requirement": "Prevent Digital Payment operations through alternative function entry points.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1863",
+    "part": 10,
+    "step": 1863,
+    "section": "DIGITAL PAYMENT EXCLUSION",
+    "requirement": "Preserve ordinary Profile Collection functionality.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1864",
+    "part": 10,
+    "step": 1864,
+    "section": "DIGITAL PAYMENT EXCLUSION",
+    "requirement": "Preserve authorized Boxes Collection operations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1865",
+    "part": 10,
+    "step": 1865,
+    "section": "DIGITAL PAYMENT EXCLUSION",
+    "requirement": "Do not confuse Boxes Collection with Digital Payment Collection.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1866",
+    "part": 10,
+    "step": 1866,
+    "section": "DIGITAL PAYMENT EXCLUSION",
+    "requirement": "Preserve Digital Payment functionality for authorized Departments.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1867",
+    "part": 10,
+    "step": 1867,
+    "section": "DIGITAL PAYMENT EXCLUSION",
+    "requirement": "Preserve historical Digital Payment records when a Profile moves to an Other Department.\nPHYSICAL BOOK ISSUE — GENERAL RULE",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1868",
+    "part": 10,
+    "step": 1868,
+    "section": "DIGITAL PAYMENT EXCLUSION",
+    "requirement": "Allow authorized Admin users to issue Physical Books to eligible Other Department profiles.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1869",
+    "part": 10,
+    "step": 1869,
+    "section": "DIGITAL PAYMENT EXCLUSION",
+    "requirement": "Process applicable Physical Book Issue through Inventory → Book Issue.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1870",
+    "part": 10,
+    "step": 1870,
+    "section": "DIGITAL PAYMENT EXCLUSION",
+    "requirement": "Apply Type-wise Physical Book replacement eligibility.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1871",
+    "part": 10,
+    "step": 1871,
+    "section": "DIGITAL PAYMENT EXCLUSION",
+    "requirement": "Calculate replacement eligibility separately for each Profile.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1872",
+    "part": 10,
+    "step": 1872,
+    "section": "DIGITAL PAYMENT EXCLUSION",
+    "requirement": "Calculate replacement eligibility separately for each Book Type.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1873",
+    "part": 10,
+    "step": 1873,
+    "section": "DIGITAL PAYMENT EXCLUSION",
+    "requirement": "Do not require complete return of all previously issued physical books.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1874",
+    "part": 10,
+    "step": 1874,
+    "section": "DIGITAL PAYMENT EXCLUSION",
+    "requirement": "Allow eligible replacement Issue after partial Book Return.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1875",
+    "part": 10,
+    "step": 1875,
+    "section": "DIGITAL PAYMENT EXCLUSION",
+    "requirement": "Do not allow replacement quantities exceeding the applicable returned quantity credit.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1876",
+    "part": 10,
+    "step": 1876,
+    "section": "DIGITAL PAYMENT EXCLUSION",
+    "requirement": "Do not transfer replacement eligibility between different Book Types.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1877",
+    "part": 10,
+    "step": 1877,
+    "section": "DIGITAL PAYMENT EXCLUSION",
+    "requirement": "Preserve applicable stock validations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1878",
+    "part": 10,
+    "step": 1878,
+    "section": "DIGITAL PAYMENT EXCLUSION",
+    "requirement": "Preserve applicable Book Number and Serial Number validations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1879",
+    "part": 10,
+    "step": 1879,
+    "section": "DIGITAL PAYMENT EXCLUSION",
+    "requirement": "Preserve applicable Profile status validations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1880",
+    "part": 10,
+    "step": 1880,
+    "section": "DIGITAL PAYMENT EXCLUSION",
+    "requirement": "Do not grant Other Department users administrative Book Issue authority.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1881",
+    "part": 10,
+    "step": 1881,
+    "section": "DIGITAL PAYMENT EXCLUSION",
+    "requirement": "Do not grant Other Department users administrative Book Return authority.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1882",
+    "part": 10,
+    "step": 1882,
+    "section": "INITIAL BOOK ISSUE",
+    "requirement": "Allow an authorized initial Physical Book Issue for each eligible Book Type.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1883",
+    "part": 10,
+    "step": 1883,
+    "section": "INITIAL BOOK ISSUE",
+    "requirement": "Allow Admin to determine the initial Issue quantity.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1884",
+    "part": 10,
+    "step": 1884,
+    "section": "INITIAL BOOK ISSUE",
+    "requirement": "Validate the initial Issue quantity against available stock.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1885",
+    "part": 10,
+    "step": 1885,
+    "section": "INITIAL BOOK ISSUE",
+    "requirement": "Record the initial Issue quantity separately for each Profile and Book Type.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1886",
+    "part": 10,
+    "step": 1886,
+    "section": "INITIAL BOOK ISSUE",
+    "requirement": "Record the original initial Issue date.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1887",
+    "part": 10,
+    "step": 1887,
+    "section": "INITIAL BOOK ISSUE",
+    "requirement": "Record the applicable Book Type ID.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1888",
+    "part": 10,
+    "step": 1888,
+    "section": "INITIAL BOOK ISSUE",
+    "requirement": "Record the recipient Profile ID.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1889",
+    "part": 10,
+    "step": 1889,
+    "section": "INITIAL BOOK ISSUE",
+    "requirement": "Record the actual authorized operator.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1890",
+    "part": 10,
+    "step": 1890,
+    "section": "INITIAL BOOK ISSUE",
+    "requirement": "Preserve the initial Issue record.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1891",
+    "part": 10,
+    "step": 1891,
+    "section": "INITIAL BOOK ISSUE",
+    "requirement": "Apply the Type-wise replacement rule after the initial Issue.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1892",
+    "part": 10,
+    "step": 1892,
+    "section": "INITIAL BOOK ISSUE",
+    "requirement": "Do not treat every subsequent Issue as a new initial Issue.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1893",
+    "part": 10,
+    "step": 1893,
+    "section": "INITIAL BOOK ISSUE",
+    "requirement": "Prevent repeated initial Issue processing for the same Profile and Book Type.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1894",
+    "part": 10,
+    "step": 1894,
+    "section": "INITIAL BOOK ISSUE",
+    "requirement": "Do not reset initial Issue history when a Book Type is renamed.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1895",
+    "part": 10,
+    "step": 1895,
+    "section": "INITIAL BOOK ISSUE",
+    "requirement": "Do not reset initial Issue history when a Profile's display name changes.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1896",
+    "part": 10,
+    "step": 1896,
+    "section": "TYPE-WISE REPLACEMENT ELIGIBILITY",
+    "requirement": "Maintain a separate replacement quantity balance for each Profile and Book Type.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1897",
+    "part": 10,
+    "step": 1897,
+    "section": "TYPE-WISE REPLACEMENT ELIGIBILITY",
+    "requirement": "Increase the applicable replacement quantity balance after a successful eligible Book Return.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1898",
+    "part": 10,
+    "step": 1898,
+    "section": "TYPE-WISE REPLACEMENT ELIGIBILITY",
+    "requirement": "Increase replacement eligibility only by the actual eligible returned quantity.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1899",
+    "part": 10,
+    "step": 1899,
+    "section": "TYPE-WISE REPLACEMENT ELIGIBILITY",
+    "requirement": "Do not increase replacement eligibility for incomplete Return transactions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1900",
+    "part": 10,
+    "step": 1900,
+    "section": "TYPE-WISE REPLACEMENT ELIGIBILITY",
+    "requirement": "Do not increase replacement eligibility for cancelled Return transactions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1901",
+    "part": 10,
+    "step": 1901,
+    "section": "TYPE-WISE REPLACEMENT ELIGIBILITY",
+    "requirement": "Do not increase replacement eligibility for failed Return transactions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1902",
+    "part": 10,
+    "step": 1902,
+    "section": "TYPE-WISE REPLACEMENT ELIGIBILITY",
+    "requirement": "Do not increase replacement eligibility more than once for the same Return.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1903",
+    "part": 10,
+    "step": 1903,
+    "section": "TYPE-WISE REPLACEMENT ELIGIBILITY",
+    "requirement": "Allow replacement Book Issue up to the available replacement quantity balance.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1904",
+    "part": 10,
+    "step": 1904,
+    "section": "TYPE-WISE REPLACEMENT ELIGIBILITY",
+    "requirement": "Deduct the successfully issued replacement quantity from the applicable balance.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1905",
+    "part": 10,
+    "step": 1905,
+    "section": "TYPE-WISE REPLACEMENT ELIGIBILITY",
+    "requirement": "Preserve unused replacement quantity credit.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1906",
+    "part": 10,
+    "step": 1906,
+    "section": "TYPE-WISE REPLACEMENT ELIGIBILITY",
+    "requirement": "Do not deduct replacement credit when an Issue fails.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1907",
+    "part": 10,
+    "step": 1907,
+    "section": "TYPE-WISE REPLACEMENT ELIGIBILITY",
+    "requirement": "Do not deduct replacement credit when an Issue is cancelled.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1908",
+    "part": 10,
+    "step": 1908,
+    "section": "TYPE-WISE REPLACEMENT ELIGIBILITY",
+    "requirement": "Prevent negative replacement quantity balances.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1909",
+    "part": 10,
+    "step": 1909,
+    "section": "TYPE-WISE REPLACEMENT ELIGIBILITY",
+    "requirement": "Prevent duplicate use of replacement quantity credit.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1910",
+    "part": 10,
+    "step": 1910,
+    "section": "TYPE-WISE REPLACEMENT ELIGIBILITY",
+    "requirement": "Maintain replacement eligibility independently of current physical stock availability.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1911",
+    "part": 10,
+    "step": 1911,
+    "section": "TYPE-WISE REPLACEMENT ELIGIBILITY",
+    "requirement": "Require sufficient physical stock before confirming an eligible replacement Issue.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1912",
+    "part": 10,
+    "step": 1912,
+    "section": "TYPE-WISE REPLACEMENT ELIGIBILITY",
+    "requirement": "Do not allow replacement eligibility alone to override stock validations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1913",
+    "part": 10,
+    "step": 1913,
+    "section": "TYPE-WISE REPLACEMENT EXAMPLE",
+    "requirement": "Consider an Other Department Profile receiving an initial Issue of five MB books.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1914",
+    "part": 10,
+    "step": 1914,
+    "section": "TYPE-WISE REPLACEMENT EXAMPLE",
+    "requirement": "Consider the same Profile receiving an initial Issue of five CB books.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1915",
+    "part": 10,
+    "step": 1915,
+    "section": "TYPE-WISE REPLACEMENT EXAMPLE",
+    "requirement": "If the Profile returns two CB books, allow replacement Issue of up to two CB books.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1916",
+    "part": 10,
+    "step": 1916,
+    "section": "TYPE-WISE REPLACEMENT EXAMPLE",
+    "requirement": "Do not allow those two CB Returns to create MB replacement eligibility.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1917",
+    "part": 10,
+    "step": 1917,
+    "section": "TYPE-WISE REPLACEMENT EXAMPLE",
+    "requirement": "If the Profile returns one MB book, allow replacement Issue of up to one MB book.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1918",
+    "part": 10,
+    "step": 1918,
+    "section": "TYPE-WISE REPLACEMENT EXAMPLE",
+    "requirement": "Maintain the MB and CB replacement balances independently.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1919",
+    "part": 10,
+    "step": 1919,
+    "section": "TYPE-WISE REPLACEMENT EXAMPLE",
+    "requirement": "If only one of the two eligible CB replacements is issued, preserve the remaining one CB replacement credit.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1920",
+    "part": 10,
+    "step": 1920,
+    "section": "TYPE-WISE REPLACEMENT EXAMPLE",
+    "requirement": "Do not require the remaining outstanding MB and CB books to be returned before an eligible replacement Issue.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1921",
+    "part": 10,
+    "step": 1921,
+    "section": "TYPE-WISE REPLACEMENT EXAMPLE",
+    "requirement": "Do not permit additional CB replacement beyond the available CB replacement balance.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1922",
+    "part": 10,
+    "step": 1922,
+    "section": "TYPE-WISE REPLACEMENT EXAMPLE",
+    "requirement": "Do not permit additional MB replacement beyond the available MB replacement balance.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1923",
+    "part": 10,
+    "step": 1923,
+    "section": "TYPE-WISE REPLACEMENT EXAMPLE",
+    "requirement": "Apply the same principle to every existing and future applicable Book Type.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1924",
+    "part": 10,
+    "step": 1924,
+    "section": "TYPE-WISE REPLACEMENT EXAMPLE",
+    "requirement": "Treat the MB and CB quantities as illustrative examples rather than fixed Issue limits.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1925",
+    "part": 10,
+    "step": 1925,
+    "section": "NEW BOOK TYPE INITIAL ISSUE",
+    "requirement": "Allow authorized initial Issue of a genuinely new Book Type to an eligible Profile.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1926",
+    "part": 10,
+    "step": 1926,
+    "section": "NEW BOOK TYPE INITIAL ISSUE",
+    "requirement": "Do not require previous Return credit for a Book Type never previously issued to that Profile.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1927",
+    "part": 10,
+    "step": 1927,
+    "section": "NEW BOOK TYPE INITIAL ISSUE",
+    "requirement": "Allow Admin to determine the initial quantity for that new Book Type.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1928",
+    "part": 10,
+    "step": 1928,
+    "section": "NEW BOOK TYPE INITIAL ISSUE",
+    "requirement": "Validate available stock.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1929",
+    "part": 10,
+    "step": 1929,
+    "section": "NEW BOOK TYPE INITIAL ISSUE",
+    "requirement": "Validate the selected Book Type.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1930",
+    "part": 10,
+    "step": 1930,
+    "section": "NEW BOOK TYPE INITIAL ISSUE",
+    "requirement": "Record the new Book Type's initial Issue independently.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1931",
+    "part": 10,
+    "step": 1931,
+    "section": "NEW BOOK TYPE INITIAL ISSUE",
+    "requirement": "Apply Type-wise replacement rules to subsequent Issues of that Type.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1932",
+    "part": 10,
+    "step": 1932,
+    "section": "NEW BOOK TYPE INITIAL ISSUE",
+    "requirement": "Do not reset replacement balances of previously issued Book Types.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1933",
+    "part": 10,
+    "step": 1933,
+    "section": "NEW BOOK TYPE INITIAL ISSUE",
+    "requirement": "Do not reset initial Issue history of previously issued Book Types.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1934",
+    "part": 10,
+    "step": 1934,
+    "section": "NEW BOOK TYPE INITIAL ISSUE",
+    "requirement": "Do not treat a renamed Book Type as a new Book Type.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1935",
+    "part": 10,
+    "step": 1935,
+    "section": "NEW BOOK TYPE INITIAL ISSUE",
+    "requirement": "Identify Book Types using stable unique IDs.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1936",
+    "part": 10,
+    "step": 1936,
+    "section": "NEW BOOK TYPE INITIAL ISSUE",
+    "requirement": "Prevent duplicate Book Type creation from being used to bypass Issue restrictions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1937",
+    "part": 10,
+    "step": 1937,
+    "section": "NEW BOOK TYPE INITIAL ISSUE",
+    "requirement": "Preserve existing Book Type history.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1938",
+    "part": 10,
+    "step": 1938,
+    "section": "BOOK ISSUE INTERFACE AND VALIDATION",
+    "requirement": "Display the selected Profile's applicable Book Types.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1939",
+    "part": 10,
+    "step": 1939,
+    "section": "BOOK ISSUE INTERFACE AND VALIDATION",
+    "requirement": "Display the applicable initial Issue quantity for each Type.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1940",
+    "part": 10,
+    "step": 1940,
+    "section": "BOOK ISSUE INTERFACE AND VALIDATION",
+    "requirement": "Display applicable issued quantities.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1941",
+    "part": 10,
+    "step": 1941,
+    "section": "BOOK ISSUE INTERFACE AND VALIDATION",
+    "requirement": "Display applicable returned quantities.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1942",
+    "part": 10,
+    "step": 1942,
+    "section": "BOOK ISSUE INTERFACE AND VALIDATION",
+    "requirement": "Display applicable outstanding quantities.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1943",
+    "part": 10,
+    "step": 1943,
+    "section": "BOOK ISSUE INTERFACE AND VALIDATION",
+    "requirement": "Display available replacement eligibility for each Type.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1944",
+    "part": 10,
+    "step": 1944,
+    "section": "BOOK ISSUE INTERFACE AND VALIDATION",
+    "requirement": "Display available physical stock for each Type.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1945",
+    "part": 10,
+    "step": 1945,
+    "section": "BOOK ISSUE INTERFACE AND VALIDATION",
+    "requirement": "Distinguish initial Issue eligibility from replacement Issue eligibility.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1946",
+    "part": 10,
+    "step": 1946,
+    "section": "BOOK ISSUE INTERFACE AND VALIDATION",
+    "requirement": "Recalculate replacement eligibility after a successful Book Return.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1947",
+    "part": 10,
+    "step": 1947,
+    "section": "BOOK ISSUE INTERFACE AND VALIDATION",
+    "requirement": "Recalculate replacement eligibility after a successful Book Issue.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1948",
+    "part": 10,
+    "step": 1948,
+    "section": "BOOK ISSUE INTERFACE AND VALIDATION",
+    "requirement": "Validate the requested quantity independently for every selected Book Type.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1949",
+    "part": 10,
+    "step": 1949,
+    "section": "BOOK ISSUE INTERFACE AND VALIDATION",
+    "requirement": "Prevent cross-Type replacement credit usage.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1950",
+    "part": 10,
+    "step": 1950,
+    "section": "BOOK ISSUE INTERFACE AND VALIDATION",
+    "requirement": "Prevent cross-Profile replacement credit usage.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1951",
+    "part": 10,
+    "step": 1951,
+    "section": "BOOK ISSUE INTERFACE AND VALIDATION",
+    "requirement": "Display a clear reason when an Issue is blocked.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1952",
+    "part": 10,
+    "step": 1952,
+    "section": "BOOK ISSUE INTERFACE AND VALIDATION",
+    "requirement": "Identify the applicable Book Type when its replacement quantity is insufficient.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1953",
+    "part": 10,
+    "step": 1953,
+    "section": "BOOK ISSUE INTERFACE AND VALIDATION",
+    "requirement": "Preserve valid existing Issue table functionality.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1954",
+    "part": 10,
+    "step": 1954,
+    "section": "BOOK ISSUE INTERFACE AND VALIDATION",
+    "requirement": "Preserve applicable keyboard navigation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1955",
+    "part": 10,
+    "step": 1955,
+    "section": "BOOK ISSUE INTERFACE AND VALIDATION",
+    "requirement": "Preserve applicable Book Number and Serial Number selection.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1956",
+    "part": 10,
+    "step": 1956,
+    "section": "BOOK ISSUE INTERFACE AND VALIDATION",
+    "requirement": "Do not create confirmed Issue records when validation fails.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1957",
+    "part": 10,
+    "step": 1957,
+    "section": "BOOK RETURN AND STOCK INTEGRITY",
+    "requirement": "Allow authorized partial Physical Book Returns.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1958",
+    "part": 10,
+    "step": 1958,
+    "section": "BOOK RETURN AND STOCK INTEGRITY",
+    "requirement": "Identify the original applicable Book Issue record.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1959",
+    "part": 10,
+    "step": 1959,
+    "section": "BOOK RETURN AND STOCK INTEGRITY",
+    "requirement": "Identify the actual returned Book Type.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1960",
+    "part": 10,
+    "step": 1960,
+    "section": "BOOK RETURN AND STOCK INTEGRITY",
+    "requirement": "Identify the actual returned Book Number.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1961",
+    "part": 10,
+    "step": 1961,
+    "section": "BOOK RETURN AND STOCK INTEGRITY",
+    "requirement": "Identify the applicable Serial Number.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1962",
+    "part": 10,
+    "step": 1962,
+    "section": "BOOK RETURN AND STOCK INTEGRITY",
+    "requirement": "Record the actual Return Date.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1963",
+    "part": 10,
+    "step": 1963,
+    "section": "BOOK RETURN AND STOCK INTEGRITY",
+    "requirement": "Record the actual authorized operator.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1964",
+    "part": 10,
+    "step": 1964,
+    "section": "BOOK RETURN AND STOCK INTEGRITY",
+    "requirement": "Update applicable outstanding quantities.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1965",
+    "part": 10,
+    "step": 1965,
+    "section": "BOOK RETURN AND STOCK INTEGRITY",
+    "requirement": "Update applicable available physical stock.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1966",
+    "part": 10,
+    "step": 1966,
+    "section": "BOOK RETURN AND STOCK INTEGRITY",
+    "requirement": "Update the correct Type-wise replacement balance.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1967",
+    "part": 10,
+    "step": 1967,
+    "section": "BOOK RETURN AND STOCK INTEGRITY",
+    "requirement": "Preserve the original Issue record.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1968",
+    "part": 10,
+    "step": 1968,
+    "section": "BOOK RETURN AND STOCK INTEGRITY",
+    "requirement": "Preserve complete Return history.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1969",
+    "part": 10,
+    "step": 1969,
+    "section": "BOOK RETURN AND STOCK INTEGRITY",
+    "requirement": "Prevent duplicate Return processing.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1970",
+    "part": 10,
+    "step": 1970,
+    "section": "BOOK RETURN AND STOCK INTEGRITY",
+    "requirement": "Prevent returning books against an incorrect Issue record.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1971",
+    "part": 10,
+    "step": 1971,
+    "section": "BOOK RETURN AND STOCK INTEGRITY",
+    "requirement": "Process related stock and replacement balance updates atomically wherever supported.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1972",
+    "part": 10,
+    "step": 1972,
+    "section": "BOOK RETURN AND STOCK INTEGRITY",
+    "requirement": "Preserve existing valid records when a transaction fails.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1973",
+    "part": 10,
+    "step": 1973,
+    "section": "BOOK RETURN AND STOCK INTEGRITY",
+    "requirement": "Prevent concurrent Issue operations from consuming the same replacement credit.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1974",
+    "part": 10,
+    "step": 1974,
+    "section": "BOOK RETURN AND STOCK INTEGRITY",
+    "requirement": "Prevent synchronization retries from duplicating replacement credit.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1975",
+    "part": 10,
+    "step": 1975,
+    "section": "BOOK RETURN AND STOCK INTEGRITY",
+    "requirement": "Preserve applicable replacement balances during Backup and Restore.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1976",
+    "part": 10,
+    "step": 1976,
+    "section": "NON-FIELD BILL",
+    "requirement": "Process applicable Other Department Bills through Transactions → Create Bill → Non-Field.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1977",
+    "part": 10,
+    "step": 1977,
+    "section": "NON-FIELD BILL",
+    "requirement": "Include eligible Other Department profiles in Non-Field Profile selection.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1978",
+    "part": 10,
+    "step": 1978,
+    "section": "NON-FIELD BILL",
+    "requirement": "Exclude Other Department profiles from Field Bill Profile selection.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1979",
+    "part": 10,
+    "step": 1979,
+    "section": "NON-FIELD BILL",
+    "requirement": "Preserve authorized Admin control over Non-Field Bill processing.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1980",
+    "part": 10,
+    "step": 1980,
+    "section": "NON-FIELD BILL",
+    "requirement": "Preserve existing applicable Non-Field Bill calculations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1981",
+    "part": 10,
+    "step": 1981,
+    "section": "NON-FIELD BILL",
+    "requirement": "Preserve applicable Book Return processing through Non-Field Bill.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1982",
+    "part": 10,
+    "step": 1982,
+    "section": "NON-FIELD BILL",
+    "requirement": "Update Type-wise replacement eligibility only after successful Return completion.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1983",
+    "part": 10,
+    "step": 1983,
+    "section": "NON-FIELD BILL",
+    "requirement": "Preserve existing applicable Pending Bill functionality.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1984",
+    "part": 10,
+    "step": 1984,
+    "section": "NON-FIELD BILL",
+    "requirement": "Do not grant Other Department users administrative Bill creation authority.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1985",
+    "part": 10,
+    "step": 1985,
+    "section": "NON-FIELD BILL",
+    "requirement": "Do not grant Other Department users administrative Bill editing authority.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1986",
+    "part": 10,
+    "step": 1986,
+    "section": "NON-FIELD BILL",
+    "requirement": "Do not grant Other Department users administrative Bill deletion authority.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1987",
+    "part": 10,
+    "step": 1987,
+    "section": "NON-FIELD BILL",
+    "requirement": "Prevent duplicate Bill and Return transactions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1988",
+    "part": 10,
+    "step": 1988,
+    "section": "NON-FIELD BILL",
+    "requirement": "Preserve applicable financial transaction history.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1989",
+    "part": 10,
+    "step": 1989,
+    "section": "FIELD-SPECIFIC RULE EXCLUSIONS",
+    "requirement": "Do not provide Urgent Book Issue applicability to Other Departments.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1990",
+    "part": 10,
+    "step": 1990,
+    "section": "FIELD-SPECIFIC RULE EXCLUSIONS",
+    "requirement": "Do not apply the Field Executive and PRO complete-return requirement.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1991",
+    "part": 10,
+    "step": 1991,
+    "section": "FIELD-SPECIFIC RULE EXCLUSIONS",
+    "requirement": "Do not automatically apply Period One deadlines.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1992",
+    "part": 10,
+    "step": 1992,
+    "section": "FIELD-SPECIFIC RULE EXCLUSIONS",
+    "requirement": "Do not automatically apply Period Two deadlines.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1993",
+    "part": 10,
+    "step": 1993,
+    "section": "FIELD-SPECIFIC RULE EXCLUSIONS",
+    "requirement": "Do not automatically apply Field Executive and PRO Commission rules.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1994",
+    "part": 10,
+    "step": 1994,
+    "section": "FIELD-SPECIFIC RULE EXCLUSIONS",
+    "requirement": "Do not automatically apply Field Executive and PRO overdue Allowance rules.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1995",
+    "part": 10,
+    "step": 1995,
+    "section": "FIELD-SPECIFIC RULE EXCLUSIONS",
+    "requirement": "Do not automatically apply Field Executive and PRO Debt-related Allowance rules.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1996",
+    "part": 10,
+    "step": 1996,
+    "section": "FIELD-SPECIFIC RULE EXCLUSIONS",
+    "requirement": "Do not automatically apply Field Executive and PRO Category calculations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1997",
+    "part": 10,
+    "step": 1997,
+    "section": "FIELD-SPECIFIC RULE EXCLUSIONS",
+    "requirement": "Do not automatically apply Field Executive and PRO X Category classifications.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1998",
+    "part": 10,
+    "step": 1998,
+    "section": "FIELD-SPECIFIC RULE EXCLUSIONS",
+    "requirement": "Do not apply SLR eligibility to Other Departments.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-1999",
+    "part": 10,
+    "step": 1999,
+    "section": "FIELD-SPECIFIC RULE EXCLUSIONS",
+    "requirement": "Preserve existing valid historical transactions created under previous Department rules.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-2000",
+    "part": 10,
+    "step": 2000,
+    "section": "FIELD-SPECIFIC RULE EXCLUSIONS",
+    "requirement": "Do not retrospectively recalculate historical transactions when a Profile changes Department.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-2001",
+    "part": 10,
+    "step": 2001,
+    "section": "PAYMENTS, VOUCHERS AND SEARCH",
+    "requirement": "Do not grant Other Department users administrative Payments access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-2002",
+    "part": 10,
+    "step": 2002,
+    "section": "PAYMENTS, VOUCHERS AND SEARCH",
+    "requirement": "Exclude Other Department profiles from the Field Executive and PRO-specific Payments Receive workflow.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-2003",
+    "part": 10,
+    "step": 2003,
+    "section": "PAYMENTS, VOUCHERS AND SEARCH",
+    "requirement": "Do not grant Other Department users administrative Vouchers access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-2004",
+    "part": 10,
+    "step": 2004,
+    "section": "PAYMENTS, VOUCHERS AND SEARCH",
+    "requirement": "Preserve legitimate authorized Admin Voucher operations involving applicable Other Department profiles.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-2005",
+    "part": 10,
+    "step": 2005,
+    "section": "PAYMENTS, VOUCHERS AND SEARCH",
+    "requirement": "Do not grant Other Department users SLR operational access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-2006",
+    "part": 10,
+    "step": 2006,
+    "section": "PAYMENTS, VOUCHERS AND SEARCH",
+    "requirement": "Do not grant Other Department users Field Category operational access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-2007",
+    "part": 10,
+    "step": 2007,
+    "section": "PAYMENTS, VOUCHERS AND SEARCH",
+    "requirement": "Do not grant Other Department users restricted Field Transfer operational access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-2008",
+    "part": 10,
+    "step": 2008,
+    "section": "PAYMENTS, VOUCHERS AND SEARCH",
+    "requirement": "Do not grant Other Department users Handover Done authority.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-2009",
+    "part": 10,
+    "step": 2009,
+    "section": "PAYMENTS, VOUCHERS AND SEARCH",
+    "requirement": "Provide the authorized Office-equivalent Physical Book Search.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-2010",
+    "part": 10,
+    "step": 2010,
+    "section": "PAYMENTS, VOUCHERS AND SEARCH",
+    "requirement": "Provide the authorized Office-equivalent Digital Book Search.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-2011",
+    "part": 10,
+    "step": 2011,
+    "section": "PAYMENTS, VOUCHERS AND SEARCH",
+    "requirement": "Provide the authorized Office-equivalent Leaf Number Search.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-2012",
+    "part": 10,
+    "step": 2012,
+    "section": "PAYMENTS, VOUCHERS AND SEARCH",
+    "requirement": "Provide applicable Location Search across all Departments.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-2013",
+    "part": 10,
+    "step": 2013,
+    "section": "PAYMENTS, VOUCHERS AND SEARCH",
+    "requirement": "Do not interpret Digital Book Search as Digital Payment operational permission.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-2014",
+    "part": 10,
+    "step": 2014,
+    "section": "PAYMENTS, VOUCHERS AND SEARCH",
+    "requirement": "Do not grant unrestricted private Profile access through Search.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-2015",
+    "part": 10,
+    "step": 2015,
+    "section": "PAYMENTS, VOUCHERS AND SEARCH",
+    "requirement": "Preserve applicable search filters and authorized results.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-2016",
+    "part": 10,
+    "step": 2016,
+    "section": "DEFAULT CONFIGURATION AND FINAL VALIDATION",
+    "requirement": "Apply the Other Department default template to applicable newly created Departments.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-2017",
+    "part": 10,
+    "step": 2017,
+    "section": "DEFAULT CONFIGURATION AND FINAL VALIDATION",
+    "requirement": "Preserve the Digital Payment exclusion in the default template.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-2018",
+    "part": 10,
+    "step": 2018,
+    "section": "DEFAULT CONFIGURATION AND FINAL VALIDATION",
+    "requirement": "Preserve the Type-wise Physical Book replacement rule in the default template.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-2019",
+    "part": 10,
+    "step": 2019,
+    "section": "DEFAULT CONFIGURATION AND FINAL VALIDATION",
+    "requirement": "Record authorized Department configuration changes.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-2020",
+    "part": 10,
+    "step": 2020,
+    "section": "DEFAULT CONFIGURATION AND FINAL VALIDATION",
+    "requirement": "Prevent unauthorized Users from modifying their own Department permissions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-2021",
+    "part": 10,
+    "step": 2021,
+    "section": "DEFAULT CONFIGURATION AND FINAL VALIDATION",
+    "requirement": "Preserve the separate Office and Management Book Issue rules.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-2022",
+    "part": 10,
+    "step": 2022,
+    "section": "DEFAULT CONFIGURATION AND FINAL VALIDATION",
+    "requirement": "Preserve the separate Field Executive and PRO Book Issue rules.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-2023",
+    "part": 10,
+    "step": 2023,
+    "section": "DEFAULT CONFIGURATION AND FINAL VALIDATION",
+    "requirement": "Preserve Cashier-only Book Issue exclusions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-2024",
+    "part": 10,
+    "step": 2024,
+    "section": "DEFAULT CONFIGURATION AND FINAL VALIDATION",
+    "requirement": "Do not apply Other Department Type-wise replacement rules globally.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-2025",
+    "part": 10,
+    "step": 2025,
+    "section": "DEFAULT CONFIGURATION AND FINAL VALIDATION",
+    "requirement": "Preserve applicable historical Book Issue and Return records.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-2026",
+    "part": 10,
+    "step": 2026,
+    "section": "DEFAULT CONFIGURATION AND FINAL VALIDATION",
+    "requirement": "Preserve applicable Profile and Department attribution.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-2027",
+    "part": 10,
+    "step": 2027,
+    "section": "DEFAULT CONFIGURATION AND FINAL VALIDATION",
+    "requirement": "Preserve existing valid Customer and financial records.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-2028",
+    "part": 10,
+    "step": 2028,
+    "section": "DEFAULT CONFIGURATION AND FINAL VALIDATION",
+    "requirement": "Verify independent replacement eligibility for multiple Book Types.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-2029",
+    "part": 10,
+    "step": 2029,
+    "section": "DEFAULT CONFIGURATION AND FINAL VALIDATION",
+    "requirement": "Verify partial Return and partial replacement Issue.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-2030",
+    "part": 10,
+    "step": 2030,
+    "section": "DEFAULT CONFIGURATION AND FINAL VALIDATION",
+    "requirement": "Verify unused replacement credit preservation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-2031",
+    "part": 10,
+    "step": 2031,
+    "section": "DEFAULT CONFIGURATION AND FINAL VALIDATION",
+    "requirement": "Verify initial Issue of a genuinely new Book Type.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-2032",
+    "part": 10,
+    "step": 2032,
+    "section": "DEFAULT CONFIGURATION AND FINAL VALIDATION",
+    "requirement": "Verify that Book Type renaming cannot reset replacement restrictions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-2033",
+    "part": 10,
+    "step": 2033,
+    "section": "DEFAULT CONFIGURATION AND FINAL VALIDATION",
+    "requirement": "Verify duplicate Return and Issue prevention.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-2034",
+    "part": 10,
+    "step": 2034,
+    "section": "DEFAULT CONFIGURATION AND FINAL VALIDATION",
+    "requirement": "Verify that failed transactions do not modify replacement balances.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-2035",
+    "part": 10,
+    "step": 2035,
+    "section": "DEFAULT CONFIGURATION AND FINAL VALIDATION",
+    "requirement": "Verify that Boxes remain independent of Physical Book replacement restrictions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-2036",
+    "part": 10,
+    "step": 2036,
+    "section": "DEFAULT CONFIGURATION AND FINAL VALIDATION",
+    "requirement": "Verify that Other Department users cannot operate Digital Payment.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P010-2037",
+    "part": 10,
+    "step": 2037,
+    "section": "DEFAULT CONFIGURATION AND FINAL VALIDATION",
+    "requirement": "Include every applicable Other Department requirement in the cumulative Master Checklist.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  }
+]

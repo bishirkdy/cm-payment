@@ -1,0 +1,590 @@
+{
+  "source": "CM_Centre_R48_Export_Corrections.html",
+  "environment": {
+    "offline": true,
+    "viewport": "1366x768",
+    "locale": "en-IN",
+    "timeZone": "Asia/Kolkata",
+    "frozenAt": "2026-12-24T00:00:00.000Z",
+    "browser": "159.0.8154.110",
+    "isolatedContext": true
+  },
+  "tabs": [
+    "Overview",
+    "Contacts",
+    "Inventory",
+    "Transactions",
+    "Accounts",
+    "Management",
+    "Resources",
+    "Search"
+  ],
+  "screens": [
+    {
+      "name": "Overview",
+      "heading": [],
+      "textLength": 32,
+      "screenshot": "1-overview.png",
+      "dom": "1-overview.html",
+      "styles": {
+        ".app-header": {
+          "color": "rgb(15, 23, 42)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "fontFamily": "\"Segoe UI\", Arial, sans-serif",
+          "fontSize": "13px",
+          "padding": "0px",
+          "border": "",
+          "display": "block",
+          "width": "1366px"
+        },
+        ".header-title": {
+          "color": "rgb(15, 23, 42)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "fontFamily": "Georgia, \"Times New Roman\", serif",
+          "fontSize": "27px",
+          "padding": "0px",
+          "border": "0px none rgb(15, 23, 42)",
+          "display": "block",
+          "width": "433.719px"
+        },
+        ".nav-wrap": {
+          "color": "rgb(15, 23, 42)",
+          "backgroundColor": "rgb(226, 232, 240)",
+          "fontFamily": "\"Segoe UI\", Arial, sans-serif",
+          "fontSize": "13px",
+          "padding": "0px",
+          "border": "",
+          "display": "block",
+          "width": "1366px"
+        },
+        ".tab-btn.active": {
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(30, 58, 138)",
+          "fontFamily": "Arial",
+          "fontSize": "12px",
+          "padding": "7px 12px",
+          "border": "1px solid rgb(30, 58, 138)",
+          "display": "flex",
+          "width": "101.375px"
+        },
+        ".main-container": {
+          "color": "rgb(15, 23, 42)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "fontFamily": "\"Segoe UI\", Arial, sans-serif",
+          "fontSize": "13px",
+          "padding": "16px 20px",
+          "border": "0px none rgb(15, 23, 42)",
+          "display": "block",
+          "width": "1320px"
+        },
+        ".ov-card": null
+      },
+      "storage": [
+        {
+          "key": "CM_CLEAN_CHECKLIST_20261221_CM_MEMORIAL_CENTRE_MADAVOOR_V165_PROFILE_PEOPLE_ONLY",
+          "characters": 1253
+        }
+      ],
+      "status": "CAPTURED_UNVERIFIED"
+    },
+    {
+      "name": "Contacts",
+      "heading": [],
+      "textLength": 20,
+      "screenshot": "2-contacts.png",
+      "dom": "2-contacts.html",
+      "styles": {
+        ".app-header": {
+          "color": "rgb(15, 23, 42)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "fontFamily": "\"Segoe UI\", Arial, sans-serif",
+          "fontSize": "13px",
+          "padding": "0px",
+          "border": "",
+          "display": "block",
+          "width": "1366px"
+        },
+        ".header-title": {
+          "color": "rgb(15, 23, 42)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "fontFamily": "Georgia, \"Times New Roman\", serif",
+          "fontSize": "27px",
+          "padding": "0px",
+          "border": "0px none rgb(15, 23, 42)",
+          "display": "block",
+          "width": "auto"
+        },
+        ".nav-wrap": {
+          "color": "rgb(15, 23, 42)",
+          "backgroundColor": "rgb(226, 232, 240)",
+          "fontFamily": "\"Segoe UI\", Arial, sans-serif",
+          "fontSize": "13px",
+          "padding": "0px",
+          "border": "",
+          "display": "block",
+          "width": "1366px"
+        },
+        ".tab-btn.active": {
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(3, 105, 161)",
+          "fontFamily": "Arial",
+          "fontSize": "12px",
+          "padding": "7px 12px",
+          "border": "1px solid rgb(3, 105, 161)",
+          "display": "flex",
+          "width": "99.3438px"
+        },
+        ".main-container": {
+          "color": "rgb(15, 23, 42)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "fontFamily": "\"Segoe UI\", Arial, sans-serif",
+          "fontSize": "13px",
+          "padding": "16px 20px",
+          "border": "0px none rgb(15, 23, 42)",
+          "display": "block",
+          "width": "1320px"
+        },
+        ".ov-card": null
+      },
+      "storage": [
+        {
+          "key": "CM_CLEAN_CHECKLIST_20261221_CM_MEMORIAL_CENTRE_MADAVOOR_V165_PROFILE_PEOPLE_ONLY",
+          "characters": 1255
+        }
+      ],
+      "status": "CAPTURED_UNVERIFIED"
+    },
+    {
+      "name": "Inventory",
+      "heading": [],
+      "textLength": 99,
+      "screenshot": "3-inventory.png",
+      "dom": "3-inventory.html",
+      "styles": {
+        ".app-header": {
+          "color": "rgb(15, 23, 42)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "fontFamily": "\"Segoe UI\", Arial, sans-serif",
+          "fontSize": "13px",
+          "padding": "0px",
+          "border": "",
+          "display": "block",
+          "width": "1366px"
+        },
+        ".header-title": {
+          "color": "rgb(15, 23, 42)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "fontFamily": "Georgia, \"Times New Roman\", serif",
+          "fontSize": "27px",
+          "padding": "0px",
+          "border": "0px none rgb(15, 23, 42)",
+          "display": "block",
+          "width": "auto"
+        },
+        ".nav-wrap": {
+          "color": "rgb(15, 23, 42)",
+          "backgroundColor": "rgb(226, 232, 240)",
+          "fontFamily": "\"Segoe UI\", Arial, sans-serif",
+          "fontSize": "13px",
+          "padding": "0px",
+          "border": "",
+          "display": "block",
+          "width": "1366px"
+        },
+        ".tab-btn.active": {
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(55, 48, 163)",
+          "fontFamily": "Arial",
+          "fontSize": "12px",
+          "padding": "7px 12px",
+          "border": "1px solid rgb(55, 48, 163)",
+          "display": "flex",
+          "width": "102.016px"
+        },
+        ".main-container": {
+          "color": "rgb(15, 23, 42)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "fontFamily": "\"Segoe UI\", Arial, sans-serif",
+          "fontSize": "13px",
+          "padding": "16px 20px",
+          "border": "0px none rgb(15, 23, 42)",
+          "display": "block",
+          "width": "1320px"
+        },
+        ".ov-card": null
+      },
+      "storage": [
+        {
+          "key": "CM_CLEAN_CHECKLIST_20261221_CM_MEMORIAL_CENTRE_MADAVOOR_V165_PROFILE_PEOPLE_ONLY",
+          "characters": 1289
+        },
+        {
+          "key": "CM_CLEAN_CHECKLIST_20261221_CM_MEMORIAL_CENTRE_MADAVOOR_V165_PROFILE_PEOPLE_ONLY_safetyAudit",
+          "characters": 217
+        }
+      ],
+      "status": "CAPTURED_UNVERIFIED"
+    },
+    {
+      "name": "Transactions",
+      "heading": [],
+      "textLength": 34,
+      "screenshot": "4-transactions.png",
+      "dom": "4-transactions.html",
+      "styles": {
+        ".app-header": {
+          "color": "rgb(15, 23, 42)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "fontFamily": "\"Segoe UI\", Arial, sans-serif",
+          "fontSize": "13px",
+          "padding": "0px",
+          "border": "",
+          "display": "block",
+          "width": "1366px"
+        },
+        ".header-title": {
+          "color": "rgb(15, 23, 42)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "fontFamily": "Georgia, \"Times New Roman\", serif",
+          "fontSize": "27px",
+          "padding": "0px",
+          "border": "0px none rgb(15, 23, 42)",
+          "display": "block",
+          "width": "auto"
+        },
+        ".nav-wrap": {
+          "color": "rgb(15, 23, 42)",
+          "backgroundColor": "rgb(226, 232, 240)",
+          "fontFamily": "\"Segoe UI\", Arial, sans-serif",
+          "fontSize": "13px",
+          "padding": "0px",
+          "border": "",
+          "display": "block",
+          "width": "1366px"
+        },
+        ".tab-btn.active": {
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(4, 120, 87)",
+          "fontFamily": "Arial",
+          "fontSize": "12px",
+          "padding": "7px 12px",
+          "border": "1px solid rgb(4, 120, 87)",
+          "display": "flex",
+          "width": "122.031px"
+        },
+        ".main-container": {
+          "color": "rgb(15, 23, 42)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "fontFamily": "\"Segoe UI\", Arial, sans-serif",
+          "fontSize": "13px",
+          "padding": "16px 20px",
+          "border": "0px none rgb(15, 23, 42)",
+          "display": "block",
+          "width": "1320px"
+        },
+        ".ov-card": null
+      },
+      "storage": [
+        {
+          "key": "CM_CLEAN_CHECKLIST_20261221_CM_MEMORIAL_CENTRE_MADAVOOR_V165_PROFILE_PEOPLE_ONLY",
+          "characters": 1288
+        },
+        {
+          "key": "CM_CLEAN_CHECKLIST_20261221_CM_MEMORIAL_CENTRE_MADAVOOR_V165_PROFILE_PEOPLE_ONLY_safetyAudit",
+          "characters": 217
+        }
+      ],
+      "status": "CAPTURED_UNVERIFIED"
+    },
+    {
+      "name": "Accounts",
+      "heading": [],
+      "textLength": 242,
+      "screenshot": "5-accounts.png",
+      "dom": "5-accounts.html",
+      "styles": {
+        ".app-header": {
+          "color": "rgb(15, 23, 42)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "fontFamily": "\"Segoe UI\", Arial, sans-serif",
+          "fontSize": "13px",
+          "padding": "0px",
+          "border": "",
+          "display": "block",
+          "width": "1366px"
+        },
+        ".header-title": {
+          "color": "rgb(15, 23, 42)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "fontFamily": "Georgia, \"Times New Roman\", serif",
+          "fontSize": "27px",
+          "padding": "0px",
+          "border": "0px none rgb(15, 23, 42)",
+          "display": "block",
+          "width": "auto"
+        },
+        ".nav-wrap": {
+          "color": "rgb(15, 23, 42)",
+          "backgroundColor": "rgb(226, 232, 240)",
+          "fontFamily": "\"Segoe UI\", Arial, sans-serif",
+          "fontSize": "13px",
+          "padding": "0px",
+          "border": "",
+          "display": "block",
+          "width": "1366px"
+        },
+        ".tab-btn.active": {
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(30, 41, 59)",
+          "fontFamily": "Arial",
+          "fontSize": "12px",
+          "padding": "7px 12px",
+          "border": "1px solid rgb(30, 41, 59)",
+          "display": "flex",
+          "width": "102.688px"
+        },
+        ".main-container": {
+          "color": "rgb(15, 23, 42)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "fontFamily": "\"Segoe UI\", Arial, sans-serif",
+          "fontSize": "13px",
+          "padding": "16px 20px",
+          "border": "0px none rgb(15, 23, 42)",
+          "display": "block",
+          "width": "1320px"
+        },
+        ".ov-card": null
+      },
+      "storage": [
+        {
+          "key": "CM_CLEAN_CHECKLIST_20261221_CM_MEMORIAL_CENTRE_MADAVOOR_V165_PROFILE_PEOPLE_ONLY",
+          "characters": 1295
+        },
+        {
+          "key": "CM_CLEAN_CHECKLIST_20261221_CM_MEMORIAL_CENTRE_MADAVOOR_V165_PROFILE_PEOPLE_ONLY_safetyAudit",
+          "characters": 317
+        }
+      ],
+      "status": "CAPTURED_UNVERIFIED"
+    },
+    {
+      "name": "Management",
+      "heading": [],
+      "textLength": 368,
+      "screenshot": "6-management.png",
+      "dom": "6-management.html",
+      "styles": {
+        ".app-header": {
+          "color": "rgb(15, 23, 42)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "fontFamily": "\"Segoe UI\", Arial, sans-serif",
+          "fontSize": "13px",
+          "padding": "0px",
+          "border": "",
+          "display": "block",
+          "width": "1366px"
+        },
+        ".header-title": {
+          "color": "rgb(15, 23, 42)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "fontFamily": "Georgia, \"Times New Roman\", serif",
+          "fontSize": "27px",
+          "padding": "0px",
+          "border": "0px none rgb(15, 23, 42)",
+          "display": "block",
+          "width": "auto"
+        },
+        ".nav-wrap": {
+          "color": "rgb(15, 23, 42)",
+          "backgroundColor": "rgb(226, 232, 240)",
+          "fontFamily": "\"Segoe UI\", Arial, sans-serif",
+          "fontSize": "13px",
+          "padding": "0px",
+          "border": "",
+          "display": "block",
+          "width": "1366px"
+        },
+        ".tab-btn.active": {
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(7, 89, 133)",
+          "fontFamily": "Arial",
+          "fontSize": "12px",
+          "padding": "7px 12px",
+          "border": "1px solid rgb(7, 89, 133)",
+          "display": "flex",
+          "width": "121.359px"
+        },
+        ".main-container": {
+          "color": "rgb(15, 23, 42)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "fontFamily": "\"Segoe UI\", Arial, sans-serif",
+          "fontSize": "13px",
+          "padding": "16px 20px",
+          "border": "0px none rgb(15, 23, 42)",
+          "display": "block",
+          "width": "1320px"
+        },
+        ".ov-card": null
+      },
+      "storage": [
+        {
+          "key": "CM_CLEAN_CHECKLIST_20261221_CM_MEMORIAL_CENTRE_MADAVOOR_V165_PROFILE_PEOPLE_ONLY",
+          "characters": 1298
+        },
+        {
+          "key": "CM_CLEAN_CHECKLIST_20261221_CM_MEMORIAL_CENTRE_MADAVOOR_V165_PROFILE_PEOPLE_ONLY_safetyAudit",
+          "characters": 317
+        }
+      ],
+      "status": "CAPTURED_UNVERIFIED"
+    },
+    {
+      "name": "Resources",
+      "heading": [
+        "Resources"
+      ],
+      "textLength": 245,
+      "screenshot": "7-resources.png",
+      "dom": "7-resources.html",
+      "styles": {
+        ".app-header": {
+          "color": "rgb(15, 23, 42)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "fontFamily": "\"Segoe UI\", Arial, sans-serif",
+          "fontSize": "13px",
+          "padding": "0px",
+          "border": "",
+          "display": "block",
+          "width": "1366px"
+        },
+        ".header-title": {
+          "color": "rgb(15, 23, 42)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "fontFamily": "Georgia, \"Times New Roman\", serif",
+          "fontSize": "27px",
+          "padding": "0px",
+          "border": "0px none rgb(15, 23, 42)",
+          "display": "block",
+          "width": "auto"
+        },
+        ".nav-wrap": {
+          "color": "rgb(15, 23, 42)",
+          "backgroundColor": "rgb(226, 232, 240)",
+          "fontFamily": "\"Segoe UI\", Arial, sans-serif",
+          "fontSize": "13px",
+          "padding": "0px",
+          "border": "",
+          "display": "block",
+          "width": "1366px"
+        },
+        ".tab-btn.active": {
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(17, 94, 89)",
+          "fontFamily": "Arial",
+          "fontSize": "12px",
+          "padding": "7px 12px",
+          "border": "1px solid rgb(17, 94, 89)",
+          "display": "flex",
+          "width": "109.375px"
+        },
+        ".main-container": {
+          "color": "rgb(15, 23, 42)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "fontFamily": "\"Segoe UI\", Arial, sans-serif",
+          "fontSize": "13px",
+          "padding": "16px 20px",
+          "border": "0px none rgb(15, 23, 42)",
+          "display": "block",
+          "width": "1320px"
+        },
+        ".ov-card": null
+      },
+      "storage": [
+        {
+          "key": "CM_CLEAN_CHECKLIST_20261221_CM_MEMORIAL_CENTRE_MADAVOOR_V165_PROFILE_PEOPLE_ONLY",
+          "characters": 1299
+        },
+        {
+          "key": "CM_CLEAN_CHECKLIST_20261221_CM_MEMORIAL_CENTRE_MADAVOOR_V165_PROFILE_PEOPLE_ONLY_safetyAudit",
+          "characters": 317
+        }
+      ],
+      "status": "CAPTURED_UNVERIFIED"
+    },
+    {
+      "name": "Search",
+      "heading": [
+        "Location Report"
+      ],
+      "textLength": 339,
+      "screenshot": "8-search.png",
+      "dom": "8-search.html",
+      "styles": {
+        ".app-header": {
+          "color": "rgb(15, 23, 42)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "fontFamily": "\"Segoe UI\", Arial, sans-serif",
+          "fontSize": "13px",
+          "padding": "0px",
+          "border": "",
+          "display": "block",
+          "width": "1366px"
+        },
+        ".header-title": {
+          "color": "rgb(15, 23, 42)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "fontFamily": "Georgia, \"Times New Roman\", serif",
+          "fontSize": "27px",
+          "padding": "0px",
+          "border": "0px none rgb(15, 23, 42)",
+          "display": "block",
+          "width": "auto"
+        },
+        ".nav-wrap": {
+          "color": "rgb(15, 23, 42)",
+          "backgroundColor": "rgb(226, 232, 240)",
+          "fontFamily": "\"Segoe UI\", Arial, sans-serif",
+          "fontSize": "13px",
+          "padding": "0px",
+          "border": "",
+          "display": "block",
+          "width": "1366px"
+        },
+        ".tab-btn.active": {
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(7, 89, 133)",
+          "fontFamily": "Arial",
+          "fontSize": "12px",
+          "padding": "7px 12px",
+          "border": "1px solid rgb(7, 89, 133)",
+          "display": "flex",
+          "width": "88.0312px"
+        },
+        ".main-container": {
+          "color": "rgb(15, 23, 42)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "fontFamily": "\"Segoe UI\", Arial, sans-serif",
+          "fontSize": "13px",
+          "padding": "16px 20px",
+          "border": "0px none rgb(15, 23, 42)",
+          "display": "block",
+          "width": "1320px"
+        },
+        ".ov-card": null
+      },
+      "storage": [
+        {
+          "key": "CM_CLEAN_CHECKLIST_20261221_CM_MEMORIAL_CENTRE_MADAVOOR_V165_PROFILE_PEOPLE_ONLY",
+          "characters": 1310
+        },
+        {
+          "key": "CM_CLEAN_CHECKLIST_20261221_CM_MEMORIAL_CENTRE_MADAVOOR_V165_PROFILE_PEOPLE_ONLY_safetyAudit",
+          "characters": 411
+        }
+      ],
+      "status": "CAPTURED_UNVERIFIED"
+    }
+  ],
+  "errors": [],
+  "verification": "BASELINE_ONLY_NOT_MIGRATION_PASS"
+}

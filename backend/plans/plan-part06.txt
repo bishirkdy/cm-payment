@@ -1,0 +1,240 @@
+CM CENTRE — CONSOLIDATED MASTER IMPLEMENTATION PROMPT
+
+PART 06/15 — OFFICE DEPARTMENT: PROFILE ACCESS, PHYSICAL BOOK ISSUE AND NON-FIELD BILL
+
+OFFICE DEPARTMENT CONFIGURATION
+
+865. Apply the following permissions and business rules to the Office Department.
+866. Preserve Office as an independent Department configuration.
+867. Apply Office operational permissions when Office is the active operational Department.
+868. Preserve the distinction between Office User permissions and Office Profile business rules.
+869. Do not automatically apply Field Executive or PRO restrictions to Office profiles.
+
+MAIN NAVIGATION
+
+870. Replace Contacts with Profile in the Office User's authorized navigation.
+871. Open the User's own Profile directly when Profile is selected.
+872. Do not display the general People list.
+873. Do not display the general Profile list.
+874. Do not grant unrestricted access to other Profiles.
+875. Provide the authorized Transactions → Digital Payment functionality.
+876. Provide the authorized Search functionality.
+877. Hide unrelated administrative modules.
+878. Preserve essential account controls.
+879. Provide Switch Department where the User has multiple authorized Department assignments.
+880. Apply the detailed Digital Payment requirements specified in Part 07.
+
+OFFICE PROFILE SECTIONS
+
+881. Provide Personal Information.
+882. Provide Work Information.
+883. Provide Boxes.
+884. Provide Collection.
+885. Provide Bank.
+886. Preserve the existing applicable Profile section design.
+887. Display complete applicable Personal Information.
+888. Display Department information under Work Information.
+889. Restrict Office Work Information to the specified Department information.
+890. Do not display the Work Information Location section.
+891. Do not display Add Location.
+892. Do not display Work Location.
+893. Preserve Personal Information address details.
+894. Do not confuse Personal Information addresses with restricted Work Location functionality.
+
+RESTRICTED PROFILE SECTIONS
+
+895. Do not display Salary Information to Office users.
+896. Do not display Period configuration.
+897. Do not display General Commission configuration.
+898. Do not display Special Commission configuration.
+899. Do not display Allowance configuration.
+900. Do not display Partner Ledger.
+901. Do not display Old Balance.
+902. Do not display the special Field Executive and PRO Calendar.
+903. Do not grant unrelated Profile operational permissions.
+904. Preserve existing historical information belonging to restricted sections.
+905. Do not delete historical records merely because Office users cannot view them.
+906. Preserve authorized Admin access to applicable historical records.
+907. Preserve Management's separately specified complete View Access.
+
+PROFILE VIEW AND EDITING PERMISSIONS
+
+908. Personal Information shall remain View Only.
+909. Work Information shall remain View Only.
+910. Department information shall remain View Only.
+911. Collection shall remain View Only.
+912. Bank information shall remain View Only.
+913. Boxes shall provide the authorized operational permissions specified in Part 05.
+914. Prevent unauthorized Personal Information editing.
+915. Prevent unauthorized Department changes.
+916. Prevent unauthorized Bank information editing.
+917. Prevent unauthorized financial record modification.
+918. Prevent unauthorized Profile deletion.
+919. Prevent unauthorized Profile archival or restoration.
+920. Preserve authorized Admin control over protected Profile information.
+921. Preserve existing applicable Bank Verification information.
+922. Do not grant unauthorized Bank Verification operations merely because Bank information is visible.
+
+OFFICE BOXES PERMISSIONS
+
+923. Apply the complete common Boxes configuration specified in Part 05.
+924. Allow authorized Box Order operations.
+925. Allow authorized Customer Box Issue.
+926. Allow authorized Customer Box Return.
+927. Allow authorized Add Collection.
+928. Allow Customer Box Issue from the Office Profile's authorized available stock.
+929. Provide Issued Boxes View Access.
+930. Provide Box History View Access.
+931. Provide Customers access.
+932. Provide applicable Customer filters.
+933. Provide Customer Box Account information.
+934. Provide Customer Full Address information.
+935. Provide Collection Tracking View Access.
+936. Provide Collected by Others View Access.
+937. Provide applicable Print functionality.
+938. Provide applicable Download functionality.
+939. Provide applicable Share functionality.
+940. Allow authorized cross-profile Customer search.
+941. Allow authorized cross-profile Customer Box Issue.
+942. Allow authorized cross-profile Customer Box Return.
+943. Allow authorized cross-profile Collection.
+944. Preserve original Customer ownership.
+945. Preserve the original Customer creator.
+946. Record the actual operating Profile.
+947. Record the actual User and active Department.
+948. Preserve applicable inter-profile Box Return and stock movement rules.
+949. Do not create duplicate Customer records.
+950. Do not apply Physical Book complete-return restrictions to Boxes.
+951. Do not apply Physical Book Type-wise replacement restrictions to Boxes.
+
+OFFICE PHYSICAL BOOK ISSUE
+
+952. Allow authorized Admin users to issue Physical Books to Office profiles.
+953. Process Office Physical Book Issue through Inventory → Book Issue.
+954. Preserve the existing valid Office normal Book Issue workflow.
+955. Preserve existing applicable stock validations.
+956. Preserve existing applicable Book Type validations.
+957. Preserve existing applicable Book Number validations.
+958. Preserve existing applicable Serial Number validations.
+959. Preserve existing applicable Profile status validations.
+960. Do not grant Office users administrative Physical Book Issue authority.
+961. Do not grant Office users administrative Physical Book Return authority.
+962. Do not apply the Field Executive and PRO complete-return requirement to Office profiles.
+963. Do not automatically block Office normal Book Issue merely because previous physical books remain outstanding.
+964. Evaluate Office Book Issue eligibility using its applicable existing business rules.
+965. Do not provide Urgent Book Issue applicability to Office profiles.
+966. Do not display Office profiles as eligible recipients for the Field Executive and PRO Urgent Issue workflow.
+967. Do not apply the Other Department Type-wise replacement restriction to Office profiles.
+968. Preserve the distinction between Office Book Issue rules and Other Department Book Issue rules.
+969. Preserve original Book Issue records.
+970. Preserve original Book Return records.
+971. Maintain correct Office Profile Book stock.
+972. Maintain correct administrative Book stock.
+973. Prevent duplicate Book Issue.
+974. Prevent duplicate Book Return.
+975. Preserve historical Book transactions after Department changes.
+
+OFFICE NON-FIELD BILL
+
+976. Process applicable Office Profile Bills through Transactions → Create Bill → Non-Field.
+977. Include eligible Office profiles in Non-Field Profile selection.
+978. Exclude Office profiles from Field Bill Profile selection.
+979. Allow authorized Admin users to create applicable Office Non-Field Bills.
+980. Allow authorized Admin users to perform applicable Non-Field Bill operations.
+981. Preserve existing valid Non-Field Bill functionality.
+982. Preserve existing applicable Office Bill calculations.
+983. Preserve existing applicable Book Return processing through Non-Field Bill.
+984. Do not grant Office users administrative Non-Field Bill creation authority.
+985. Do not grant Office users administrative Non-Field Bill editing authority.
+986. Do not grant Office users administrative Non-Field Bill deletion authority.
+987. Do not confuse Digital Payment receipt creation with administrative Non-Field Bill creation.
+988. Preserve Office users' authorized Digital Payment operations.
+989. Maintain independent Physical Book and Digital Book workflows.
+990. Preserve existing valid Non-Field Bill History.
+991. Preserve existing applicable Pending Bill functionality.
+992. Preserve existing applicable financial validations.
+993. Prevent duplicate Non-Field Bill transactions.
+994. Prevent duplicate Book Return entries.
+995. Maintain consistent applicable financial and inventory updates.
+
+FIELD-SPECIFIC RULE EXCLUSIONS
+
+996. Do not automatically apply Period One rules to Office profiles.
+997. Do not automatically apply Period Two rules to Office profiles.
+998. Do not automatically apply Field Executive and PRO Group-based Commission rules.
+999. Do not automatically apply Field Executive and PRO Special Commission rules.
+1000. Do not automatically apply Field Executive and PRO overdue Allowance rules.
+1001. Do not automatically apply Field Executive and PRO Debt-related Allowance deductions.
+1002. Do not automatically apply Field Executive and PRO Category calculations.
+1003. Do not automatically apply Field Executive and PRO X Category classifications.
+1004. Do not automatically apply Field Executive and PRO Calendar deadlines.
+1005. Do not apply SLR eligibility to Office profiles.
+1006. Preserve existing valid Office-specific business rules.
+1007. Preserve historical Field Executive or PRO transactions when a Profile subsequently moves to Office.
+1008. Do not retrospectively recalculate previous transactions using Office rules.
+
+PAYMENTS, VOUCHERS AND OTHER ADMINISTRATIVE MODULES
+
+1009. Do not grant Office users access to the separate administrative Payments module.
+1010. Exclude Office profiles from the Field Executive and PRO-specific Payments Receive workflow.
+1011. Do not grant Office users administrative Vouchers operational access.
+1012. Preserve authorized Admin People and Profile selection within Vouchers.
+1013. Do not remove legitimate Office Profile Voucher eligibility merely because Office users cannot operate Vouchers.
+1014. Do not grant Office users SLR operational access.
+1015. Do not grant Office users Field Category operational access.
+1016. Do not grant Office users restricted Field Transfer operational access.
+1017. Do not grant Office users administrative Cashbook operational access.
+1018. Do not grant Office users administrative Handover operational access.
+1019. Preserve Office users' own Digital Payment Handover View Access.
+1020. Do not provide Office users with Handover Done permission.
+1021. Preserve the exclusive Cashier Handover Done rule.
+
+OFFICE SEARCH PERMISSIONS
+
+1022. Provide authorized Physical Book Search.
+1023. Provide authorized Digital Book Search.
+1024. Provide authorized Leaf Number Search.
+1025. Allow applicable searches across all Departments.
+1026. Provide authorized Location Search.
+1027. Allow applicable Location Search across all Departments.
+1028. Display authorized search results.
+1029. Preserve applicable search filters.
+1030. Do not grant unrestricted access to another Profile's private information through Search.
+1031. Do not grant administrative Book Issue authority through Search.
+1032. Do not grant administrative Book Return authority through Search.
+1033. Do not grant unauthorized financial editing through Search.
+1034. Do not grant unauthorized Customer editing through Search.
+1035. Apply existing authorized navigation restrictions when opening search results.
+
+OFFICE ACCESS SUMMARY
+
+1036. Office Profile access shall be limited to the specifically authorized Profile sections.
+1037. Office Profile information shall remain View Only except permitted Boxes operations.
+1038. Office shall receive the complete authorized common Boxes operational configuration.
+1039. Office shall receive the specifically authorized Digital Payment operational configuration.
+1040. Office shall receive the specified Search permissions.
+1041. Office Physical Book Issue shall remain under authorized Admin control.
+1042. Office Non-Field Bill processing shall remain under authorized Admin control.
+1043. Office shall not receive Field Executive or PRO-specific operational permissions.
+1044. Office shall not receive Management's complete Software View Access.
+1045. Office shall not receive Cashier-only Handover Done authority.
+
+DATA INTEGRITY AND VALIDATION
+
+1046. Enforce Office permissions at the actual operation level.
+1047. Prevent unauthorized access through direct navigation.
+1048. Prevent unauthorized access through alternative operation entry points.
+1049. Prevent unauthorized access through previously opened screens.
+1050. Preserve original transaction ownership.
+1051. Preserve actual User and Department attribution.
+1052. Preserve all existing valid Office Profile records.
+1053. Preserve all existing valid Office Book transactions.
+1054. Preserve all existing valid Office financial transactions.
+1055. Preserve historical records during Department changes.
+1056. Preserve applicable Backup and Restore functionality.
+1057. Preserve applicable synchronization functionality.
+1058. Include every applicable Office Department requirement in the cumulative Master Checklist.
+
+END OF PART 06/15
+
+Next: PART 07/15 — Office Department: Digital Payment, Digital Books, Customers, Collection and Purpose.

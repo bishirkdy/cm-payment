@@ -1,0 +1,223 @@
+CM CENTRE — CONSOLIDATED MASTER IMPLEMENTATION PROMPT
+
+PART 03/15 — FIELD EXECUTIVE AND PRO: BOOK ISSUE, RETURN, URGENT ISSUE AND PERIOD RULES
+
+PHYSICAL BOOK ISSUE APPLICABILITY
+
+246. Apply the following Physical Book Issue rules to Field Executive and PRO profiles.
+247. Apply identical Physical Book Issue restrictions to both Departments.
+248. Preserve authorized Admin control over Physical Book Issue.
+249. Preserve authorized Admin control over Physical Book Return.
+250. Do not grant Field Executive or PRO users administrative Book Issue authority.
+251. Apply these restrictions according to the recipient Profile's applicable business rules.
+252. Do not determine Book Issue eligibility exclusively through the operator's active Department.
+
+COMPLETE BOOK RETURN REQUIREMENT
+
+253. Require Field Executive and PRO profiles to return all previously issued outstanding physical books before receiving a normal new Book Issue.
+254. Apply this requirement across all Book Types.
+255. Check all outstanding Book Issue records belonging to the selected Profile.
+256. Include outstanding books from previous Issue dates.
+257. Include outstanding books from previous months.
+258. Include outstanding books from all applicable Groups.
+259. Include outstanding books from previous Urgent Issues.
+260. Block normal Book Issue if even one physical book remains outstanding.
+261. Do not restrict the outstanding-book check to the newly requested Book Type.
+262. Do not restrict the outstanding-book check to the latest Issue record.
+263. Do not allow partial replacement Book Issue under the normal Field Executive or PRO workflow.
+264. Allow partial Book Return without granting normal new Book Issue eligibility.
+265. Restore normal Book Issue eligibility after all outstanding physical books have been returned.
+266. Allow same-day complete Return and new Issue, subject to other applicable validations.
+267. Preserve existing applicable Debt and Permission Letter validations.
+268. Preserve existing applicable month-end return requirements.
+269. Do not allow a new month to reset outstanding Book Issue restrictions.
+270. Do not allow a Period change to reset outstanding Book Issue restrictions.
+271. Do not allow a Department Switch to bypass applicable Book Issue restrictions.
+
+BOOK ISSUE VALIDATION
+
+272. Validate the selected Profile before processing Book Issue.
+273. Validate the Profile's applicable Department business rules.
+274. Validate the Profile's active or archived status.
+275. Validate outstanding physical books.
+276. Validate applicable Debt restrictions.
+277. Validate applicable Permission Letter requirements.
+278. Validate available Book stock.
+279. Validate the selected Book Type.
+280. Validate Book Number and Serial Number wherever applicable.
+281. Prevent issuing unavailable books.
+282. Prevent duplicate Book Issue.
+283. Display a clear reason when normal Book Issue is blocked.
+284. Display relevant outstanding Book information.
+285. Do not create a Book Issue record when validation fails.
+286. Preserve existing valid stock and transaction records when an Issue is blocked.
+
+URGENT BOOK ISSUE
+
+287. Provide the existing Urgent Book Issue exception for Field Executive and PRO profiles.
+288. Allow only authorized Admin users to perform Urgent Book Issue.
+289. Allow authorized Urgent Issue when previous physical books remain outstanding.
+290. Treat Urgent Issue as an explicit exception to the complete-return requirement.
+291. Do not treat Urgent Issue as a normal Book Issue.
+292. Preserve all other applicable validations unless explicitly exempted by an authorized rule.
+293. Record the Urgent Issue reason.
+294. Record the actual authorized operator.
+295. Record the Urgent Issue date and time.
+296. Record the selected Profile.
+297. Record the newly issued books.
+298. Preserve all previously outstanding Book Issue records.
+299. Do not mark previously outstanding books as returned automatically.
+300. Do not cancel previously outstanding Book Issue records.
+301. Do not reset the original Issue Date of outstanding books.
+302. Do not reset the original return deadline of outstanding books.
+303. Do not reset existing overdue status.
+304. Do not remove existing applicable Allowance deductions.
+305. Do not remove existing applicable Category consequences.
+306. Assign newly issued books their own Issue Date.
+307. Assign newly issued books their own applicable Period and Group.
+308. Calculate deadlines for newly issued books independently.
+309. Preserve separate tracking of previous and new Issue records.
+310. Include all outstanding books when evaluating subsequent normal Book Issue eligibility.
+311. Do not automatically provide Urgent Issue applicability to Office, Management, Cashier or Other Departments.
+312. Preserve the separately specified Book Issue rules of those Departments.
+
+PERIOD CONFIGURATION
+
+313. Maintain Period configuration under Profile → Salary Information → Period.
+314. Preserve Period One and Period Two.
+315. Map Period One to Group One.
+316. Map Period Two to Group Two.
+317. Allow authorized configuration of Period One only.
+318. Allow authorized configuration of Period Two only.
+319. Allow authorized configuration of both Periods.
+320. Preserve the latest saved Period configuration.
+321. Do not automatically change a saved Period configuration.
+322. Use the latest applicable saved Period configuration for new Book Issue operations.
+323. Preserve previous Issue records when Period configuration changes.
+324. Do not retrospectively apply newly selected Periods to previous Issue records.
+325. Restrict Period configuration changes to authorized users.
+326. Preserve Period configuration history.
+
+PERIOD DEADLINES
+
+327. Set the Period One return deadline to 40 days.
+328. Set the Period Two return deadline to 70 days.
+329. Calculate each deadline from the original Book Issue Date.
+330. Treat returns within the applicable 40-day or 70-day limit as timely.
+331. Include the final applicable deadline day within the timely return period.
+332. Treat returns after the applicable deadline as overdue.
+333. Use the actual applicable Bill or Return Date when evaluating timeliness.
+334. Recalculate overdue status when an authorized Bill Date is changed.
+335. Calculate overdue status independently for each Book Issue record.
+336. Calculate overdue status independently for each applicable Group.
+337. Do not use the latest Profile Period to recalculate historical Issue deadlines.
+338. Do not reset deadlines after partial Book Return.
+339. Do not reset deadlines after Urgent Book Issue.
+340. Do not reset deadlines when a new month begins.
+341. Preserve original deadlines until the applicable books are returned.
+
+GROUP SELECTION DURING BOOK ISSUE
+
+342. Preserve the existing Book Issue table.
+343. Provide compact Group selection for each selected book.
+344. When only Period One is configured, assign Group One automatically.
+345. Do not allow Group Two selection when only Period One is applicable.
+346. When only Period Two is configured, assign Group Two automatically.
+347. Do not allow Group One selection when only Period Two is applicable.
+348. When both Periods are configured, allow Group One or Group Two selection.
+349. Use Group One as the default when both Periods are available.
+350. Allow authorized selection of Group Two where applicable.
+351. Apply valid default Group assignments when Select All is used.
+352. Preserve individual Group selections before Issue confirmation.
+353. Validate every selected Group against the applicable Period configuration.
+354. Do not combine Group One and Group Two records incorrectly.
+
+BOOK ISSUE SNAPSHOT
+
+355. Create an independent historical snapshot for each confirmed Book Issue.
+356. Record the unique Book ID.
+357. Record the Book Number.
+358. Record the Book Serial Number wherever applicable.
+359. Record the Book Type.
+360. Record the recipient Profile ID.
+361. Record the applicable Department identity.
+362. Record the actual Issue Date.
+363. Record the selected Group.
+364. Record the applicable Period.
+365. Record the applicable return deadline.
+366. Record the applicable business rule version.
+367. Record whether the Issue is Normal or Urgent.
+368. Record the actual operator.
+369. Preserve the original Issue snapshot.
+370. Do not overwrite historical Issue snapshots when Profile settings change.
+371. Create a new Issue record whenever a returned book is reissued.
+372. Preserve the previous Issue and Return history of reissued books.
+
+BOOK RETURN AND BILL PROCESSING
+
+373. Process applicable Field Executive and PRO Book Returns through the existing Field Bill workflow.
+374. Use the original Book Issue record when processing a Return.
+375. Retrieve the Group saved during Book Issue.
+376. Retrieve the Period saved during Book Issue.
+377. Retrieve the original Issue Date.
+378. Retrieve the original return deadline.
+379. Do not replace historical Group assignments with the latest Profile settings.
+380. Allow partial Book Returns.
+381. Record each partial Return independently.
+382. Preserve the outstanding quantity after a partial Return.
+383. Preserve Partial status while applicable books remain partially returned.
+384. Do not incorrectly reset an existing Partial status to Non-collected.
+385. Mark books as fully returned only after successful completion of the applicable Return transaction.
+386. Update available physical stock after confirmed Return.
+387. Prevent returning the same book more than once against the same Issue.
+388. Prevent returning books against an incorrect Issue record.
+389. Preserve Book Return dates and history.
+390. Preserve the original Issue Date after every Return.
+
+PENDING BILL AND RETURN CONSISTENCY
+
+391. Preserve the existing Pending Bill workflow.
+392. Move incomplete Bills to Pending when required by the existing workflow.
+393. Allow authorized retrieval of Pending Bills.
+394. Preserve entered Bill and Return information.
+395. Update the applicable Bill Date to the completion date when completing a Pending Bill, according to the existing rule.
+396. Recalculate overdue status using the applicable completion date.
+397. Recalculate all affected financial values before final confirmation.
+398. Do not create duplicate Return records when reopening a Pending Bill.
+399. Do not incorrectly restore normal Book Issue eligibility through an incomplete Return.
+400. Apply stock and eligibility updates consistently when the Return transaction is successfully completed.
+
+OVERDUE BOOK IDENTIFICATION
+
+401. Identify overdue books individually using their saved Issue records.
+402. Display Overdue status in red.
+403. Distinguish timely returned books from overdue returned books.
+404. Distinguish outstanding overdue books from timely outstanding books.
+405. Include overdue books remaining from previous Urgent Issues.
+406. Preserve overdue status across all applicable screens.
+407. Keep Book Issue, Bill, Calendar and History overdue information consistent.
+408. Pass the correct overdue Book information to Allowance calculations.
+409. Pass the correct overdue Book information to Category calculations.
+410. Preserve the financial distinction between timely and overdue Book collections.
+411. Do not deduct Allowance indiscriminately from timely books merely because another book is overdue.
+412. Apply the detailed Allowance and Category rules specified in Part 04.
+
+DATA INTEGRITY AND REGRESSION
+
+413. Maintain correct issued, returned and outstanding Book quantities.
+414. Maintain correct physical Book stock.
+415. Maintain independent Group One and Group Two records.
+416. Maintain independent Period One and Period Two records.
+417. Preserve all original Book Issue and Return histories.
+418. Prevent duplicate Issue and Return transactions.
+419. Prevent cancelled or failed transactions from incorrectly updating stock.
+420. Preserve applicable Book Issue restrictions after synchronization.
+421. Preserve applicable Book Issue restrictions after Backup and Restore.
+422. Apply these rules consistently in all authorized Book Issue entry points.
+423. Do not apply the complete physical Book Return requirement to Boxes.
+424. Preserve the separately specified Other Department Type-wise replacement rules.
+425. Include every applicable requirement in the cumulative Master Checklist.
+
+END OF PART 03/15
+
+Next: PART 04/15 — Commission, Allowance, Overdue, Debt Deduction and Category Rules.

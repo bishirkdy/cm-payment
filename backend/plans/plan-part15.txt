@@ -1,0 +1,579 @@
+PART 15/15 — Complete Testing, Regression Testing, Cumulative Master Checklist, Final Verification and Software Delivery.
+
+CM CENTRE — CONSOLIDATED MASTER IMPLEMENTATION PROMPT
+
+PART 15/15 — COMPLETE TESTING, REGRESSION TESTING, CUMULATIVE MASTER CHECKLIST, FINAL VERIFICATION AND SOFTWARE DELIVERY
+
+COMPLETE IMPLEMENTATION REQUIREMENTS
+
+2961. Treat Parts 01 through 15 as one consolidated implementation specification.
+2962. Implement all applicable requirements in the latest working version of CM CENTRE.
+2963. Identify the actual latest working software before beginning implementation.
+2964. Review the complete existing software structure.
+2965. Review all existing Main Tabs.
+2966. Review all existing Sub Tabs.
+2967. Review all existing Subheadings.
+2968. Review all existing operational functions.
+2969. Review all existing background functions.
+2970. Review all existing data structures.
+2971. Review all existing financial calculations.
+2972. Review all existing Inventory calculations.
+2973. Review all existing validation mechanisms.
+2974. Review all existing module dependencies.
+2975. Apply the latest explicit requirements where previous requirements conflict.
+2976. Preserve unrelated existing valid functionality.
+2977. Do not implement the requirements exclusively at the visible interface level.
+2978. Update all affected underlying functions and data relationships.
+2979. Do not silently omit requirements that are difficult to implement.
+2980. Identify unresolved requirements and implementation blockers accurately.
+
+CUMULATIVE MASTER CHECKLIST
+
+2981. Retrieve the latest available original Master Checklist.
+2982. Preserve all existing valid checklist entries.
+2983. Preserve existing checklist Step IDs.
+2984. Preserve existing checklist requirement references.
+2985. Preserve existing checklist verification evidence.
+2986. Preserve existing checklist correction history.
+2987. Preserve existing checklist status information as historical evidence.
+2988. Add every applicable new requirement from Parts 01 through 15.
+2989. Do not replace the existing cumulative Master Checklist with a smaller unrelated checklist.
+2990. Do not remove previously identified issues merely because new requirements have been added.
+2991. Identify duplicate checklist entries without losing requirement coverage.
+2992. Link related checklist entries where appropriate.
+2993. Maintain traceability between implementation requirements and checklist entries.
+2994. Maintain traceability between checklist entries and actual affected software functions.
+2995. Maintain traceability between checklist entries and verification evidence.
+2996. Calculate the actual checklist total from the completed checklist.
+2997. Do not invent checklist totals.
+2998. Do not artificially increase checklist totals using unnecessary duplicate entries.
+2999. If the original Master Checklist is unavailable, report that limitation before claiming cumulative coverage.
+3000. Do not claim complete historical checklist coverage without comparing the actual available checklist.
+
+COMPLETE SOFTWARE COVERAGE
+
+3001. Include every actual Main Tab in the Master Checklist.
+3002. Include every actual Sub Tab.
+3003. Include every actual Subheading.
+3004. Include every applicable operational button.
+3005. Include every applicable input field.
+3006. Include every applicable dropdown.
+3007. Include every applicable checkbox.
+3008. Include every applicable search field.
+3009. Include every applicable filter.
+3010. Include every applicable date selection function.
+3011. Include every applicable keyboard navigation function.
+3012. Include every applicable background function.
+3013. Include every applicable calculation.
+3014. Include every applicable validation rule.
+3015. Include every applicable data relationship.
+3016. Include every applicable permission restriction.
+3017. Include every applicable Department business rule.
+3018. Include every applicable History function.
+3019. Include every applicable Report function.
+3020. Include every applicable Print function.
+3021. Include every applicable Download function.
+3022. Include every applicable Share function.
+3023. Include every applicable offline function.
+3024. Include every applicable synchronization function.
+3025. Include every applicable Backup and Restore function.
+3026. Include every applicable recovery function.
+3027. Include actual source-code functions and dependencies relevant to the requirements.
+3028. Identify untested software areas instead of excluding them from the checklist.
+
+CHECKLIST STRUCTURE
+
+3029. Assign a stable unique Step ID to every independent checklist test.
+3030. Record the applicable requirement number.
+3031. Record the applicable software module.
+3032. Record the applicable Sub Tab or function.
+3033. Record the applicable Department.
+3034. Record the applicable User permission context.
+3035. Record the applicable source-code reference where available.
+3036. Record the required test procedure.
+3037. Record the expected result.
+3038. Record the actual observed result.
+3039. Record the current verification status.
+3040. Record the applicable error or failure description.
+3041. Record the applicable correction.
+3042. Record the applicable retest result.
+3043. Record the applicable verification evidence.
+3044. Record the applicable tested software version.
+3045. Record the applicable test environment.
+3046. Record the actual test date and time.
+3047. Record the actual time taken for testing and correction where measured.
+3048. Do not fabricate test evidence or time measurements.
+
+CHECKLIST STATUS MANAGEMENT
+
+3049. Support PASS status.
+3050. Support FAIL status.
+3051. Support RECHECK status.
+3052. Support BLOCKED status.
+3053. Support PENDING status.
+3054. Assign PASS only after actual successful verification.
+3055. Assign FAIL when an executed test produces an incorrect result.
+3056. Assign RECHECK when a previously tested function requires verification again.
+3057. Assign BLOCKED when an external dependency prevents verification.
+3058. Assign PENDING when verification has not yet been performed.
+3059. Record the reason for every BLOCKED item.
+3060. Record the reason for every FAIL item.
+3061. Record the reason for every RECHECK item.
+3062. Do not automatically mark untested requirements as PASS.
+3063. Do not treat successful source-code inspection as proof of complete runtime functionality.
+3064. Do not treat successful syntax validation as proof of correct business calculations.
+3065. Do not treat a visible interface as proof of actual permission enforcement.
+3066. Preserve previous test results as historical evidence.
+3067. Update the current status after actual retesting.
+
+CHECKLIST PROGRESS MANAGEMENT
+
+3068. Display the actual total number of checklist entries.
+3069. Display the actual PASS count.
+3070. Display the actual FAIL count.
+3071. Display the actual RECHECK count.
+3072. Display the actual BLOCKED count.
+3073. Display the actual PENDING count.
+3074. Calculate completion progress from actual checklist statuses.
+3075. Distinguish testing progress from successful verification progress.
+3076. Display the number of remaining unresolved tests.
+3077. Display the number of remaining failed tests.
+3078. Provide applicable checklist status filters.
+3079. Provide an All status filter.
+3080. Provide Previous and Next checklist navigation.
+3081. Preserve checklist progress between authorized sessions.
+3082. Provide applicable checklist progress export functionality.
+3083. Preserve applicable JSON progress export.
+3084. Preserve checklist evidence during export and restoration.
+3085. Do not report 100 percent successful verification while unresolved tests remain.
+
+TEST ENVIRONMENT AND DATA SAFETY
+
+3086. Create a safe test environment before executing destructive tests.
+3087. Preserve the original working software.
+3088. Preserve the original production data.
+3089. Create a recoverable backup before structural changes.
+3090. Use isolated test records for financial testing.
+3091. Use isolated test records for Inventory testing.
+3092. Use isolated test records for Department permission testing.
+3093. Use isolated test records for destructive operations.
+3094. Do not create unnecessary test transactions in live production records.
+3095. Do not delete live records merely to simplify testing.
+3096. Do not assume that an empty software interface proves the database contains no records.
+3097. Verify the actual available data state.
+3098. Preserve existing valid records during testing.
+3099. Restore the isolated test environment where necessary.
+3100. Record the actual environment used for every relevant test.
+
+DEPARTMENT CONFIGURATION TESTING
+
+3101. Test authorized Department creation.
+3102. Test Department name changes.
+3103. Test Department configuration preservation.
+3104. Test Department activation.
+3105. Test Department archiving.
+3106. Test Department reactivation.
+3107. Test Department deletion restrictions.
+3108. Test Department dependency validation.
+3109. Test Profile Department reassignment.
+3110. Test historical Department information preservation.
+3111. Test automatic application of the Other Department default configuration.
+3112. Test independent Department Applicability.
+3113. Test independent User Access Permissions.
+3114. Test independent Department Business Rules.
+3115. Test parent and child permission relationships.
+3116. Test authorized Custom Access configurations.
+3117. Test unauthorized Department configuration changes.
+
+FIELD EXECUTIVE AND PRO TESTING
+
+3118. Test Field Executive Profile access independently.
+3119. Test PRO Profile access independently.
+3120. Test direct access to the User's own Profile.
+3121. Test restrictions on general People and Profile access.
+3122. Test applicable View Only Profile sections.
+3123. Test authorized Boxes operations.
+3124. Test SLR operational restrictions.
+3125. Test SLR Profile applicability.
+3126. Test special Calendar access.
+3127. Test applicable Calendar warning colours.
+3128. Test applicable Calendar overdue colours.
+3129. Test the complete Physical Book Return requirement.
+3130. Test blocking normal Issue when one outstanding Book remains.
+3131. Test authorized Urgent Issue.
+3132. Test preservation of original Issue Dates.
+3133. Test Period One's 40-day deadline.
+3134. Test Period Two's 70-day deadline.
+3135. Test the exact applicable deadline boundary.
+3136. Test overdue calculation after the deadline.
+3137. Test partial Book Returns.
+3138. Test historical Period preservation.
+3139. Test Field Bill applicability.
+3140. Test unauthorized Field Bill creation prevention.
+
+COMMISSION, ALLOWANCE AND CATEGORY TESTING
+
+3141. Test Group One calculations independently.
+3142. Test Group Two calculations independently.
+3143. Test simultaneous Group One and Group Two transactions.
+3144. Test General Commission calculations.
+3145. Test multiple Special Commission configurations.
+3146. Test independent Special Commission calculations.
+3147. Test applicable Allowance calculations.
+3148. Test overdue Allowance deductions.
+3149. Test Debt-related Allowance deductions.
+3150. Test prevention of duplicate Allowance deductions.
+3151. Test authorized manual zero Allowance.
+3152. Test recalculation after applicable amount changes.
+3153. Test timely partial Return accumulation.
+3154. Test Category promotion using cumulative eligible amounts.
+3155. Test configured Category thresholds.
+3156. Test C1 through C5 classifications.
+3157. Test UN classification.
+3158. Test C1X through C5X classifications.
+3159. Test UNX classification.
+3160. Test old overdue Books remaining after Urgent Issue.
+3161. Test historical Category updates without rewriting completed financial transactions.
+3162. Test applicable Bill Summary calculations.
+3163. Test Cash Receipt calculations.
+3164. Test authorized Cash Receipt overrides.
+3165. Test Cash Receipt recalculation after applicable amount changes.
+3166. Test applicable Balance and Advance calculations.
+3167. Test applicable Permission Letter restrictions.
+3168. Test applicable Pending Bill completion-date recalculation.
+
+BOXES AND CUSTOMER TESTING
+
+3169. Test administrative Box Issue.
+3170. Test administrative Box Return.
+3171. Test authorized Customer Box Issue.
+3172. Test authorized Customer Box Return.
+3173. Test authorized Box Order operations.
+3174. Test authorized Add Collection operations.
+3175. Test own-stock availability validation.
+3176. Test unauthorized use of another Profile's stock.
+3177. Test cross-profile Customer search.
+3178. Test cross-profile Customer Box Issue.
+3179. Test cross-profile Customer Box Return.
+3180. Test cross-profile Collection.
+3181. Test original Customer ownership preservation.
+3182. Test actual operator attribution.
+3183. Test Collected by Others records.
+3184. Test Collection Tracking.
+3185. Test inter-profile Box Return.
+3186. Test applicable stock movement.
+3187. Test Customer Box Account information.
+3188. Test Customer Address information.
+3189. Test applicable Customer filters.
+3190. Test duplicate Customer prevention.
+3191. Test applicable Lost and Damaged Box handling.
+3192. Test applicable Box Status and Box Condition information.
+3193. Test Box History preservation.
+3194. Test Box Report consistency.
+3195. Test independence from Physical Book complete-return restrictions.
+3196. Test independence from Type-wise Physical Book replacement restrictions.
+
+OFFICE DEPARTMENT TESTING
+
+3197. Test Office Profile navigation.
+3198. Test Office Personal Information View Access.
+3199. Test Office Work Information restrictions.
+3200. Test Office Boxes operational permissions.
+3201. Test Office Collection View Access.
+3202. Test Office Bank View Access.
+3203. Test hidden Field-specific Profile sections.
+3204. Test Office Physical Book Issue eligibility.
+3205. Test Office Urgent Issue exclusion.
+3206. Test Office Non-Field Bill applicability.
+3207. Test Office Digital Payment access.
+3208. Test Office receipt creation using authorized allocated stock.
+3209. Test unauthorized receipt stock usage prevention.
+3210. Test Office Digital Payment Customer access.
+3211. Test Office Digital Payment Collection View Access.
+3212. Test configured Purpose selection.
+3213. Test applicable Purpose notes in receipt sharing.
+3214. Test hidden Purpose management.
+3215. Test Office Handover View Access.
+3216. Test Office Handover Done restriction.
+3217. Test Office Book and Location Search permissions.
+
+MANAGEMENT DEPARTMENT TESTING
+
+3218. Test Management's complete applicable Software View Access.
+3219. Test Management's cross-Department Profile viewing.
+3220. Test Management's inherited Office operational permissions.
+3221. Test Management's authorized Boxes operations.
+3222. Test Management's authorized Digital Payment operations.
+3223. Test Management's Purpose configuration View Access.
+3224. Test Management's applicable Reports access.
+3225. Test Management's applicable administrative History access.
+3226. Test prevention of unauthorized administrative modifications.
+3227. Test prevention of unauthorized Profile modifications.
+3228. Test prevention of unauthorized financial modifications.
+3229. Test prevention of unauthorized Inventory modifications.
+3230. Test Management's Handover View Access.
+3231. Test Management's Handover Done restriction.
+3232. Test prevention of Management self-permission changes.
+
+CASHIER DEPARTMENT TESTING
+
+3233. Test Cashier-only navigation.
+3234. Test Digital Payment Handover access.
+3235. Test Admin Handover access.
+3236. Test applicable Handover Profile search.
+3237. Test authorized Digital Payment Handover Done.
+3238. Test authorized Admin Handover Done.
+3239. Test applicable Cash and Bank balance updates.
+3240. Test applicable Cashbook updates.
+3241. Test Handover History.
+3242. Test actual Cashier attribution.
+3243. Test prevention of duplicate Handover completion.
+3244. Test simultaneous Handover completion attempts.
+3245. Test failed Handover financial updates.
+3246. Test Admin Handover Done restriction.
+3247. Test Management Handover Done restriction.
+3248. Test Handover Done restrictions for all other unauthorized Departments.
+3249. Test Cashier-only Physical Book Issue exclusions.
+3250. Test Cashier-only Digital Book Issue exclusions.
+3251. Test Cashier-only Box Issue exclusions.
+3252. Test prevention of Cashier access to unrelated modules.
+
+OTHER DEPARTMENT TESTING
+
+3253. Test automatic Other Department default configuration.
+3254. Test Office-equivalent authorized Profile access.
+3255. Test Office-equivalent authorized Boxes operations.
+3256. Test Digital Payment exclusion.
+3257. Test Non-Field Bill applicability.
+3258. Test initial Physical Book Issue.
+3259. Test independent initial Issue quantities for different Book Types.
+3260. Test partial Book Return.
+3261. Test Type-wise replacement eligibility.
+3262. Test independent MB and CB replacement balances.
+3263. Test prevention of cross-Type replacement credit usage.
+3264. Test prevention of cross-Profile replacement credit usage.
+3265. Test preservation of unused replacement credit.
+3266. Test initial Issue of a genuinely new Book Type.
+3267. Test Book Type renaming without resetting eligibility.
+3268. Test duplicate Book Type creation restrictions.
+3269. Test duplicate Return prevention.
+3270. Test duplicate replacement credit prevention.
+3271. Test failed Issue and Return transactions.
+3272. Test concurrent replacement Issue attempts.
+3273. Test preservation of separate Office and Management Book rules.
+
+TRANSACTIONS AND OTHER MODULE TESTING
+
+3274. Test Field Bill Profile selection.
+3275. Test Non-Field Bill Profile selection.
+3276. Test applicable Payments Receive Profile selection.
+3277. Test People-based Vouchers.
+3278. Test Profile-based Vouchers.
+3279. Test SLR applicability.
+3280. Test Management Category applicability.
+3281. Test restricted Field Transfer applicability.
+3282. Test Physical Book Search.
+3283. Test Digital Book Search.
+3284. Test Leaf Number Search.
+3285. Test Location Search.
+3286. Test Department-wise Search restrictions.
+3287. Test applicable Profile suggestions.
+3288. Test applicable Cashbook calculations.
+3289. Test applicable Report calculations.
+3290. Test applicable History consistency.
+3291. Test preservation of historical records after Department reassignment.
+
+KEYBOARD NAVIGATION TESTING
+
+3292. Test Inventory → Books → Proceed independently.
+3293. Test Parcel Generate independently.
+3294. Test Name to Amount per Book focus movement.
+3295. Test Amount per Book to Book Serial focus movement.
+3296. Test live Book Serial suggestions.
+3297. Test Book Serial Up and Down Arrow navigation.
+3298. Test existing Book Serial selection using Enter.
+3299. Test new Book Serial creation using the keyboard.
+3300. Test automatic focus after Book Serial selection and creation.
+3301. Test live Book Type suggestions.
+3302. Test Book Type Up and Down Arrow navigation.
+3303. Test existing Book Type selection using Enter.
+3304. Test new Book Type creation using the keyboard.
+3305. Test automatic focus after Book Type selection and creation.
+3306. Test remaining input field navigation.
+3307. Test invalid input focus retention.
+3308. Test duplicate submission prevention.
+3309. Test normal mouse navigation.
+3310. Test normal touch navigation.
+
+MULTI-DEPARTMENT USER TESTING
+
+3311. Test single-Department User creation.
+3312. Test multiple Department assignments.
+3313. Test Department assignment addition.
+3314. Test Department assignment removal.
+3315. Test single-Department automatic login selection.
+3316. Test multiple-Department Selection after login.
+3317. Test exclusion of inactive Departments.
+3318. Test exclusion of archived Departments.
+3319. Test exclusion of revoked assignments.
+3320. Test unavailable Department handling.
+3321. Test Management and Cashier assignments to one User.
+3322. Test switching from Management to Cashier.
+3323. Test switching from Cashier to Management.
+3324. Test switching between other authorized Department combinations.
+3325. Test prevention of combined Department permissions.
+3326. Test preservation of the same User identity.
+3327. Test prevention of duplicate Profile records.
+3328. Test unsaved work warnings.
+3329. Test preservation of Pending transactions.
+3330. Test previously opened unauthorized screens.
+3331. Test permission revocation during an active session.
+3332. Test original transaction Department attribution.
+3333. Test Department Switching History.
+
+SECURITY, OFFLINE AND RECOVERY TESTING
+
+3334. Test authentication restrictions.
+3335. Test session authorization.
+3336. Test direct navigation restrictions.
+3337. Test unauthorized function execution.
+3338. Test modified request authorization.
+3339. Test applicable server-side permission enforcement.
+3340. Test protected credential handling.
+3341. Test administrative History integrity.
+3342. Test financial transaction atomicity.
+3343. Test Inventory transaction atomicity.
+3344. Test duplicate operation prevention.
+3345. Test existing data migration.
+3346. Test Backup generation.
+3347. Test Backup validation.
+3348. Test successful Restore.
+3349. Test invalid Backup rejection.
+3350. Test failed Restore recovery.
+3351. Test applicable offline transaction creation.
+3352. Test pending offline record preservation.
+3353. Test offline Logout behaviour.
+3354. Test offline Department Switching.
+3355. Test synchronization after reconnection.
+3356. Test synchronization retry behaviour.
+3357. Test duplicate synchronization prevention.
+3358. Test conflicting record versions.
+3359. Test authorized conflict resolution.
+3360. Test preservation of original offline transaction attribution.
+3361. Test applicable multi-user concurrency.
+3362. Record unavailable server and multi-user tests accurately.
+
+BROWSER AND DEVICE TESTING
+
+3363. Test the actual working software in Chrome.
+3364. Test the actual working software in Microsoft Edge.
+3365. Test applicable mobile browser functionality.
+3366. Test desktop layout.
+3367. Test mobile responsive layout.
+3368. Test navigation consistency.
+3369. Test input field behaviour.
+3370. Test applicable keyboard controls.
+3371. Test applicable touch controls.
+3372. Test applicable PDF generation.
+3373. Test actual Download functionality.
+3374. Test actual Print functionality.
+3375. Test supported Share functionality.
+3376. Test applicable sharing fallback behaviour.
+3377. Test software loading performance.
+3378. Test applicable large record lists.
+3379. Test applicable search responsiveness.
+3380. Record the actual browser and device used.
+3381. Mark unavailable browser or device tests as BLOCKED or PENDING.
+3382. Do not claim browser verification that has not actually been performed.
+
+REGRESSION TESTING AND ISSUE CORRECTION
+
+3383. Recheck previously passed functions affected by new implementation changes.
+3384. Identify dependent functions after every significant correction.
+3385. Mark affected previously passed tests as RECHECK where necessary.
+3386. Investigate every confirmed FAIL item.
+3387. Identify the actual cause of each failure.
+3388. Correct the underlying cause rather than only hiding the visible symptom.
+3389. Preserve unrelated valid functionality during corrections.
+3390. Retest the corrected function.
+3391. Retest affected dependent functions.
+3392. Retest affected financial calculations.
+3393. Retest affected Inventory calculations.
+3394. Retest affected permissions.
+3395. Retest affected History and Reports.
+3396. Record the actual correction.
+3397. Record the actual retest result.
+3398. Update checklist status only after supporting verification.
+3399. Continue independent available tests when another test is BLOCKED.
+3400. Revisit BLOCKED tests when their required dependencies become available.
+3401. Do not repeatedly report the same uncorrected issue as newly resolved.
+3402. Preserve the complete issue correction history.
+
+FINAL SOFTWARE VALIDATION
+
+3403. Validate the actual final source code.
+3404. Perform applicable syntax validation.
+3405. Perform applicable runtime validation.
+3406. Identify applicable browser console errors.
+3407. Identify applicable missing function references.
+3408. Identify applicable broken navigation.
+3409. Identify applicable invalid data relationships.
+3410. Identify applicable calculation inconsistencies.
+3411. Identify applicable authorization inconsistencies.
+3412. Identify applicable unresolved implementation requirements.
+3413. Compare the final implementation against all 15 prompt parts.
+3414. Compare the final implementation against the available original Master Checklist.
+3415. Verify that all applicable new requirements have corresponding checklist entries.
+3416. Verify that unrelated valid functionality remains preserved.
+3417. Record every remaining unresolved issue.
+3418. Record every remaining verification limitation.
+3419. Do not declare the software fully completed while mandatory implementation requirements remain unresolved.
+3420. Do not declare production readiness without appropriate supporting verification.
+
+FINAL SOFTWARE DELIVERY
+
+3421. Deliver the actual latest corrected working software file.
+3422. Preserve the original working software as a recoverable backup.
+3423. Provide the final HTML file where the application architecture supports standalone HTML delivery.
+3424. Provide the applicable complete ZIP package.
+3425. Include all required application dependencies in the delivery package.
+3426. Include applicable backend files when required by the actual application architecture.
+3427. Include applicable database migration files.
+3428. Include the updated cumulative Master Checklist.
+3429. Include the applicable checklist progress JSON file.
+3430. Include the complete consolidated implementation prompt.
+3431. Include applicable installation and execution instructions.
+3432. Include applicable Backup and Restore instructions.
+3433. Include the actual software version information.
+3434. Include the actual completed implementation summary.
+3435. Include the actual verified test summary.
+3436. Include the actual unresolved issue list.
+3437. Include applicable known limitations.
+3438. Verify that every delivered file exists.
+3439. Verify that the ZIP package opens successfully.
+3440. Verify that required package contents are present.
+3441. Verify applicable HTML file opening functionality.
+3442. Do not provide fabricated file names or nonexistent download links.
+3443. Do not claim successful file delivery before creating and verifying the actual files.
+
+FINAL ACCEPTANCE REPORT
+
+3444. Report the actual number of implementation requirements reviewed.
+3445. Report the actual number of implementation requirements completed.
+3446. Report the actual number of unresolved implementation requirements.
+3447. Report the actual cumulative Master Checklist total.
+3448. Report the actual PASS count.
+3449. Report the actual FAIL count.
+3450. Report the actual RECHECK count.
+3451. Report the actual BLOCKED count.
+3452. Report the actual PENDING count.
+3453. Report the actual successful verification percentage.
+3454. Identify all unavailable testing environments.
+3455. Identify all unresolved server-side security requirements.
+3456. Identify all unresolved data migration or synchronization requirements.
+3457. Clearly distinguish implemented functionality from verified functionality.
+3458. Clearly distinguish software completion from testing completion.
+3459. Obtain final acceptance only after the applicable requirements and verification results have been presented accurately.
+3460. Preserve the complete implementation specification, final software, cumulative checklist and verification evidence for future maintenance.
+
+END OF PART 15/15

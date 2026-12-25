@@ -1,0 +1,1919 @@
+[
+  {
+    "id": "CM-P09-1555",
+    "part": 9,
+    "step": 1555,
+    "section": "CASHIER DEPARTMENT CONFIGURATION",
+    "requirement": "Maintain Cashier as an independent Department configuration.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1556",
+    "part": 9,
+    "step": 1556,
+    "section": "CASHIER DEPARTMENT CONFIGURATION",
+    "requirement": "Provide Handover-only access to Cashier users.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1557",
+    "part": 9,
+    "step": 1557,
+    "section": "CASHIER DEPARTMENT CONFIGURATION",
+    "requirement": "Apply Cashier permissions when Cashier is the active operational Department.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1558",
+    "part": 9,
+    "step": 1558,
+    "section": "CASHIER DEPARTMENT CONFIGURATION",
+    "requirement": "Do not automatically inherit Office Department permissions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1559",
+    "part": 9,
+    "step": 1559,
+    "section": "CASHIER DEPARTMENT CONFIGURATION",
+    "requirement": "Do not automatically inherit Management Department permissions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1560",
+    "part": 9,
+    "step": 1560,
+    "section": "CASHIER DEPARTMENT CONFIGURATION",
+    "requirement": "Do not automatically inherit Field Executive or PRO permissions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1561",
+    "part": 9,
+    "step": 1561,
+    "section": "CASHIER DEPARTMENT CONFIGURATION",
+    "requirement": "Do not automatically inherit Other Department permissions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1562",
+    "part": 9,
+    "step": 1562,
+    "section": "AUTHORIZED HANDOVER SECTIONS",
+    "requirement": "Provide access to Transactions → Digital Payment → Handover.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1563",
+    "part": 9,
+    "step": 1563,
+    "section": "AUTHORIZED HANDOVER SECTIONS",
+    "requirement": "Provide access to Admin → Handover.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1564",
+    "part": 9,
+    "step": 1564,
+    "section": "AUTHORIZED HANDOVER SECTIONS",
+    "requirement": "Preserve both existing Handover sections.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1565",
+    "part": 9,
+    "step": 1565,
+    "section": "AUTHORIZED HANDOVER SECTIONS",
+    "requirement": "Maintain the distinction between Digital Payment Handover and Admin Handover.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1566",
+    "part": 9,
+    "step": 1566,
+    "section": "AUTHORIZED HANDOVER SECTIONS",
+    "requirement": "Do not merge the two Handover workflows incorrectly.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1567",
+    "part": 9,
+    "step": 1567,
+    "section": "AUTHORIZED HANDOVER SECTIONS",
+    "requirement": "Preserve the existing applicable Handover interface.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1568",
+    "part": 9,
+    "step": 1568,
+    "section": "AUTHORIZED HANDOVER SECTIONS",
+    "requirement": "Display only the navigation necessary to access these two Handover sections.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1569",
+    "part": 9,
+    "step": 1569,
+    "section": "AUTHORIZED HANDOVER SECTIONS",
+    "requirement": "Preserve essential account controls.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1570",
+    "part": 9,
+    "step": 1570,
+    "section": "AUTHORIZED HANDOVER SECTIONS",
+    "requirement": "Provide Logout.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1571",
+    "part": 9,
+    "step": 1571,
+    "section": "AUTHORIZED HANDOVER SECTIONS",
+    "requirement": "Provide Switch Department when multiple authorized Departments are assigned.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1572",
+    "part": 9,
+    "step": 1572,
+    "section": "CASHIER PROFILE SEARCH",
+    "requirement": "Provide Profile search within Digital Payment Handover.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1573",
+    "part": 9,
+    "step": 1573,
+    "section": "CASHIER PROFILE SEARCH",
+    "requirement": "Provide Profile search within Admin Handover.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1574",
+    "part": 9,
+    "step": 1574,
+    "section": "CASHIER PROFILE SEARCH",
+    "requirement": "Allow Cashier to search all applicable Profiles.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1575",
+    "part": 9,
+    "step": 1575,
+    "section": "CASHIER PROFILE SEARCH",
+    "requirement": "Do not restrict Cashier Handover search to the Cashier's own Profile.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1576",
+    "part": 9,
+    "step": 1576,
+    "section": "CASHIER PROFILE SEARCH",
+    "requirement": "Display matching Profile suggestions while typing.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1577",
+    "part": 9,
+    "step": 1577,
+    "section": "CASHIER PROFILE SEARCH",
+    "requirement": "Allow selection of the correct applicable Profile.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1578",
+    "part": 9,
+    "step": 1578,
+    "section": "CASHIER PROFILE SEARCH",
+    "requirement": "Preserve the existing Profile-based Handover design.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1579",
+    "part": 9,
+    "step": 1579,
+    "section": "CASHIER PROFILE SEARCH",
+    "requirement": "Display the selected Profile's applicable Handover information.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1580",
+    "part": 9,
+    "step": 1580,
+    "section": "CASHIER PROFILE SEARCH",
+    "requirement": "Display only information necessary for authorized Handover operations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1581",
+    "part": 9,
+    "step": 1581,
+    "section": "CASHIER PROFILE SEARCH",
+    "requirement": "Do not grant general access to the selected Profile's private information.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1582",
+    "part": 9,
+    "step": 1582,
+    "section": "CASHIER PROFILE SEARCH",
+    "requirement": "Do not grant unrestricted Contacts access through Handover search.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1583",
+    "part": 9,
+    "step": 1583,
+    "section": "CASHIER PROFILE SEARCH",
+    "requirement": "Preserve applicable Handover filters.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1584",
+    "part": 9,
+    "step": 1584,
+    "section": "CASHIER PROFILE SEARCH",
+    "requirement": "Preserve applicable Profile selection validations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1585",
+    "part": 9,
+    "step": 1585,
+    "section": "DIGITAL PAYMENT HANDOVER",
+    "requirement": "Provide Digital Payment Handover View Access to Cashier.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1586",
+    "part": 9,
+    "step": 1586,
+    "section": "DIGITAL PAYMENT HANDOVER",
+    "requirement": "Display the selected Profile's applicable Digital Payment Handover records.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1587",
+    "part": 9,
+    "step": 1587,
+    "section": "DIGITAL PAYMENT HANDOVER",
+    "requirement": "Display applicable Cash amounts.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1588",
+    "part": 9,
+    "step": 1588,
+    "section": "DIGITAL PAYMENT HANDOVER",
+    "requirement": "Display applicable Bank amounts.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1589",
+    "part": 9,
+    "step": 1589,
+    "section": "DIGITAL PAYMENT HANDOVER",
+    "requirement": "Display applicable pending Handover amounts.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1590",
+    "part": 9,
+    "step": 1590,
+    "section": "DIGITAL PAYMENT HANDOVER",
+    "requirement": "Display applicable Handover status.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1591",
+    "part": 9,
+    "step": 1591,
+    "section": "DIGITAL PAYMENT HANDOVER",
+    "requirement": "Display applicable transaction references.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1592",
+    "part": 9,
+    "step": 1592,
+    "section": "DIGITAL PAYMENT HANDOVER",
+    "requirement": "Preserve applicable Digital Payment Handover History.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1593",
+    "part": 9,
+    "step": 1593,
+    "section": "DIGITAL PAYMENT HANDOVER",
+    "requirement": "Provide the authorized Done operation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1594",
+    "part": 9,
+    "step": 1594,
+    "section": "DIGITAL PAYMENT HANDOVER",
+    "requirement": "Allow Cashier to complete applicable Digital Payment Handover transactions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1595",
+    "part": 9,
+    "step": 1595,
+    "section": "DIGITAL PAYMENT HANDOVER",
+    "requirement": "Validate the selected Profile before completion.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1596",
+    "part": 9,
+    "step": 1596,
+    "section": "DIGITAL PAYMENT HANDOVER",
+    "requirement": "Validate the applicable Handover record.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1597",
+    "part": 9,
+    "step": 1597,
+    "section": "DIGITAL PAYMENT HANDOVER",
+    "requirement": "Validate the applicable financial amounts.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1598",
+    "part": 9,
+    "step": 1598,
+    "section": "DIGITAL PAYMENT HANDOVER",
+    "requirement": "Validate the current Handover status.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1599",
+    "part": 9,
+    "step": 1599,
+    "section": "DIGITAL PAYMENT HANDOVER",
+    "requirement": "Prevent completion of an already completed Handover.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1600",
+    "part": 9,
+    "step": 1600,
+    "section": "DIGITAL PAYMENT HANDOVER",
+    "requirement": "Preserve the existing valid Digital Payment Handover completion workflow.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1601",
+    "part": 9,
+    "step": 1601,
+    "section": "ADMIN HANDOVER",
+    "requirement": "Provide Admin Handover View Access to Cashier.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1602",
+    "part": 9,
+    "step": 1602,
+    "section": "ADMIN HANDOVER",
+    "requirement": "Display the selected Profile's applicable Admin Handover records.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1603",
+    "part": 9,
+    "step": 1603,
+    "section": "ADMIN HANDOVER",
+    "requirement": "Display applicable Cash amounts.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1604",
+    "part": 9,
+    "step": 1604,
+    "section": "ADMIN HANDOVER",
+    "requirement": "Display applicable Bank amounts.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1605",
+    "part": 9,
+    "step": 1605,
+    "section": "ADMIN HANDOVER",
+    "requirement": "Display applicable pending Handover amounts.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1606",
+    "part": 9,
+    "step": 1606,
+    "section": "ADMIN HANDOVER",
+    "requirement": "Display applicable Handover status.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1607",
+    "part": 9,
+    "step": 1607,
+    "section": "ADMIN HANDOVER",
+    "requirement": "Display applicable transaction references.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1608",
+    "part": 9,
+    "step": 1608,
+    "section": "ADMIN HANDOVER",
+    "requirement": "Preserve applicable Admin Handover History.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1609",
+    "part": 9,
+    "step": 1609,
+    "section": "ADMIN HANDOVER",
+    "requirement": "Provide the authorized Done operation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1610",
+    "part": 9,
+    "step": 1610,
+    "section": "ADMIN HANDOVER",
+    "requirement": "Allow Cashier to complete applicable Admin Handover transactions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1611",
+    "part": 9,
+    "step": 1611,
+    "section": "ADMIN HANDOVER",
+    "requirement": "Validate the selected Profile before completion.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1612",
+    "part": 9,
+    "step": 1612,
+    "section": "ADMIN HANDOVER",
+    "requirement": "Validate the applicable Handover record.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1613",
+    "part": 9,
+    "step": 1613,
+    "section": "ADMIN HANDOVER",
+    "requirement": "Validate the applicable financial amounts.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1614",
+    "part": 9,
+    "step": 1614,
+    "section": "ADMIN HANDOVER",
+    "requirement": "Validate the current Handover status.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1615",
+    "part": 9,
+    "step": 1615,
+    "section": "ADMIN HANDOVER",
+    "requirement": "Prevent completion of an already completed Handover.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1616",
+    "part": 9,
+    "step": 1616,
+    "section": "ADMIN HANDOVER",
+    "requirement": "Preserve the existing valid Admin Handover completion workflow.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1617",
+    "part": 9,
+    "step": 1617,
+    "section": "EXCLUSIVE CASHIER DONE AUTHORITY",
+    "requirement": "Grant Handover Done authority exclusively to authorized Cashier users.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1618",
+    "part": 9,
+    "step": 1618,
+    "section": "EXCLUSIVE CASHIER DONE AUTHORITY",
+    "requirement": "Apply this restriction to Digital Payment Handover.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1619",
+    "part": 9,
+    "step": 1619,
+    "section": "EXCLUSIVE CASHIER DONE AUTHORITY",
+    "requirement": "Apply this restriction to Admin Handover.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1620",
+    "part": 9,
+    "step": 1620,
+    "section": "EXCLUSIVE CASHIER DONE AUTHORITY",
+    "requirement": "Require Cashier to be the currently active operational Department.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1621",
+    "part": 9,
+    "step": 1621,
+    "section": "EXCLUSIVE CASHIER DONE AUTHORITY",
+    "requirement": "Require a valid authenticated User Account.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1622",
+    "part": 9,
+    "step": 1622,
+    "section": "EXCLUSIVE CASHIER DONE AUTHORITY",
+    "requirement": "Require an active authorized Cashier Department assignment.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1623",
+    "part": 9,
+    "step": 1623,
+    "section": "EXCLUSIVE CASHIER DONE AUTHORITY",
+    "requirement": "Do not grant Handover Done authority to Admin.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1624",
+    "part": 9,
+    "step": 1624,
+    "section": "EXCLUSIVE CASHIER DONE AUTHORITY",
+    "requirement": "Do not grant Handover Done authority to Management.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1625",
+    "part": 9,
+    "step": 1625,
+    "section": "EXCLUSIVE CASHIER DONE AUTHORITY",
+    "requirement": "Do not grant Handover Done authority to Office.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1626",
+    "part": 9,
+    "step": 1626,
+    "section": "EXCLUSIVE CASHIER DONE AUTHORITY",
+    "requirement": "Do not grant Handover Done authority to Field Executive.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1627",
+    "part": 9,
+    "step": 1627,
+    "section": "EXCLUSIVE CASHIER DONE AUTHORITY",
+    "requirement": "Do not grant Handover Done authority to PRO.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1628",
+    "part": 9,
+    "step": 1628,
+    "section": "EXCLUSIVE CASHIER DONE AUTHORITY",
+    "requirement": "Do not grant Handover Done authority to Other Departments.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1629",
+    "part": 9,
+    "step": 1629,
+    "section": "EXCLUSIVE CASHIER DONE AUTHORITY",
+    "requirement": "Do not override Cashier exclusivity through Full Access permissions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1630",
+    "part": 9,
+    "step": 1630,
+    "section": "EXCLUSIVE CASHIER DONE AUTHORITY",
+    "requirement": "Do not override Cashier exclusivity through administrative privileges.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1631",
+    "part": 9,
+    "step": 1631,
+    "section": "EXCLUSIVE CASHIER DONE AUTHORITY",
+    "requirement": "Do not override Cashier exclusivity through Custom Access permissions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1632",
+    "part": 9,
+    "step": 1632,
+    "section": "EXCLUSIVE CASHIER DONE AUTHORITY",
+    "requirement": "Hide actionable Handover Done controls from unauthorized users.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1633",
+    "part": 9,
+    "step": 1633,
+    "section": "EXCLUSIVE CASHIER DONE AUTHORITY",
+    "requirement": "Prevent unauthorized Handover completion at the actual operation level.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1634",
+    "part": 9,
+    "step": 1634,
+    "section": "EXCLUSIVE CASHIER DONE AUTHORITY",
+    "requirement": "Reject unauthorized Handover completion requests.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1635",
+    "part": 9,
+    "step": 1635,
+    "section": "EXCLUSIVE CASHIER DONE AUTHORITY",
+    "requirement": "Do not rely exclusively on button visibility for enforcement.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1636",
+    "part": 9,
+    "step": 1636,
+    "section": "EXCLUSIVE CASHIER DONE AUTHORITY",
+    "requirement": "Restrict this exclusive Done rule specifically to Handover completion.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1637",
+    "part": 9,
+    "step": 1637,
+    "section": "EXCLUSIVE CASHIER DONE AUTHORITY",
+    "requirement": "Preserve unrelated authorized Done functions elsewhere in the software.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1638",
+    "part": 9,
+    "step": 1638,
+    "section": "ADMIN AND MANAGEMENT HANDOVER VIEW ACCESS",
+    "requirement": "Preserve Admin View Access to Digital Payment Handover.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1639",
+    "part": 9,
+    "step": 1639,
+    "section": "ADMIN AND MANAGEMENT HANDOVER VIEW ACCESS",
+    "requirement": "Preserve Admin View Access to Admin Handover.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1640",
+    "part": 9,
+    "step": 1640,
+    "section": "ADMIN AND MANAGEMENT HANDOVER VIEW ACCESS",
+    "requirement": "Allow Admin to view applicable Handover records.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1641",
+    "part": 9,
+    "step": 1641,
+    "section": "ADMIN AND MANAGEMENT HANDOVER VIEW ACCESS",
+    "requirement": "Allow Admin to search applicable Profiles.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1642",
+    "part": 9,
+    "step": 1642,
+    "section": "ADMIN AND MANAGEMENT HANDOVER VIEW ACCESS",
+    "requirement": "Allow Admin to view applicable Handover History.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1643",
+    "part": 9,
+    "step": 1643,
+    "section": "ADMIN AND MANAGEMENT HANDOVER VIEW ACCESS",
+    "requirement": "Do not provide Admin with an actionable Handover Done button.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1644",
+    "part": 9,
+    "step": 1644,
+    "section": "ADMIN AND MANAGEMENT HANDOVER VIEW ACCESS",
+    "requirement": "Preserve Management View Access to both Handover sections.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1645",
+    "part": 9,
+    "step": 1645,
+    "section": "ADMIN AND MANAGEMENT HANDOVER VIEW ACCESS",
+    "requirement": "Allow Management to view all applicable Profile Handover records.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1646",
+    "part": 9,
+    "step": 1646,
+    "section": "ADMIN AND MANAGEMENT HANDOVER VIEW ACCESS",
+    "requirement": "Do not provide Management with an actionable Handover Done button.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1647",
+    "part": 9,
+    "step": 1647,
+    "section": "ADMIN AND MANAGEMENT HANDOVER VIEW ACCESS",
+    "requirement": "Preserve Office's own Digital Payment Handover View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1648",
+    "part": 9,
+    "step": 1648,
+    "section": "ADMIN AND MANAGEMENT HANDOVER VIEW ACCESS",
+    "requirement": "Do not provide Office with an actionable Handover Done button.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1649",
+    "part": 9,
+    "step": 1649,
+    "section": "ADMIN AND MANAGEMENT HANDOVER VIEW ACCESS",
+    "requirement": "Preserve existing authorized Handover viewing permissions without expanding completion authority.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1650",
+    "part": 9,
+    "step": 1650,
+    "section": "HANDOVER COMPLETION AND FINANCIAL UPDATES",
+    "requirement": "Process Handover completion only after successful authorization and validation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1651",
+    "part": 9,
+    "step": 1651,
+    "section": "HANDOVER COMPLETION AND FINANCIAL UPDATES",
+    "requirement": "Record the actual Handover completion date and time.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1652",
+    "part": 9,
+    "step": 1652,
+    "section": "HANDOVER COMPLETION AND FINANCIAL UPDATES",
+    "requirement": "Record the actual Cashier User.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1653",
+    "part": 9,
+    "step": 1653,
+    "section": "HANDOVER COMPLETION AND FINANCIAL UPDATES",
+    "requirement": "Record the actual Cashier Profile where applicable.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1654",
+    "part": 9,
+    "step": 1654,
+    "section": "HANDOVER COMPLETION AND FINANCIAL UPDATES",
+    "requirement": "Record the active Cashier Department.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1655",
+    "part": 9,
+    "step": 1655,
+    "section": "HANDOVER COMPLETION AND FINANCIAL UPDATES",
+    "requirement": "Record the Profile whose Handover is being completed.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1656",
+    "part": 9,
+    "step": 1656,
+    "section": "HANDOVER COMPLETION AND FINANCIAL UPDATES",
+    "requirement": "Record the applicable Handover reference.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1657",
+    "part": 9,
+    "step": 1657,
+    "section": "HANDOVER COMPLETION AND FINANCIAL UPDATES",
+    "requirement": "Record the applicable Cash amount.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1658",
+    "part": 9,
+    "step": 1658,
+    "section": "HANDOVER COMPLETION AND FINANCIAL UPDATES",
+    "requirement": "Record the applicable Bank amount.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1659",
+    "part": 9,
+    "step": 1659,
+    "section": "HANDOVER COMPLETION AND FINANCIAL UPDATES",
+    "requirement": "Record the applicable total amount.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1660",
+    "part": 9,
+    "step": 1660,
+    "section": "HANDOVER COMPLETION AND FINANCIAL UPDATES",
+    "requirement": "Preserve the original transaction owner.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1661",
+    "part": 9,
+    "step": 1661,
+    "section": "HANDOVER COMPLETION AND FINANCIAL UPDATES",
+    "requirement": "Preserve the original Payment and Collection operator information.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1662",
+    "part": 9,
+    "step": 1662,
+    "section": "HANDOVER COMPLETION AND FINANCIAL UPDATES",
+    "requirement": "Update the applicable Handover status to Done after successful completion.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1663",
+    "part": 9,
+    "step": 1663,
+    "section": "HANDOVER COMPLETION AND FINANCIAL UPDATES",
+    "requirement": "Update the applicable Cash balance according to the existing valid workflow.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1664",
+    "part": 9,
+    "step": 1664,
+    "section": "HANDOVER COMPLETION AND FINANCIAL UPDATES",
+    "requirement": "Update the applicable Bank balance according to the existing valid workflow.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1665",
+    "part": 9,
+    "step": 1665,
+    "section": "HANDOVER COMPLETION AND FINANCIAL UPDATES",
+    "requirement": "Reset only the applicable successfully handed-over balances.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1666",
+    "part": 9,
+    "step": 1666,
+    "section": "HANDOVER COMPLETION AND FINANCIAL UPDATES",
+    "requirement": "Do not reset unrelated pending balances.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1667",
+    "part": 9,
+    "step": 1667,
+    "section": "HANDOVER COMPLETION AND FINANCIAL UPDATES",
+    "requirement": "Do not reset unrelated Profile balances.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1668",
+    "part": 9,
+    "step": 1668,
+    "section": "HANDOVER COMPLETION AND FINANCIAL UPDATES",
+    "requirement": "Update applicable Cashbook records.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1669",
+    "part": 9,
+    "step": 1669,
+    "section": "HANDOVER COMPLETION AND FINANCIAL UPDATES",
+    "requirement": "Update applicable Digital Payment records.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1670",
+    "part": 9,
+    "step": 1670,
+    "section": "HANDOVER COMPLETION AND FINANCIAL UPDATES",
+    "requirement": "Update applicable Inventory-related financial records.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1671",
+    "part": 9,
+    "step": 1671,
+    "section": "HANDOVER COMPLETION AND FINANCIAL UPDATES",
+    "requirement": "Update applicable Reports.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1672",
+    "part": 9,
+    "step": 1672,
+    "section": "HANDOVER COMPLETION AND FINANCIAL UPDATES",
+    "requirement": "Preserve original Payment and Collection transaction records.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1673",
+    "part": 9,
+    "step": 1673,
+    "section": "HANDOVER COMPLETION AND FINANCIAL UPDATES",
+    "requirement": "Preserve the completed Handover record.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1674",
+    "part": 9,
+    "step": 1674,
+    "section": "HANDOVER COMPLETION AND FINANCIAL UPDATES",
+    "requirement": "Preserve the complete Handover History.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1675",
+    "part": 9,
+    "step": 1675,
+    "section": "HANDOVER COMPLETION AND FINANCIAL UPDATES",
+    "requirement": "Prevent duplicate Cashbook entries.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1676",
+    "part": 9,
+    "step": 1676,
+    "section": "HANDOVER COMPLETION AND FINANCIAL UPDATES",
+    "requirement": "Prevent duplicate financial transfers.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1677",
+    "part": 9,
+    "step": 1677,
+    "section": "HANDOVER COMPLETION AND FINANCIAL UPDATES",
+    "requirement": "Prevent duplicate balance deductions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1678",
+    "part": 9,
+    "step": 1678,
+    "section": "HANDOVER COMPLETION AND FINANCIAL UPDATES",
+    "requirement": "Prevent duplicate Handover completion.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1679",
+    "part": 9,
+    "step": 1679,
+    "section": "HANDOVER TRANSACTION INTEGRITY",
+    "requirement": "Process related Handover financial updates atomically wherever supported.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1680",
+    "part": 9,
+    "step": 1680,
+    "section": "HANDOVER TRANSACTION INTEGRITY",
+    "requirement": "Do not mark Handover as Done if the required financial updates fail.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1681",
+    "part": 9,
+    "step": 1681,
+    "section": "HANDOVER TRANSACTION INTEGRITY",
+    "requirement": "Preserve the original pending status when completion fails.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1682",
+    "part": 9,
+    "step": 1682,
+    "section": "HANDOVER TRANSACTION INTEGRITY",
+    "requirement": "Preserve original financial balances when completion fails.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1683",
+    "part": 9,
+    "step": 1683,
+    "section": "HANDOVER TRANSACTION INTEGRITY",
+    "requirement": "Display a clear error when Handover completion fails.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1684",
+    "part": 9,
+    "step": 1684,
+    "section": "HANDOVER TRANSACTION INTEGRITY",
+    "requirement": "Prevent repeated button presses from creating duplicate completion records.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1685",
+    "part": 9,
+    "step": 1685,
+    "section": "HANDOVER TRANSACTION INTEGRITY",
+    "requirement": "Prevent simultaneous completion of the same Handover by multiple Cashiers.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1686",
+    "part": 9,
+    "step": 1686,
+    "section": "HANDOVER TRANSACTION INTEGRITY",
+    "requirement": "Validate the latest Handover status before confirming completion.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1687",
+    "part": 9,
+    "step": 1687,
+    "section": "HANDOVER TRANSACTION INTEGRITY",
+    "requirement": "Preserve unique Handover transaction identities.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1688",
+    "part": 9,
+    "step": 1688,
+    "section": "HANDOVER TRANSACTION INTEGRITY",
+    "requirement": "Prevent duplicate completion during synchronization retries.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1689",
+    "part": 9,
+    "step": 1689,
+    "section": "HANDOVER TRANSACTION INTEGRITY",
+    "requirement": "Preserve the original Cashier attribution during synchronization.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1690",
+    "part": 9,
+    "step": 1690,
+    "section": "HANDOVER TRANSACTION INTEGRITY",
+    "requirement": "Maintain consistent Handover information across all applicable modules.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1691",
+    "part": 9,
+    "step": 1691,
+    "section": "CASHIER-ONLY ACCESS RESTRICTIONS",
+    "requirement": "Do not provide Cashier with general Contacts access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1692",
+    "part": 9,
+    "step": 1692,
+    "section": "CASHIER-ONLY ACCESS RESTRICTIONS",
+    "requirement": "Do not provide Cashier with general People access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1693",
+    "part": 9,
+    "step": 1693,
+    "section": "CASHIER-ONLY ACCESS RESTRICTIONS",
+    "requirement": "Do not provide Cashier with general Profile access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1694",
+    "part": 9,
+    "step": 1694,
+    "section": "CASHIER-ONLY ACCESS RESTRICTIONS",
+    "requirement": "Do not provide Cashier with administrative Inventory access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1695",
+    "part": 9,
+    "step": 1695,
+    "section": "CASHIER-ONLY ACCESS RESTRICTIONS",
+    "requirement": "Do not provide Cashier with Physical Book operations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1696",
+    "part": 9,
+    "step": 1696,
+    "section": "CASHIER-ONLY ACCESS RESTRICTIONS",
+    "requirement": "Do not provide Cashier with Digital Book operations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1697",
+    "part": 9,
+    "step": 1697,
+    "section": "CASHIER-ONLY ACCESS RESTRICTIONS",
+    "requirement": "Do not provide Cashier with Boxes operations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1698",
+    "part": 9,
+    "step": 1698,
+    "section": "CASHIER-ONLY ACCESS RESTRICTIONS",
+    "requirement": "Do not provide Cashier with general Customer operations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1699",
+    "part": 9,
+    "step": 1699,
+    "section": "CASHIER-ONLY ACCESS RESTRICTIONS",
+    "requirement": "Do not provide Cashier with unrelated Collection operations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1700",
+    "part": 9,
+    "step": 1700,
+    "section": "CASHIER-ONLY ACCESS RESTRICTIONS",
+    "requirement": "Do not provide Cashier with Field Bill operations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1701",
+    "part": 9,
+    "step": 1701,
+    "section": "CASHIER-ONLY ACCESS RESTRICTIONS",
+    "requirement": "Do not provide Cashier with Non-Field Bill operations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1702",
+    "part": 9,
+    "step": 1702,
+    "section": "CASHIER-ONLY ACCESS RESTRICTIONS",
+    "requirement": "Do not provide Cashier with Pending Bill operations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1703",
+    "part": 9,
+    "step": 1703,
+    "section": "CASHIER-ONLY ACCESS RESTRICTIONS",
+    "requirement": "Do not provide Cashier with Digital Payment receipt creation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1704",
+    "part": 9,
+    "step": 1704,
+    "section": "CASHIER-ONLY ACCESS RESTRICTIONS",
+    "requirement": "Do not provide Cashier with Digital Payment Purpose management.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1705",
+    "part": 9,
+    "step": 1705,
+    "section": "CASHIER-ONLY ACCESS RESTRICTIONS",
+    "requirement": "Do not provide Cashier with separate administrative Payments access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1706",
+    "part": 9,
+    "step": 1706,
+    "section": "CASHIER-ONLY ACCESS RESTRICTIONS",
+    "requirement": "Do not provide Cashier with Vouchers access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1707",
+    "part": 9,
+    "step": 1707,
+    "section": "CASHIER-ONLY ACCESS RESTRICTIONS",
+    "requirement": "Do not provide Cashier with SLR access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1708",
+    "part": 9,
+    "step": 1708,
+    "section": "CASHIER-ONLY ACCESS RESTRICTIONS",
+    "requirement": "Do not provide Cashier with Category operations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1709",
+    "part": 9,
+    "step": 1709,
+    "section": "CASHIER-ONLY ACCESS RESTRICTIONS",
+    "requirement": "Do not provide Cashier with Transfer operations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1710",
+    "part": 9,
+    "step": 1710,
+    "section": "CASHIER-ONLY ACCESS RESTRICTIONS",
+    "requirement": "Do not provide Cashier with general Cashbook access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1711",
+    "part": 9,
+    "step": 1711,
+    "section": "CASHIER-ONLY ACCESS RESTRICTIONS",
+    "requirement": "Do not provide Cashier with unrelated Reports access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1712",
+    "part": 9,
+    "step": 1712,
+    "section": "CASHIER-ONLY ACCESS RESTRICTIONS",
+    "requirement": "Do not provide Cashier with unrelated Search access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1713",
+    "part": 9,
+    "step": 1713,
+    "section": "CASHIER-ONLY ACCESS RESTRICTIONS",
+    "requirement": "Do not provide Cashier with User Management access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1714",
+    "part": 9,
+    "step": 1714,
+    "section": "CASHIER-ONLY ACCESS RESTRICTIONS",
+    "requirement": "Do not provide Cashier with Department Management access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1715",
+    "part": 9,
+    "step": 1715,
+    "section": "CASHIER-ONLY ACCESS RESTRICTIONS",
+    "requirement": "Do not provide Cashier with Role or Permission Management access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1716",
+    "part": 9,
+    "step": 1716,
+    "section": "CASHIER-ONLY ACCESS RESTRICTIONS",
+    "requirement": "Hide all unrelated Main Tabs and Sub Tabs.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1717",
+    "part": 9,
+    "step": 1717,
+    "section": "CASHIER-ONLY ACCESS RESTRICTIONS",
+    "requirement": "Preserve only the two authorized Handover workflows and essential account controls.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1718",
+    "part": 9,
+    "step": 1718,
+    "section": "CASHIER PROFILE BOOK AND BOX ELIGIBILITY",
+    "requirement": "Exclude Cashier-only profiles from normal Physical Book Issue.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1719",
+    "part": 9,
+    "step": 1719,
+    "section": "CASHIER PROFILE BOOK AND BOX ELIGIBILITY",
+    "requirement": "Exclude Cashier-only profiles from Urgent Book Issue.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1720",
+    "part": 9,
+    "step": 1720,
+    "section": "CASHIER PROFILE BOOK AND BOX ELIGIBILITY",
+    "requirement": "Exclude Cashier-only profiles from new Physical Book Return allocations and unrelated Book workflows.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1721",
+    "part": 9,
+    "step": 1721,
+    "section": "CASHIER PROFILE BOOK AND BOX ELIGIBILITY",
+    "requirement": "Exclude Cashier-only profiles from Digital Book Issue.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1722",
+    "part": 9,
+    "step": 1722,
+    "section": "CASHIER PROFILE BOOK AND BOX ELIGIBILITY",
+    "requirement": "Exclude Cashier-only profiles from new Digital Book receipt stock allocation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1723",
+    "part": 9,
+    "step": 1723,
+    "section": "CASHIER PROFILE BOOK AND BOX ELIGIBILITY",
+    "requirement": "Exclude Cashier-only profiles from new Box Issue.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1724",
+    "part": 9,
+    "step": 1724,
+    "section": "CASHIER PROFILE BOOK AND BOX ELIGIBILITY",
+    "requirement": "Exclude Cashier-only profiles from new Customer Box operations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1725",
+    "part": 9,
+    "step": 1725,
+    "section": "CASHIER PROFILE BOOK AND BOX ELIGIBILITY",
+    "requirement": "Exclude Cashier-only profiles from unrelated Customer Collection operations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1726",
+    "part": 9,
+    "step": 1726,
+    "section": "CASHIER PROFILE BOOK AND BOX ELIGIBILITY",
+    "requirement": "Do not delete existing historical records when a Profile becomes Cashier-only.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1727",
+    "part": 9,
+    "step": 1727,
+    "section": "CASHIER PROFILE BOOK AND BOX ELIGIBILITY",
+    "requirement": "Preserve outstanding historical stock and financial obligations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1728",
+    "part": 9,
+    "step": 1728,
+    "section": "CASHIER PROFILE BOOK AND BOX ELIGIBILITY",
+    "requirement": "Allow authorized administrative reconciliation of existing outstanding records under their applicable historical rules.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1729",
+    "part": 9,
+    "step": 1729,
+    "section": "CASHIER PROFILE BOOK AND BOX ELIGIBILITY",
+    "requirement": "Do not create new unauthorized Book or Box allocations through historical reconciliation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1730",
+    "part": 9,
+    "step": 1730,
+    "section": "CASHIER PROFILE BOOK AND BOX ELIGIBILITY",
+    "requirement": "Distinguish Cashier-only profiles from Profiles having additional eligible Department assignments.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1731",
+    "part": 9,
+    "step": 1731,
+    "section": "CASHIER PROFILE BOOK AND BOX ELIGIBILITY",
+    "requirement": "Preserve valid Book and Box eligibility associated with other authorized Department assignments.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1732",
+    "part": 9,
+    "step": 1732,
+    "section": "CASHIER PROFILE BOOK AND BOX ELIGIBILITY",
+    "requirement": "Do not permit Cashier operational sessions to exercise those other Department permissions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1733",
+    "part": 9,
+    "step": 1733,
+    "section": "MULTI-DEPARTMENT CASHIER USERS",
+    "requirement": "Allow a Cashier User to have additional authorized Department assignments.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1734",
+    "part": 9,
+    "step": 1734,
+    "section": "MULTI-DEPARTMENT CASHIER USERS",
+    "requirement": "Require the User to select the applicable active Department.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1735",
+    "part": 9,
+    "step": 1735,
+    "section": "MULTI-DEPARTMENT CASHIER USERS",
+    "requirement": "Apply Cashier-only permissions when Cashier is selected.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1736",
+    "part": 9,
+    "step": 1736,
+    "section": "MULTI-DEPARTMENT CASHIER USERS",
+    "requirement": "Do not combine Cashier permissions with Office permissions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1737",
+    "part": 9,
+    "step": 1737,
+    "section": "MULTI-DEPARTMENT CASHIER USERS",
+    "requirement": "Do not combine Cashier permissions with Management permissions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1738",
+    "part": 9,
+    "step": 1738,
+    "section": "MULTI-DEPARTMENT CASHIER USERS",
+    "requirement": "Do not combine Cashier permissions with other assigned Department permissions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1739",
+    "part": 9,
+    "step": 1739,
+    "section": "MULTI-DEPARTMENT CASHIER USERS",
+    "requirement": "Remove Handover Done authority immediately when switching away from Cashier.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1740",
+    "part": 9,
+    "step": 1740,
+    "section": "MULTI-DEPARTMENT CASHIER USERS",
+    "requirement": "Restore authorized Handover Done authority when switching to Cashier.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1741",
+    "part": 9,
+    "step": 1741,
+    "section": "MULTI-DEPARTMENT CASHIER USERS",
+    "requirement": "Validate the active Department before every Handover completion.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1742",
+    "part": 9,
+    "step": 1742,
+    "section": "MULTI-DEPARTMENT CASHIER USERS",
+    "requirement": "Reject Handover completion from an outdated Cashier screen after Department Switching.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1743",
+    "part": 9,
+    "step": 1743,
+    "section": "MULTI-DEPARTMENT CASHIER USERS",
+    "requirement": "Record completed Handover transactions under the Cashier Department.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1744",
+    "part": 9,
+    "step": 1744,
+    "section": "MULTI-DEPARTMENT CASHIER USERS",
+    "requirement": "Preserve Cashier attribution even if the same User subsequently switches to Management.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1745",
+    "part": 9,
+    "step": 1745,
+    "section": "MULTI-DEPARTMENT CASHIER USERS",
+    "requirement": "Apply the detailed Multi-Department requirements specified in Part 13.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1746",
+    "part": 9,
+    "step": 1746,
+    "section": "CASHIER SECURITY AND AUDIT HISTORY",
+    "requirement": "Prevent unauthorized access through direct navigation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1747",
+    "part": 9,
+    "step": 1747,
+    "section": "CASHIER SECURITY AND AUDIT HISTORY",
+    "requirement": "Prevent unauthorized access through alternative function entry points.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1748",
+    "part": 9,
+    "step": 1748,
+    "section": "CASHIER SECURITY AND AUDIT HISTORY",
+    "requirement": "Prevent unauthorized operations through previously opened screens.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1749",
+    "part": 9,
+    "step": 1749,
+    "section": "CASHIER SECURITY AND AUDIT HISTORY",
+    "requirement": "Prevent unauthorized Handover completion through modified requests.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1750",
+    "part": 9,
+    "step": 1750,
+    "section": "CASHIER SECURITY AND AUDIT HISTORY",
+    "requirement": "Prevent Cashier users from modifying their own permissions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1751",
+    "part": 9,
+    "step": 1751,
+    "section": "CASHIER SECURITY AND AUDIT HISTORY",
+    "requirement": "Prevent Cashier users from assigning themselves additional Departments.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1752",
+    "part": 9,
+    "step": 1752,
+    "section": "CASHIER SECURITY AND AUDIT HISTORY",
+    "requirement": "Preserve complete Handover completion audit records.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1753",
+    "part": 9,
+    "step": 1753,
+    "section": "CASHIER SECURITY AND AUDIT HISTORY",
+    "requirement": "Preserve the original Handover amount and reference.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1754",
+    "part": 9,
+    "step": 1754,
+    "section": "CASHIER SECURITY AND AUDIT HISTORY",
+    "requirement": "Preserve the actual completing Cashier's identity.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1755",
+    "part": 9,
+    "step": 1755,
+    "section": "CASHIER SECURITY AND AUDIT HISTORY",
+    "requirement": "Preserve the applicable Department identity.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1756",
+    "part": 9,
+    "step": 1756,
+    "section": "CASHIER SECURITY AND AUDIT HISTORY",
+    "requirement": "Preserve the original completion date and time.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1757",
+    "part": 9,
+    "step": 1757,
+    "section": "CASHIER SECURITY AND AUDIT HISTORY",
+    "requirement": "Preserve Handover History during Backup and Restore.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1758",
+    "part": 9,
+    "step": 1758,
+    "section": "CASHIER SECURITY AND AUDIT HISTORY",
+    "requirement": "Preserve Handover History during synchronization.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1759",
+    "part": 9,
+    "step": 1759,
+    "section": "CASHIER SECURITY AND AUDIT HISTORY",
+    "requirement": "Preserve applicable Handover financial integrity during recovery.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1760",
+    "part": 9,
+    "step": 1760,
+    "section": "CASHIER SECURITY AND AUDIT HISTORY",
+    "requirement": "Include every applicable Cashier access restriction in the cumulative Master Checklist.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1761",
+    "part": 9,
+    "step": 1761,
+    "section": "CASHIER SECURITY AND AUDIT HISTORY",
+    "requirement": "Include independent tests for both Handover Done operations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1762",
+    "part": 9,
+    "step": 1762,
+    "section": "CASHIER SECURITY AND AUDIT HISTORY",
+    "requirement": "Include independent tests confirming that Admin cannot perform Handover Done.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1763",
+    "part": 9,
+    "step": 1763,
+    "section": "CASHIER SECURITY AND AUDIT HISTORY",
+    "requirement": "Include independent tests confirming that Management cannot perform Handover Done.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1764",
+    "part": 9,
+    "step": 1764,
+    "section": "CASHIER SECURITY AND AUDIT HISTORY",
+    "requirement": "Include independent tests confirming that unauthorized Departments cannot perform Handover Done.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1765",
+    "part": 9,
+    "step": 1765,
+    "section": "CASHIER SECURITY AND AUDIT HISTORY",
+    "requirement": "Include independent tests confirming that Cashier cannot access unrelated modules.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1766",
+    "part": 9,
+    "step": 1766,
+    "section": "CASHIER SECURITY AND AUDIT HISTORY",
+    "requirement": "Include independent tests for duplicate completion prevention.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P09-1767",
+    "part": 9,
+    "step": 1767,
+    "section": "CASHIER SECURITY AND AUDIT HISTORY",
+    "requirement": "Include independent tests for Department Switching and Handover authorization.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  }
+]

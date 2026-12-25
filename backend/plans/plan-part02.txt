@@ -1,0 +1,174 @@
+CM CENTRE — CONSOLIDATED MASTER IMPLEMENTATION PROMPT
+
+PART 02/15 — FIELD EXECUTIVE AND PRO: PROFILE ACCESS, SLR AND CALENDAR
+
+COMMON DEPARTMENT CONFIGURATION
+
+106. Apply the same access permissions to Field Executive and PRO.
+107. Apply the same applicable business rules to both Departments.
+108. Maintain independent Department identities.
+109. Maintain independent Profile records.
+110. Apply the following requirements whenever Field Executive or PRO is the active operational Department.
+
+MAIN NAVIGATION AND PROFILE ACCESS
+
+111. Replace Contacts with Profile in the authorized main navigation.
+112. Open the User's own Profile directly when Profile is selected.
+113. Do not display the general People list.
+114. Do not display the general Profile list.
+115. Do not allow unrestricted access to other Profiles.
+116. Restrict general Profile viewing to the User's own Profile.
+117. Preserve explicitly authorized cross-profile Customer operations.
+118. Do not treat cross-profile Customer access as general Profile access.
+
+PROFILE SECTIONS
+
+119. Display all existing applicable Profile sections from Personal Information through Bank.
+120. Preserve the existing Profile section order.
+121. Provide Personal Information View Access.
+122. Provide Work Information View Access.
+123. Provide Department information View Access.
+124. Provide applicable Location information View Access.
+125. Provide Salary Information View Access.
+126. Provide Period information View Access.
+127. Provide General Commission information View Access.
+128. Provide Special Commission information View Access.
+129. Provide applicable Allowance information View Access.
+130. Provide Partner Ledger View Access.
+131. Provide Boxes access according to Part 05.
+132. Provide Collection View Access.
+133. Provide Bank information View Access.
+134. Provide Old Balance View Access.
+135. Provide the special Profile Calendar.
+136. Provide applicable Attendance View Access.
+137. Preserve all other existing applicable Profile sections.
+138. Do not remove valid Profile information merely because it is not individually listed in this prompt.
+
+PROFILE EDITING RESTRICTIONS
+
+139. Personal Information shall remain View Only.
+140. Work Information shall remain View Only.
+141. Department information shall remain View Only.
+142. Location information shall remain View Only.
+143. Salary Information shall remain View Only.
+144. Period information shall remain View Only.
+145. Commission information shall remain View Only.
+146. Allowance information shall remain View Only.
+147. Partner Ledger shall remain View Only.
+148. Bank information shall remain View Only.
+149. Old Balance shall remain View Only.
+150. Attendance shall remain View Only.
+151. Calendar shall remain View Only.
+152. Collection information shall remain View Only, except explicitly authorized Box Collection operations.
+153. Allow operational access only to the specifically permitted Boxes and Customer functions.
+154. Preserve Admin authority over protected Profile information.
+155. Prevent unauthorized Profile editing.
+156. Prevent unauthorized Profile deletion.
+157. Prevent unauthorized Department changes.
+158. Prevent unauthorized Period changes.
+159. Prevent unauthorized Commission changes.
+160. Prevent unauthorized Allowance changes.
+161. Prevent unauthorized financial record modification.
+
+ATTENDANCE ACCESS
+
+162. Allow Field Executive users to view their own Attendance records.
+163. Allow PRO users to view their own Attendance records.
+164. Preserve existing applicable Attendance information.
+165. Display the applicable Attendance history.
+166. Provide Print functionality.
+167. Provide Download functionality.
+168. Provide Share functionality.
+169. Restrict Attendance exports to authorized records.
+170. Do not allow Field Executive or PRO users to modify Attendance records.
+171. Preserve authorized administrative Attendance operations.
+
+SLR APPLICABILITY AND ACCESS
+
+172. Apply the specified SLR functionality exclusively to Field Executive and PRO profiles.
+173. Identify the actual existing SLR-related modules and functions.
+174. Preserve the existing SLR, SLR Advance and SLR Attendance functionality wherever present.
+175. Do not create duplicate SLR modules.
+176. Do not create nonexistent SLR sections merely to satisfy naming differences.
+177. Allow authorized Admin users to operate applicable SLR functions.
+178. Do not provide SLR operational access to Field Executive users.
+179. Do not provide SLR operational access to PRO users.
+180. Hide the SLR operational tabs from Field Executive and PRO users.
+181. Restrict SLR Profile selection to applicable Field Executive and PRO profiles.
+182. Do not include unrelated Department profiles in SLR operations.
+183. Preserve the applicable SLR Cash Payment functionality for Field Executive and PRO profiles.
+184. Preserve existing valid SLR calculations.
+185. Preserve existing SLR transaction history.
+186. Preserve existing SLR payment history.
+187. Preserve existing applicable SLR validations.
+188. Apply SLR applicability independently of the operator's Department.
+189. Do not grant SLR operational permission merely because a Profile is eligible for SLR.
+190. Preserve the distinction between SLR applicability and SLR viewing permissions.
+191. Preserve Management's separately specified complete View Access.
+192. Do not grant Management unauthorized SLR operational authority.
+
+SPECIAL PROFILE CALENDAR
+
+193. Provide the special Calendar for Field Executive and PRO profiles.
+194. Allow Field Executive users to view their own Calendar.
+195. Allow PRO users to view their own Calendar.
+196. Preserve authorized administrative Calendar access.
+197. Preserve Management's applicable Calendar View Access.
+198. Do not grant Field Executive or PRO users Calendar editing authority.
+199. Display applicable Book Issue and return deadline information.
+200. Calculate Calendar status using the original Book Issue Date.
+201. Use the Period applicable to each original Book Issue record.
+202. Apply the historical Period configuration saved with the Issue record.
+203. Apply Period One's 40-day deadline.
+204. Apply Period Two's 70-day deadline.
+205. Display the Period One orange warning after 30 days.
+206. Display the Period One red overdue status after 40 days.
+207. Display the Period Two red overdue status after 70 days.
+208. Preserve the existing valid Period Two advance-warning threshold.
+209. Do not invent a new Period Two warning threshold.
+210. Calculate Calendar status independently for each applicable Issue record.
+211. Preserve independent Period One and Period Two tracking.
+212. Do not combine Group One and Group Two deadlines.
+213. Do not reset Calendar deadlines after a partial Book Return.
+214. Do not reset existing Calendar deadlines after an Urgent Book Issue.
+215. Preserve the original deadlines of previously outstanding books.
+216. Track newly issued books using their own Issue records.
+217. Preserve historical Calendar information after Period changes.
+218. Do not apply a newly selected Period retrospectively to previous Issue records.
+219. Keep Calendar overdue status consistent with Book Issue and Return records.
+220. Keep Calendar overdue status consistent with applicable Bill calculations.
+221. Keep Calendar overdue status consistent with Allowance deductions.
+222. Keep Calendar overdue status consistent with Category calculations.
+223. Preserve applicable Calendar information after Department changes.
+
+BOXES AND COLLECTION ACCESS
+
+224. Provide the authorized Boxes operations specified in Part 05.
+225. Allow authorized Customer Box Issue operations.
+226. Allow authorized Customer Box Return operations.
+227. Allow authorized Box Order operations.
+228. Allow authorized Add Collection operations.
+229. Preserve applicable cross-profile Customer operations.
+230. Preserve original Customer ownership.
+231. Record the actual User and active Department performing each operation.
+232. Provide applicable Box History View Access.
+233. Provide applicable Collection Tracking View Access.
+234. Provide applicable Collected by Others View Access.
+235. Preserve authorized Print, Download and Share functionality.
+236. Do not grant unrelated administrative Inventory operations.
+237. Do not apply Physical Book complete-return restrictions to Boxes.
+
+PERMISSION ENFORCEMENT
+
+238. Enforce Field Executive and PRO access restrictions throughout the software.
+239. Prevent unauthorized access to other Profiles.
+240. Prevent unauthorized access to administrative transactions.
+241. Prevent unauthorized access through direct navigation.
+242. Prevent unauthorized operations through previously opened screens.
+243. Preserve applicable Profile data when the active operational Department changes.
+244. Preserve historical Profile and Department attribution.
+245. Apply all remaining Field Executive and PRO business rules specified in subsequent Parts.
+
+END OF PART 02/15
+
+Next: PART 03/15 — Field Executive and PRO: Book Issue, Return, Urgent Issue and Period Rules.

@@ -1,0 +1,315 @@
+PART 08/15 — MANAGEMENT DEPARTMENT: COMPLETE SOFTWARE VIEW ACCESS AND OFFICE OPERATIONAL PERMISSIONS
+
+MANAGEMENT ACCESS PRINCIPLE
+
+1288. Provide complete Software View Access to the Management Department.
+1289. Provide all authorized Office Department operational permissions to Management.
+1290. Combine complete Software View Access with Office operational permissions.
+1291. Do not interpret complete Software View Access as complete operational authority.
+1292. Do not grant Management unrestricted administrative authority.
+1293. Apply Management permissions when Management is the active operational Department.
+1294. Preserve Management as an independent Department configuration.
+1295. Maintain the distinction between Management User permissions and Management Profile business rules.
+
+COMPLETE SOFTWARE VIEW ACCESS
+
+1296. Provide View Access to all applicable existing Main Tabs.
+1297. Provide View Access to all applicable existing Sub Tabs.
+1298. Provide View Access to all applicable existing Subdivisions.
+1299. Provide View Access to all applicable existing Subheadings.
+1300. Provide View Access to applicable records across all Departments.
+1301. Provide View Access to Field Executive records.
+1302. Provide View Access to PRO records.
+1303. Provide View Access to Office records.
+1304. Provide View Access to Management records.
+1305. Provide View Access to applicable Cashier records.
+1306. Provide View Access to applicable Other Department records.
+1307. Preserve existing Department-specific record applicability.
+1308. Do not create nonexistent records merely to provide View Access.
+1309. Extend applicable Management View Access to future software sections.
+1310. Do not expose passwords.
+1311. Do not expose authentication secrets.
+1312. Do not expose protected security credentials.
+
+CONTACTS AND PROFILE ACCESS
+
+1313. Provide the complete Contacts section.
+1314. Provide the People list.
+1315. Provide the Profile list.
+1316. Allow Management to view applicable People records.
+1317. Allow Management to view applicable Profile records.
+1318. Allow Management to view Profiles across all Departments.
+1319. Do not restrict Management viewing exclusively to its own Profile.
+1320. Provide complete applicable Personal Information View Access.
+1321. Provide complete applicable Work Information View Access.
+1322. Provide Department information View Access.
+1323. Provide Location information View Access.
+1324. Provide Work Location information View Access.
+1325. Provide Salary Information View Access.
+1326. Provide Period configuration View Access.
+1327. Provide General Commission View Access.
+1328. Provide Special Commission View Access.
+1329. Provide Allowance information View Access.
+1330. Provide Partner Ledger View Access.
+1331. Provide Boxes View Access.
+1332. Provide Collection View Access.
+1333. Provide Bank information View Access.
+1334. Provide Old Balance View Access wherever applicable.
+1335. Provide Attendance View Access wherever applicable.
+1336. Provide special Calendar View Access wherever applicable.
+1337. Preserve other existing applicable Profile sections.
+1338. Preserve historical Profile information after Department changes.
+1339. Do not grant unauthorized Profile editing.
+1340. Do not grant unauthorized Profile deletion.
+1341. Do not grant unauthorized Department reassignment.
+1342. Do not grant unauthorized Salary Information modification.
+1343. Do not grant unauthorized Period modification.
+1344. Do not grant unauthorized Commission modification.
+1345. Do not grant unauthorized Allowance modification.
+1346. Do not grant unauthorized Bank information modification.
+
+OFFICE OPERATIONAL PERMISSION INHERITANCE
+
+1347. Grant Management all authorized Office operational permissions specified in Parts 05, 06 and 07.
+1348. Preserve the operational restrictions associated with those Office permissions.
+1349. Preserve the authorized record scope associated with each inherited operation.
+1350. Preserve the applicable validation rules associated with each inherited operation.
+1351. Apply future authorized Office operational permission changes to Management.
+1352. Do not automatically inherit unrelated administrative permissions.
+1353. Do not automatically inherit Field Executive or PRO-specific business rules.
+1354. Do not automatically inherit Other Department Type-wise Book replacement rules.
+1355. Preserve existing valid Management Profile business rules unless explicitly changed.
+
+MANAGEMENT BOXES OPERATIONS
+
+1356. Provide the complete common Boxes operational permissions specified in Part 05.
+1357. Allow authorized Box Order operations.
+1358. Allow authorized Customer Box Issue.
+1359. Allow authorized Customer Box Return.
+1360. Allow authorized Add Collection operations.
+1361. Allow Customer Box Issue from the Management Profile's authorized available stock.
+1362. Do not allow unauthorized use of another Profile's available Box stock.
+1363. Allow authorized cross-profile Customer search.
+1364. Allow authorized cross-profile Customer Box Issue.
+1365. Allow authorized cross-profile Customer Box Return.
+1366. Allow authorized cross-profile Collection.
+1367. Preserve original Customer ownership.
+1368. Preserve original Customer creation information.
+1369. Record the actual operating Profile.
+1370. Record the actual User and active Department.
+1371. Preserve applicable inter-profile Box Return rules.
+1372. Preserve applicable Box stock movement rules.
+1373. Provide complete applicable Issued Boxes View Access.
+1374. Provide complete applicable Box History View Access.
+1375. Provide complete applicable Customer View Access.
+1376. Provide complete applicable Collection Tracking View Access.
+1377. Provide complete applicable Collected by Others View Access.
+1378. Provide applicable Print, Download and Share functionality.
+1379. Do not grant unauthorized administrative Box Issue authority.
+1380. Do not grant unauthorized administrative Box Return authority.
+1381. Do not allow unrestricted Box stock modification.
+
+MANAGEMENT DIGITAL PAYMENT OPERATIONS
+
+1382. Provide Transactions → Digital Payment access.
+1383. Provide the authorized Office Payment operational permissions.
+1384. Allow receipt creation using the Management Profile's own authorized Digital Book allocation.
+1385. Allow receipt creation using its authorized available receipt stock.
+1386. Do not allow receipt creation using another Profile's Digital Books.
+1387. Do not allow unauthorized use of another Profile's receipt stock.
+1388. Preserve applicable receipt and leaf number validations.
+1389. Provide complete applicable Digital Payment Customer View Access.
+1390. Allow authorized Customer search and selection.
+1391. Provide complete applicable Digital Payment Collection View Access.
+1392. Preserve existing authorized Customer operations inherited from Office.
+1393. Prevent unauthorized Customer modification.
+1394. Prevent unauthorized Customer deletion.
+1395. Preserve applicable Digital Payment calculations.
+1396. Preserve applicable receipt generation functionality.
+1397. Preserve applicable receipt Print functionality.
+1398. Preserve applicable receipt Download functionality.
+1399. Preserve applicable receipt Share functionality.
+1400. Provide Purpose configuration View Access.
+1401. Do not grant unauthorized Purpose creation authority.
+1402. Do not grant unauthorized Purpose modification authority.
+1403. Do not grant unauthorized Purpose deletion authority.
+1404. Allow selection of configured Purpose options during authorized receipt creation.
+1405. Preserve applicable Purpose notes.
+1406. Include applicable Purpose information in receipt sharing.
+1407. Preserve actual supported WhatsApp sharing functionality.
+1408. Preserve complete Digital Payment transaction history.
+
+INVENTORY VIEW ACCESS
+
+1409. Provide complete applicable Inventory View Access.
+1410. Provide Physical Books View Access.
+1411. Provide Digital Books View Access.
+1412. Provide Boxes View Access.
+1413. Provide applicable Book Type View Access.
+1414. Provide applicable Book Stock View Access.
+1415. Provide applicable Book Issue View Access.
+1416. Provide applicable Book Return View Access.
+1417. Provide applicable Urgent Issue View Access.
+1418. Provide applicable Parcel Generate View Access.
+1419. Provide applicable Digital Book Issue and Return View Access.
+1420. Provide applicable Box Issue and Return View Access.
+1421. Provide applicable Inventory History View Access.
+1422. Do not grant administrative Physical Book Issue authority.
+1423. Do not grant administrative Physical Book Return authority.
+1424. Do not grant administrative Urgent Book Issue authority.
+1425. Do not grant administrative Digital Book Issue authority.
+1426. Do not grant administrative Digital Book Return authority.
+1427. Do not grant unauthorized Inventory generation authority.
+1428. Preserve explicitly authorized Office operational exceptions.
+
+TRANSACTIONS VIEW ACCESS
+
+1429. Provide complete applicable Transactions View Access.
+1430. Provide Field Bill View Access.
+1431. Provide Non-Field Bill View Access.
+1432. Provide Pending Bill View Access.
+1433. Provide completed Bill View Access.
+1434. Provide applicable Bill History View Access.
+1435. Provide applicable Commission and Allowance information.
+1436. Provide applicable Debt and Balance information.
+1437. Provide applicable Advance information.
+1438. Provide applicable Category information.
+1439. Provide applicable Permission Letter information.
+1440. Do not grant administrative Field Bill creation authority.
+1441. Do not grant administrative Non-Field Bill creation authority.
+1442. Do not grant unauthorized Bill editing authority.
+1443. Do not grant unauthorized Bill completion authority.
+1444. Do not grant unauthorized Bill cancellation authority.
+1445. Do not grant unauthorized Bill deletion authority.
+1446. Preserve authorized Digital Payment receipt operations independently.
+
+PAYMENTS, VOUCHERS AND CASHBOOK
+
+1447. Provide complete applicable Payments View Access.
+1448. Provide applicable Payments History View Access.
+1449. Provide complete applicable Vouchers View Access.
+1450. Provide applicable Voucher History View Access.
+1451. Provide complete applicable Cashbook View Access.
+1452. Provide applicable Opening Balance View Access.
+1453. Provide applicable Income and Expense View Access.
+1454. Provide applicable Cash and Bank balance View Access.
+1455. Provide applicable financial transaction details.
+1456. Do not grant administrative Payments operational authority.
+1457. Do not grant administrative Voucher creation authority.
+1458. Do not grant unauthorized Voucher editing authority.
+1459. Do not grant unauthorized Cashbook editing authority.
+1460. Do not grant unauthorized Opening Balance modification.
+1461. Do not grant unauthorized financial adjustments.
+
+SLR, CATEGORY AND TRANSFER
+
+1462. Provide applicable SLR View Access.
+1463. Provide applicable SLR Advance View Access.
+1464. Provide applicable SLR Attendance View Access.
+1465. Preserve the actual existing SLR module structure.
+1466. Provide applicable SLR Payment History View Access.
+1467. Do not grant SLR operational authority.
+1468. Preserve SLR applicability restrictions for Field Executive and PRO profiles.
+1469. Provide complete applicable Management Category View Access.
+1470. Provide applicable Category History View Access.
+1471. Do not grant unauthorized Category modification authority.
+1472. Provide applicable Transfer View Access.
+1473. Provide applicable Transfer History View Access.
+1474. Do not grant unauthorized Transfer operational authority.
+1475. Preserve applicable Field Executive and PRO-specific Transfer restrictions.
+
+HANDOVER VIEW ACCESS
+
+1476. Provide complete applicable Digital Payment Handover View Access.
+1477. Provide complete applicable Admin Handover View Access.
+1478. Allow Management to view Handover records of all applicable Profiles.
+1479. Provide applicable Profile search.
+1480. Display applicable Cash balances.
+1481. Display applicable Bank balances.
+1482. Display applicable Handover status.
+1483. Display applicable Handover History.
+1484. Do not grant Management Handover Done permission.
+1485. Do not allow Management to confirm Handover completion.
+1486. Do not allow Management to reset Handover balances.
+1487. Do not allow unauthorized Handover creation.
+1488. Do not allow unauthorized Handover editing.
+1489. Do not allow unauthorized Handover approval.
+1490. Do not allow unauthorized Handover cancellation.
+1491. Do not allow unauthorized Handover deletion.
+1492. Preserve Cashier's exclusive Handover Done authority.
+1493. Do not override Cashier exclusivity through complete Software View Access.
+
+REPORTS, SEARCH AND HISTORY
+
+1494. Provide complete applicable Reports View Access.
+1495. Provide applicable People and Profile Reports.
+1496. Provide applicable Department Reports.
+1497. Provide applicable Inventory Reports.
+1498. Provide applicable Financial Reports.
+1499. Provide applicable Income Reports.
+1500. Provide applicable Balance and Advance Reports.
+1501. Provide applicable Attendance Reports.
+1502. Provide applicable Category Reports.
+1503. Provide applicable Book and Box Reports.
+1504. Preserve applicable Report filters.
+1505. Preserve applicable date range selection.
+1506. Provide complete applicable Search access.
+1507. Provide Physical Book Search.
+1508. Provide Digital Book Search.
+1509. Provide Leaf Number Search.
+1510. Provide applicable Location Search across all Departments.
+1511. Provide applicable administrative and transaction History View Access.
+1512. Preserve applicable Print functionality.
+1513. Preserve applicable Download functionality.
+1514. Preserve applicable Share functionality.
+1515. Restrict exports to authorized information.
+1516. Prevent unauthorized record modification through Reports or Search.
+
+ADMINISTRATION AND SECURITY
+
+1517. Provide applicable Administration View Access without exposing protected credentials.
+1518. Provide applicable Department configuration View Access.
+1519. Provide applicable User Management View Access.
+1520. Provide applicable Role and Permission configuration View Access.
+1521. Do not grant unauthorized User creation authority.
+1522. Do not grant unauthorized User modification authority.
+1523. Do not grant unauthorized Department creation authority.
+1524. Do not grant unauthorized Department modification authority.
+1525. Do not grant unauthorized Role modification authority.
+1526. Do not grant unauthorized Permission modification authority.
+1527. Do not allow Management users to increase their own permissions.
+1528. Do not allow Management users to assign themselves additional Departments.
+1529. Prevent unauthorized administrative operations through direct navigation.
+1530. Prevent unauthorized administrative operations through direct function execution.
+1531. Prevent unauthorized operations through previously opened screens.
+1532. Preserve applicable server-side authorization requirements.
+1533. Do not rely exclusively on hidden buttons for permission enforcement.
+
+MULTI-DEPARTMENT MANAGEMENT USERS
+
+1534. Allow a Management User to have additional authorized Department assignments.
+1535. Apply Management permissions only when Management is the active operational Department.
+1536. Do not combine Management permissions with another Department's permissions.
+1537. When the same User switches to Cashier, apply Cashier-only access.
+1538. Do not retain Management's complete Software View Access during the Cashier session.
+1539. Do not retain Management's Office operational permissions during the Cashier session.
+1540. Allow Handover Done only while the authorized Cashier Department is active.
+1541. Remove Handover Done authority when switching back to Management.
+1542. Preserve original transaction attribution after Department Switching.
+1543. Apply the detailed Multi-Department requirements specified in Part 13.
+
+MANAGEMENT FINAL VALIDATION
+
+1544. Verify complete applicable Software View Access.
+1545. Verify all inherited Office operational permissions.
+1546. Verify that additional View Access does not grant unauthorized editing.
+1547. Verify that Management cannot perform Handover Done.
+1548. Verify that Management cannot modify its own permissions.
+1549. Verify that Management cannot use another Profile's unauthorized stock.
+1550. Preserve existing valid Management Profile business rules.
+1551. Preserve historical records and financial transactions.
+1552. Preserve applicable Backup and Restore functionality.
+1553. Preserve applicable synchronization functionality.
+1554. Include every applicable Management requirement in the cumulative Master Checklist.
+
+END OF PART 08/15

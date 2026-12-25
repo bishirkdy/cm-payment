@@ -1,0 +1,298 @@
+CM CENTRE — CONSOLIDATED MASTER IMPLEMENTATION PROMPT
+
+PART 05/15 — COMMON BOXES, CUSTOMERS, BOX ISSUE, RETURN AND COLLECTION RULES
+
+DEPARTMENT APPLICABILITY
+
+625. Apply the following common Boxes permissions to Field Executive.
+626. Apply the same Boxes permissions to PRO.
+627. Apply the same Boxes permissions to Office.
+628. Apply the same Boxes permissions to Management.
+629. Apply the same Boxes permissions to Other Departments.
+630. Exclude Cashier from Boxes applicability and operational access.
+631. Preserve Management's additional complete Software View Access.
+632. Do not expand Management's operational permissions merely because additional records are visible.
+633. Preserve authorized Admin control over administrative Boxes operations.
+634. Maintain Boxes rules independently of Physical Book rules.
+
+PROFILE BOXES ACCESS
+
+635. Provide the Boxes section within applicable Profiles.
+636. Provide access to Order.
+637. Provide access to Customer Box Issue.
+638. Provide access to Customer Box Return.
+639. Provide access to Add Collection.
+640. Provide access to Issued Boxes.
+641. Provide access to Box History.
+642. Provide access to Customers.
+643. Provide access to Collection Tracking.
+644. Provide access to Collected by Others.
+645. Preserve existing applicable Boxes subheadings.
+646. Allow authorized operational functions within the Boxes section.
+647. Restrict other functions to their configured View permissions.
+
+ADMINISTRATIVE BOX ISSUE AND RETURN
+
+648. Allow authorized Admin users to issue Boxes to applicable Profiles.
+649. Record the receiving Profile.
+650. Record the issued Box identity.
+651. Record the Issue Date.
+652. Update the receiving Profile's Box stock.
+653. Update the administrative Box stock.
+654. Preserve the Box Issue history.
+655. Allow authorized Admin users to receive Boxes returned by Profiles.
+656. Record the returning Profile.
+657. Record the returned Box identity.
+658. Record the Return Date.
+659. Update the applicable Profile stock.
+660. Update the administrative stock.
+661. Preserve the administrative Box Return history.
+662. Prevent unauthorized administrative Box Issue.
+663. Prevent unauthorized administrative Box Return.
+664. Prevent duplicate administrative Box transactions.
+
+CUSTOMER BOX ISSUE
+
+665. Allow applicable Users to issue Boxes to Customers.
+666. Allow Customer Box Issue from the User's authorized available stock.
+667. Validate the selected Box identity.
+668. Validate the current Box holder.
+669. Validate the available stock.
+670. Validate the selected Customer.
+671. Prevent issuing unavailable Boxes.
+672. Prevent issuing a Box already assigned to another Customer.
+673. Prevent duplicate Box Issue transactions.
+674. Record the actual issuing Profile.
+675. Record the actual User performing the operation.
+676. Record the active operational Department.
+677. Record the receiving Customer.
+678. Record the Issue Date and time.
+679. Update the Customer's assigned Boxes.
+680. Update the issuing Profile's available stock.
+681. Update the Box's current holder and Location.
+682. Preserve the complete Issue history.
+
+CUSTOMER BOX RETURN
+
+683. Allow authorized Users to receive Boxes returned by Customers.
+684. Identify the actual Customer holding the Box.
+685. Identify the actual Box being returned.
+686. Validate the current Box assignment.
+687. Record the actual receiving Profile.
+688. Record the actual User performing the Return.
+689. Record the active operational Department.
+690. Record the Return Date and time.
+691. Remove the returned Box from the Customer's current assigned Boxes.
+692. Update the receiving Profile's available stock.
+693. Update the Box's current holder.
+694. Update the Box's current Location.
+695. Preserve the original Issue record.
+696. Preserve the complete Return history.
+697. Prevent duplicate Return transactions.
+698. Prevent returning a Box against an incorrect Customer assignment.
+
+BOX ORDER OPERATIONS
+
+699. Provide the existing authorized Box Order functionality.
+700. Allow applicable Users to create valid Box Orders.
+701. Preserve the existing Order workflow.
+702. Preserve applicable Order status information.
+703. Preserve existing Order-related stock validations.
+704. Preserve authorized Order modification functionality.
+705. Preserve Order creation and modification history.
+706. Prevent duplicate Order processing.
+707. Do not create confirmed stock movements from incomplete Orders unless required by the existing valid workflow.
+
+CUSTOMER RECORDS AND OWNERSHIP
+
+708. Maintain a unique Customer ID.
+709. Preserve the original Customer creator.
+710. Preserve the original Customer owner.
+711. Maintain Customer ownership independently of subsequent transaction operators.
+712. Display Customers created by the applicable Profile within its own Customers list.
+713. Preserve Management's separately authorized additional Customer View Access.
+714. Do not transfer Customer ownership automatically when another Profile performs an operation.
+715. Do not transfer Customer ownership automatically when another Profile receives a Box Return.
+716. Do not transfer Customer ownership automatically when another Profile collects money.
+717. Do not create duplicate Customer records for cross-profile operations.
+718. Reuse the existing Customer record when a matching Customer is selected.
+719. Preserve Customer history after ownership-related or Department changes.
+
+CUSTOMER SEARCH AND FILTERS
+
+720. Provide Customer search functionality.
+721. Support search by Customer Name.
+722. Support search by Mobile Number.
+723. Support search by Box Number.
+724. Support search by Address.
+725. Display matching Customer suggestions.
+726. Allow selection of the correct existing Customer.
+727. Preserve applicable Customer filters.
+728. Provide the applicable All option.
+729. Display Customer Box Count.
+730. Display Customer Box Account.
+731. Display Customer Full Address.
+732. Preserve existing applicable Customer details.
+733. Use authorized data scopes when displaying Customer lists.
+734. Allow broader Customer search where explicitly required for cross-profile operations.
+735. Do not grant unrestricted access to unrelated private Profile information through Customer search.
+
+CROSS-PROFILE CUSTOMER OPERATIONS
+
+736. Allow authorized Users to search Customers belonging to other Profiles.
+737. Allow authorized Customer Box Issue to Customers created by another Profile.
+738. Allow authorized Customer Box Return from Customers created by another Profile.
+739. Allow authorized Collection from Customers created by another Profile.
+740. Preserve the original Customer ID.
+741. Preserve the original Customer owner.
+742. Preserve the original Customer creator.
+743. Record the actual Profile performing each operation.
+744. Record the actual User performing each operation.
+745. Record the active operational Department.
+746. Record the transaction date and time.
+747. Preserve the distinction between Customer ownership and transaction responsibility.
+748. Do not create a second Customer record merely because another Profile performs an operation.
+749. Do not provide general access to another Profile's protected information.
+750. Apply the same applicable cross-profile operation rules to Field Executive, PRO, Office, Management and Other Departments.
+
+INTER-PROFILE BOX RETURN AND REISSUE
+
+751. Allow a Customer to return a Box to an authorized Profile other than the original issuing Profile.
+752. Increase the stock of the Profile that actually receives the returned Box.
+753. Do not incorrectly increase the stock of the original issuing Profile.
+754. Update the Box's current holder to the actual receiving Profile.
+755. Update the Box's current Location.
+756. Preserve the original issuing Profile in historical records.
+757. Preserve the actual receiving Profile in the Return record.
+758. Allow the receiving Profile to reissue the returned Box from its available stock.
+759. Validate the Box's current ownership or custody before reissue.
+760. Preserve the complete sequence of Issue, Return and Reissue records.
+761. Prevent the same Box from appearing in multiple Profiles' available stock simultaneously.
+762. Update Customer status according to the existing valid Customer activation rules.
+763. Mark the Customer Non-active when no Box remains assigned, where required by the existing workflow.
+764. Preserve all previous Customer transactions after the Customer becomes Non-active.
+
+ADD COLLECTION
+
+765. Provide Add Collection within the applicable Boxes workflow.
+766. Preserve the existing Add Box option.
+767. Preserve Customer search within Add Collection.
+768. Allow searching Customers across authorized Profiles.
+769. Display matching Customer details.
+770. Display the selected Customer's assigned Boxes.
+771. Display the applicable Box Count.
+772. Display the Customer's Full Address.
+773. Allow authorized Collection amount entry.
+774. Validate the selected Customer.
+775. Validate the applicable Collection information.
+776. Record the actual Collection amount.
+777. Record the actual collecting Profile.
+778. Record the actual User.
+779. Record the active operational Department.
+780. Record the Collection date and time.
+781. Preserve the original Customer owner.
+782. Update the applicable Customer Collection history.
+783. Update all related authorized financial records.
+784. Prevent duplicate Collection entries.
+785. Prevent unauthorized Collection editing or deletion.
+
+COLLECTED BY OTHERS
+
+786. Identify Collection transactions performed by a Profile other than the Customer's original owner.
+787. Record these transactions as Collected by Others.
+788. Display Collected by Others information within the applicable Customer record.
+789. Display the actual collecting Profile.
+790. Display the original Customer owner.
+791. Display the Customer Name.
+792. Display the Collection amount.
+793. Display the Collection date.
+794. Display the Collection time.
+795. Preserve the dedicated Collected by Others list.
+796. Preserve the applicable Inventory → Boxes → Collected by Others section.
+797. Display authorized Collected by Others records within the applicable Profile.
+798. Maintain consistent information across Customer, Profile and Inventory views.
+799. Do not create duplicate financial entries when displaying the same Collection in multiple sections.
+800. Provide applicable Print functionality.
+801. Provide applicable Download functionality.
+802. Provide applicable Share functionality.
+
+COLLECTION TRACKING
+
+803. Provide Collection Tracking View Access.
+804. Display the applicable Customer Collection history.
+805. Display the actual collecting Profile.
+806. Display the applicable Collection amounts.
+807. Display the applicable Collection dates.
+808. Preserve existing Collection Tracking filters.
+809. Preserve applicable authorized Profile-based filtering.
+810. Provide Print functionality.
+811. Provide Download functionality.
+812. Provide Share functionality.
+813. Do not grant unauthorized editing through Collection Tracking.
+
+ISSUED BOXES AND HISTORY
+
+814. Provide Issued Boxes View Access.
+815. Display the applicable issued Box records.
+816. Display the current Box status.
+817. Display the current Box holder.
+818. Display applicable Box Number and Serial Number information.
+819. Display applicable Customer information.
+820. Preserve existing Issue Date information.
+821. Provide Box History View Access.
+822. Preserve Issue, Return and Reissue history.
+823. Preserve applicable Box Condition history.
+824. Provide applicable Print functionality.
+825. Provide applicable Download functionality.
+826. Provide applicable Share functionality.
+827. Prevent unauthorized administrative modifications through Issued Boxes.
+828. Prevent unauthorized administrative modifications through Box History.
+
+COMMON EXPORT REQUIREMENTS
+
+829. Preserve the standardized export toolbar.
+830. Use the existing applicable Format, Download, Share and Print controls.
+831. Preserve authorized export locations.
+832. Export only records the User is authorized to view.
+833. Respect applicable search and filter selections.
+834. Preserve the existing automatic PDF-only exceptions wherever applicable.
+835. Do not introduce unnecessary duplicate export controls.
+836. Preserve actual supported file-sharing behaviour.
+837. Do not claim successful external sharing without actual confirmation.
+
+BOXES BUSINESS RULE INDEPENDENCE
+
+838. Do not apply Physical Book complete-return restrictions to Boxes.
+839. Do not require all previously issued Boxes to be returned before a new eligible Box Issue.
+840. Do not apply Physical Book Type-wise replacement restrictions to Boxes.
+841. Do not apply Period One or Period Two Book deadlines automatically to Boxes.
+842. Preserve existing valid Box-specific stock and Collection rules.
+843. Maintain independent Book and Box inventory records.
+844. Maintain independent Book and Box Issue eligibility.
+845. Maintain independent Book and Box transaction histories.
+
+DATA INTEGRITY AND PERMISSION ENFORCEMENT
+
+846. Maintain accurate Box stock for every applicable Profile.
+847. Maintain accurate administrative Box stock.
+848. Maintain accurate Customer Box assignments.
+849. Maintain accurate Box Location information.
+850. Maintain accurate Box Status information.
+851. Preserve existing Box Condition functionality.
+852. Preserve existing Lost and Lost Returned records.
+853. Preserve applicable Lost Return reasons.
+854. Prevent unauthorized Box transactions.
+855. Prevent unauthorized Customer modifications.
+856. Prevent unauthorized Collection modifications.
+857. Prevent duplicate Customer records.
+858. Prevent duplicate Box stock movements.
+859. Prevent duplicate financial entries.
+860. Preserve original Customer ownership during synchronization.
+861. Preserve actual transaction operator attribution.
+862. Preserve all valid Box and Customer records during Backup and Restore.
+863. Apply these rules consistently across all authorized Departments.
+864. Include every applicable Boxes, Customer and Collection requirement in the cumulative Master Checklist.
+
+END OF PART 05/15
+
+Next: PART 06/15 — Office Department: Profile Access, Physical Book Issue and Non-Field Bill.

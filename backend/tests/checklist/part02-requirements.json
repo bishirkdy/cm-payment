@@ -1,0 +1,1262 @@
+[
+  {
+    "id": "CM-P02-106",
+    "part": 2,
+    "step": 106,
+    "section": "COMMON DEPARTMENT CONFIGURATION",
+    "requirement": "Apply the same access permissions to Field Executive and PRO.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-107",
+    "part": 2,
+    "step": 107,
+    "section": "COMMON DEPARTMENT CONFIGURATION",
+    "requirement": "Apply the same applicable business rules to both Departments.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-108",
+    "part": 2,
+    "step": 108,
+    "section": "COMMON DEPARTMENT CONFIGURATION",
+    "requirement": "Maintain independent Department identities.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-109",
+    "part": 2,
+    "step": 109,
+    "section": "COMMON DEPARTMENT CONFIGURATION",
+    "requirement": "Maintain independent Profile records.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-110",
+    "part": 2,
+    "step": 110,
+    "section": "COMMON DEPARTMENT CONFIGURATION",
+    "requirement": "Apply the following requirements whenever Field Executive or PRO is the active operational Department.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-111",
+    "part": 2,
+    "step": 111,
+    "section": "MAIN NAVIGATION AND PROFILE ACCESS",
+    "requirement": "Replace Contacts with Profile in the authorized main navigation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-112",
+    "part": 2,
+    "step": 112,
+    "section": "MAIN NAVIGATION AND PROFILE ACCESS",
+    "requirement": "Open the User's own Profile directly when Profile is selected.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-113",
+    "part": 2,
+    "step": 113,
+    "section": "MAIN NAVIGATION AND PROFILE ACCESS",
+    "requirement": "Do not display the general People list.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-114",
+    "part": 2,
+    "step": 114,
+    "section": "MAIN NAVIGATION AND PROFILE ACCESS",
+    "requirement": "Do not display the general Profile list.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-115",
+    "part": 2,
+    "step": 115,
+    "section": "MAIN NAVIGATION AND PROFILE ACCESS",
+    "requirement": "Do not allow unrestricted access to other Profiles.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-116",
+    "part": 2,
+    "step": 116,
+    "section": "MAIN NAVIGATION AND PROFILE ACCESS",
+    "requirement": "Restrict general Profile viewing to the User's own Profile.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-117",
+    "part": 2,
+    "step": 117,
+    "section": "MAIN NAVIGATION AND PROFILE ACCESS",
+    "requirement": "Preserve explicitly authorized cross-profile Customer operations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-118",
+    "part": 2,
+    "step": 118,
+    "section": "MAIN NAVIGATION AND PROFILE ACCESS",
+    "requirement": "Do not treat cross-profile Customer access as general Profile access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-119",
+    "part": 2,
+    "step": 119,
+    "section": "PROFILE SECTIONS",
+    "requirement": "Display all existing applicable Profile sections from Personal Information through Bank.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-120",
+    "part": 2,
+    "step": 120,
+    "section": "PROFILE SECTIONS",
+    "requirement": "Preserve the existing Profile section order.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-121",
+    "part": 2,
+    "step": 121,
+    "section": "PROFILE SECTIONS",
+    "requirement": "Provide Personal Information View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-122",
+    "part": 2,
+    "step": 122,
+    "section": "PROFILE SECTIONS",
+    "requirement": "Provide Work Information View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-123",
+    "part": 2,
+    "step": 123,
+    "section": "PROFILE SECTIONS",
+    "requirement": "Provide Department information View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-124",
+    "part": 2,
+    "step": 124,
+    "section": "PROFILE SECTIONS",
+    "requirement": "Provide applicable Location information View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-125",
+    "part": 2,
+    "step": 125,
+    "section": "PROFILE SECTIONS",
+    "requirement": "Provide Salary Information View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-126",
+    "part": 2,
+    "step": 126,
+    "section": "PROFILE SECTIONS",
+    "requirement": "Provide Period information View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-127",
+    "part": 2,
+    "step": 127,
+    "section": "PROFILE SECTIONS",
+    "requirement": "Provide General Commission information View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-128",
+    "part": 2,
+    "step": 128,
+    "section": "PROFILE SECTIONS",
+    "requirement": "Provide Special Commission information View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-129",
+    "part": 2,
+    "step": 129,
+    "section": "PROFILE SECTIONS",
+    "requirement": "Provide applicable Allowance information View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-130",
+    "part": 2,
+    "step": 130,
+    "section": "PROFILE SECTIONS",
+    "requirement": "Provide Partner Ledger View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-131",
+    "part": 2,
+    "step": 131,
+    "section": "PROFILE SECTIONS",
+    "requirement": "Provide Boxes access according to Part 05.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-132",
+    "part": 2,
+    "step": 132,
+    "section": "PROFILE SECTIONS",
+    "requirement": "Provide Collection View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-133",
+    "part": 2,
+    "step": 133,
+    "section": "PROFILE SECTIONS",
+    "requirement": "Provide Bank information View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-134",
+    "part": 2,
+    "step": 134,
+    "section": "PROFILE SECTIONS",
+    "requirement": "Provide Old Balance View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-135",
+    "part": 2,
+    "step": 135,
+    "section": "PROFILE SECTIONS",
+    "requirement": "Provide the special Profile Calendar.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-136",
+    "part": 2,
+    "step": 136,
+    "section": "PROFILE SECTIONS",
+    "requirement": "Provide applicable Attendance View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-137",
+    "part": 2,
+    "step": 137,
+    "section": "PROFILE SECTIONS",
+    "requirement": "Preserve all other existing applicable Profile sections.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-138",
+    "part": 2,
+    "step": 138,
+    "section": "PROFILE SECTIONS",
+    "requirement": "Do not remove valid Profile information merely because it is not individually listed in this prompt.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-139",
+    "part": 2,
+    "step": 139,
+    "section": "PROFILE EDITING RESTRICTIONS",
+    "requirement": "Personal Information shall remain View Only.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-140",
+    "part": 2,
+    "step": 140,
+    "section": "PROFILE EDITING RESTRICTIONS",
+    "requirement": "Work Information shall remain View Only.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-141",
+    "part": 2,
+    "step": 141,
+    "section": "PROFILE EDITING RESTRICTIONS",
+    "requirement": "Department information shall remain View Only.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-142",
+    "part": 2,
+    "step": 142,
+    "section": "PROFILE EDITING RESTRICTIONS",
+    "requirement": "Location information shall remain View Only.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-143",
+    "part": 2,
+    "step": 143,
+    "section": "PROFILE EDITING RESTRICTIONS",
+    "requirement": "Salary Information shall remain View Only.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-144",
+    "part": 2,
+    "step": 144,
+    "section": "PROFILE EDITING RESTRICTIONS",
+    "requirement": "Period information shall remain View Only.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-145",
+    "part": 2,
+    "step": 145,
+    "section": "PROFILE EDITING RESTRICTIONS",
+    "requirement": "Commission information shall remain View Only.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-146",
+    "part": 2,
+    "step": 146,
+    "section": "PROFILE EDITING RESTRICTIONS",
+    "requirement": "Allowance information shall remain View Only.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-147",
+    "part": 2,
+    "step": 147,
+    "section": "PROFILE EDITING RESTRICTIONS",
+    "requirement": "Partner Ledger shall remain View Only.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-148",
+    "part": 2,
+    "step": 148,
+    "section": "PROFILE EDITING RESTRICTIONS",
+    "requirement": "Bank information shall remain View Only.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-149",
+    "part": 2,
+    "step": 149,
+    "section": "PROFILE EDITING RESTRICTIONS",
+    "requirement": "Old Balance shall remain View Only.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-150",
+    "part": 2,
+    "step": 150,
+    "section": "PROFILE EDITING RESTRICTIONS",
+    "requirement": "Attendance shall remain View Only.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-151",
+    "part": 2,
+    "step": 151,
+    "section": "PROFILE EDITING RESTRICTIONS",
+    "requirement": "Calendar shall remain View Only.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-152",
+    "part": 2,
+    "step": 152,
+    "section": "PROFILE EDITING RESTRICTIONS",
+    "requirement": "Collection information shall remain View Only, except explicitly authorized Box Collection operations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-153",
+    "part": 2,
+    "step": 153,
+    "section": "PROFILE EDITING RESTRICTIONS",
+    "requirement": "Allow operational access only to the specifically permitted Boxes and Customer functions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-154",
+    "part": 2,
+    "step": 154,
+    "section": "PROFILE EDITING RESTRICTIONS",
+    "requirement": "Preserve Admin authority over protected Profile information.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-155",
+    "part": 2,
+    "step": 155,
+    "section": "PROFILE EDITING RESTRICTIONS",
+    "requirement": "Prevent unauthorized Profile editing.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-156",
+    "part": 2,
+    "step": 156,
+    "section": "PROFILE EDITING RESTRICTIONS",
+    "requirement": "Prevent unauthorized Profile deletion.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-157",
+    "part": 2,
+    "step": 157,
+    "section": "PROFILE EDITING RESTRICTIONS",
+    "requirement": "Prevent unauthorized Department changes.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-158",
+    "part": 2,
+    "step": 158,
+    "section": "PROFILE EDITING RESTRICTIONS",
+    "requirement": "Prevent unauthorized Period changes.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-159",
+    "part": 2,
+    "step": 159,
+    "section": "PROFILE EDITING RESTRICTIONS",
+    "requirement": "Prevent unauthorized Commission changes.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-160",
+    "part": 2,
+    "step": 160,
+    "section": "PROFILE EDITING RESTRICTIONS",
+    "requirement": "Prevent unauthorized Allowance changes.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-161",
+    "part": 2,
+    "step": 161,
+    "section": "PROFILE EDITING RESTRICTIONS",
+    "requirement": "Prevent unauthorized financial record modification.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-162",
+    "part": 2,
+    "step": 162,
+    "section": "ATTENDANCE ACCESS",
+    "requirement": "Allow Field Executive users to view their own Attendance records.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-163",
+    "part": 2,
+    "step": 163,
+    "section": "ATTENDANCE ACCESS",
+    "requirement": "Allow PRO users to view their own Attendance records.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-164",
+    "part": 2,
+    "step": 164,
+    "section": "ATTENDANCE ACCESS",
+    "requirement": "Preserve existing applicable Attendance information.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-165",
+    "part": 2,
+    "step": 165,
+    "section": "ATTENDANCE ACCESS",
+    "requirement": "Display the applicable Attendance history.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-166",
+    "part": 2,
+    "step": 166,
+    "section": "ATTENDANCE ACCESS",
+    "requirement": "Provide Print functionality.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-167",
+    "part": 2,
+    "step": 167,
+    "section": "ATTENDANCE ACCESS",
+    "requirement": "Provide Download functionality.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-168",
+    "part": 2,
+    "step": 168,
+    "section": "ATTENDANCE ACCESS",
+    "requirement": "Provide Share functionality.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-169",
+    "part": 2,
+    "step": 169,
+    "section": "ATTENDANCE ACCESS",
+    "requirement": "Restrict Attendance exports to authorized records.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-170",
+    "part": 2,
+    "step": 170,
+    "section": "ATTENDANCE ACCESS",
+    "requirement": "Do not allow Field Executive or PRO users to modify Attendance records.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-171",
+    "part": 2,
+    "step": 171,
+    "section": "ATTENDANCE ACCESS",
+    "requirement": "Preserve authorized administrative Attendance operations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-172",
+    "part": 2,
+    "step": 172,
+    "section": "SLR APPLICABILITY AND ACCESS",
+    "requirement": "Apply the specified SLR functionality exclusively to Field Executive and PRO profiles.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-173",
+    "part": 2,
+    "step": 173,
+    "section": "SLR APPLICABILITY AND ACCESS",
+    "requirement": "Identify the actual existing SLR-related modules and functions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-174",
+    "part": 2,
+    "step": 174,
+    "section": "SLR APPLICABILITY AND ACCESS",
+    "requirement": "Preserve the existing SLR, SLR Advance and SLR Attendance functionality wherever present.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-175",
+    "part": 2,
+    "step": 175,
+    "section": "SLR APPLICABILITY AND ACCESS",
+    "requirement": "Do not create duplicate SLR modules.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-176",
+    "part": 2,
+    "step": 176,
+    "section": "SLR APPLICABILITY AND ACCESS",
+    "requirement": "Do not create nonexistent SLR sections merely to satisfy naming differences.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-177",
+    "part": 2,
+    "step": 177,
+    "section": "SLR APPLICABILITY AND ACCESS",
+    "requirement": "Allow authorized Admin users to operate applicable SLR functions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-178",
+    "part": 2,
+    "step": 178,
+    "section": "SLR APPLICABILITY AND ACCESS",
+    "requirement": "Do not provide SLR operational access to Field Executive users.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-179",
+    "part": 2,
+    "step": 179,
+    "section": "SLR APPLICABILITY AND ACCESS",
+    "requirement": "Do not provide SLR operational access to PRO users.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-180",
+    "part": 2,
+    "step": 180,
+    "section": "SLR APPLICABILITY AND ACCESS",
+    "requirement": "Hide the SLR operational tabs from Field Executive and PRO users.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-181",
+    "part": 2,
+    "step": 181,
+    "section": "SLR APPLICABILITY AND ACCESS",
+    "requirement": "Restrict SLR Profile selection to applicable Field Executive and PRO profiles.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-182",
+    "part": 2,
+    "step": 182,
+    "section": "SLR APPLICABILITY AND ACCESS",
+    "requirement": "Do not include unrelated Department profiles in SLR operations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-183",
+    "part": 2,
+    "step": 183,
+    "section": "SLR APPLICABILITY AND ACCESS",
+    "requirement": "Preserve the applicable SLR Cash Payment functionality for Field Executive and PRO profiles.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-184",
+    "part": 2,
+    "step": 184,
+    "section": "SLR APPLICABILITY AND ACCESS",
+    "requirement": "Preserve existing valid SLR calculations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-185",
+    "part": 2,
+    "step": 185,
+    "section": "SLR APPLICABILITY AND ACCESS",
+    "requirement": "Preserve existing SLR transaction history.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-186",
+    "part": 2,
+    "step": 186,
+    "section": "SLR APPLICABILITY AND ACCESS",
+    "requirement": "Preserve existing SLR payment history.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-187",
+    "part": 2,
+    "step": 187,
+    "section": "SLR APPLICABILITY AND ACCESS",
+    "requirement": "Preserve existing applicable SLR validations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-188",
+    "part": 2,
+    "step": 188,
+    "section": "SLR APPLICABILITY AND ACCESS",
+    "requirement": "Apply SLR applicability independently of the operator's Department.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-189",
+    "part": 2,
+    "step": 189,
+    "section": "SLR APPLICABILITY AND ACCESS",
+    "requirement": "Do not grant SLR operational permission merely because a Profile is eligible for SLR.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-190",
+    "part": 2,
+    "step": 190,
+    "section": "SLR APPLICABILITY AND ACCESS",
+    "requirement": "Preserve the distinction between SLR applicability and SLR viewing permissions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-191",
+    "part": 2,
+    "step": 191,
+    "section": "SLR APPLICABILITY AND ACCESS",
+    "requirement": "Preserve Management's separately specified complete View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-192",
+    "part": 2,
+    "step": 192,
+    "section": "SLR APPLICABILITY AND ACCESS",
+    "requirement": "Do not grant Management unauthorized SLR operational authority.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-193",
+    "part": 2,
+    "step": 193,
+    "section": "SPECIAL PROFILE CALENDAR",
+    "requirement": "Provide the special Calendar for Field Executive and PRO profiles.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-194",
+    "part": 2,
+    "step": 194,
+    "section": "SPECIAL PROFILE CALENDAR",
+    "requirement": "Allow Field Executive users to view their own Calendar.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-195",
+    "part": 2,
+    "step": 195,
+    "section": "SPECIAL PROFILE CALENDAR",
+    "requirement": "Allow PRO users to view their own Calendar.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-196",
+    "part": 2,
+    "step": 196,
+    "section": "SPECIAL PROFILE CALENDAR",
+    "requirement": "Preserve authorized administrative Calendar access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-197",
+    "part": 2,
+    "step": 197,
+    "section": "SPECIAL PROFILE CALENDAR",
+    "requirement": "Preserve Management's applicable Calendar View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-198",
+    "part": 2,
+    "step": 198,
+    "section": "SPECIAL PROFILE CALENDAR",
+    "requirement": "Do not grant Field Executive or PRO users Calendar editing authority.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-199",
+    "part": 2,
+    "step": 199,
+    "section": "SPECIAL PROFILE CALENDAR",
+    "requirement": "Display applicable Book Issue and return deadline information.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-200",
+    "part": 2,
+    "step": 200,
+    "section": "SPECIAL PROFILE CALENDAR",
+    "requirement": "Calculate Calendar status using the original Book Issue Date.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-201",
+    "part": 2,
+    "step": 201,
+    "section": "SPECIAL PROFILE CALENDAR",
+    "requirement": "Use the Period applicable to each original Book Issue record.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-202",
+    "part": 2,
+    "step": 202,
+    "section": "SPECIAL PROFILE CALENDAR",
+    "requirement": "Apply the historical Period configuration saved with the Issue record.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-203",
+    "part": 2,
+    "step": 203,
+    "section": "SPECIAL PROFILE CALENDAR",
+    "requirement": "Apply Period One's 40-day deadline.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-204",
+    "part": 2,
+    "step": 204,
+    "section": "SPECIAL PROFILE CALENDAR",
+    "requirement": "Apply Period Two's 70-day deadline.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-205",
+    "part": 2,
+    "step": 205,
+    "section": "SPECIAL PROFILE CALENDAR",
+    "requirement": "Display the Period One orange warning after 30 days.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-206",
+    "part": 2,
+    "step": 206,
+    "section": "SPECIAL PROFILE CALENDAR",
+    "requirement": "Display the Period One red overdue status after 40 days.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-207",
+    "part": 2,
+    "step": 207,
+    "section": "SPECIAL PROFILE CALENDAR",
+    "requirement": "Display the Period Two red overdue status after 70 days.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-208",
+    "part": 2,
+    "step": 208,
+    "section": "SPECIAL PROFILE CALENDAR",
+    "requirement": "Preserve the existing valid Period Two advance-warning threshold.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-209",
+    "part": 2,
+    "step": 209,
+    "section": "SPECIAL PROFILE CALENDAR",
+    "requirement": "Do not invent a new Period Two warning threshold.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-210",
+    "part": 2,
+    "step": 210,
+    "section": "SPECIAL PROFILE CALENDAR",
+    "requirement": "Calculate Calendar status independently for each applicable Issue record.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-211",
+    "part": 2,
+    "step": 211,
+    "section": "SPECIAL PROFILE CALENDAR",
+    "requirement": "Preserve independent Period One and Period Two tracking.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-212",
+    "part": 2,
+    "step": 212,
+    "section": "SPECIAL PROFILE CALENDAR",
+    "requirement": "Do not combine Group One and Group Two deadlines.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-213",
+    "part": 2,
+    "step": 213,
+    "section": "SPECIAL PROFILE CALENDAR",
+    "requirement": "Do not reset Calendar deadlines after a partial Book Return.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-214",
+    "part": 2,
+    "step": 214,
+    "section": "SPECIAL PROFILE CALENDAR",
+    "requirement": "Do not reset existing Calendar deadlines after an Urgent Book Issue.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-215",
+    "part": 2,
+    "step": 215,
+    "section": "SPECIAL PROFILE CALENDAR",
+    "requirement": "Preserve the original deadlines of previously outstanding books.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-216",
+    "part": 2,
+    "step": 216,
+    "section": "SPECIAL PROFILE CALENDAR",
+    "requirement": "Track newly issued books using their own Issue records.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-217",
+    "part": 2,
+    "step": 217,
+    "section": "SPECIAL PROFILE CALENDAR",
+    "requirement": "Preserve historical Calendar information after Period changes.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-218",
+    "part": 2,
+    "step": 218,
+    "section": "SPECIAL PROFILE CALENDAR",
+    "requirement": "Do not apply a newly selected Period retrospectively to previous Issue records.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-219",
+    "part": 2,
+    "step": 219,
+    "section": "SPECIAL PROFILE CALENDAR",
+    "requirement": "Keep Calendar overdue status consistent with Book Issue and Return records.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-220",
+    "part": 2,
+    "step": 220,
+    "section": "SPECIAL PROFILE CALENDAR",
+    "requirement": "Keep Calendar overdue status consistent with applicable Bill calculations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-221",
+    "part": 2,
+    "step": 221,
+    "section": "SPECIAL PROFILE CALENDAR",
+    "requirement": "Keep Calendar overdue status consistent with Allowance deductions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-222",
+    "part": 2,
+    "step": 222,
+    "section": "SPECIAL PROFILE CALENDAR",
+    "requirement": "Keep Calendar overdue status consistent with Category calculations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-223",
+    "part": 2,
+    "step": 223,
+    "section": "SPECIAL PROFILE CALENDAR",
+    "requirement": "Preserve applicable Calendar information after Department changes.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-224",
+    "part": 2,
+    "step": 224,
+    "section": "BOXES AND COLLECTION ACCESS",
+    "requirement": "Provide the authorized Boxes operations specified in Part 05.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-225",
+    "part": 2,
+    "step": 225,
+    "section": "BOXES AND COLLECTION ACCESS",
+    "requirement": "Allow authorized Customer Box Issue operations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-226",
+    "part": 2,
+    "step": 226,
+    "section": "BOXES AND COLLECTION ACCESS",
+    "requirement": "Allow authorized Customer Box Return operations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-227",
+    "part": 2,
+    "step": 227,
+    "section": "BOXES AND COLLECTION ACCESS",
+    "requirement": "Allow authorized Box Order operations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-228",
+    "part": 2,
+    "step": 228,
+    "section": "BOXES AND COLLECTION ACCESS",
+    "requirement": "Allow authorized Add Collection operations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-229",
+    "part": 2,
+    "step": 229,
+    "section": "BOXES AND COLLECTION ACCESS",
+    "requirement": "Preserve applicable cross-profile Customer operations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-230",
+    "part": 2,
+    "step": 230,
+    "section": "BOXES AND COLLECTION ACCESS",
+    "requirement": "Preserve original Customer ownership.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-231",
+    "part": 2,
+    "step": 231,
+    "section": "BOXES AND COLLECTION ACCESS",
+    "requirement": "Record the actual User and active Department performing each operation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-232",
+    "part": 2,
+    "step": 232,
+    "section": "BOXES AND COLLECTION ACCESS",
+    "requirement": "Provide applicable Box History View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-233",
+    "part": 2,
+    "step": 233,
+    "section": "BOXES AND COLLECTION ACCESS",
+    "requirement": "Provide applicable Collection Tracking View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-234",
+    "part": 2,
+    "step": 234,
+    "section": "BOXES AND COLLECTION ACCESS",
+    "requirement": "Provide applicable Collected by Others View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-235",
+    "part": 2,
+    "step": 235,
+    "section": "BOXES AND COLLECTION ACCESS",
+    "requirement": "Preserve authorized Print, Download and Share functionality.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-236",
+    "part": 2,
+    "step": 236,
+    "section": "BOXES AND COLLECTION ACCESS",
+    "requirement": "Do not grant unrelated administrative Inventory operations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-237",
+    "part": 2,
+    "step": 237,
+    "section": "BOXES AND COLLECTION ACCESS",
+    "requirement": "Do not apply Physical Book complete-return restrictions to Boxes.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-238",
+    "part": 2,
+    "step": 238,
+    "section": "PERMISSION ENFORCEMENT",
+    "requirement": "Enforce Field Executive and PRO access restrictions throughout the software.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-239",
+    "part": 2,
+    "step": 239,
+    "section": "PERMISSION ENFORCEMENT",
+    "requirement": "Prevent unauthorized access to other Profiles.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-240",
+    "part": 2,
+    "step": 240,
+    "section": "PERMISSION ENFORCEMENT",
+    "requirement": "Prevent unauthorized access to administrative transactions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-241",
+    "part": 2,
+    "step": 241,
+    "section": "PERMISSION ENFORCEMENT",
+    "requirement": "Prevent unauthorized access through direct navigation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-242",
+    "part": 2,
+    "step": 242,
+    "section": "PERMISSION ENFORCEMENT",
+    "requirement": "Prevent unauthorized operations through previously opened screens.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-243",
+    "part": 2,
+    "step": 243,
+    "section": "PERMISSION ENFORCEMENT",
+    "requirement": "Preserve applicable Profile data when the active operational Department changes.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-244",
+    "part": 2,
+    "step": 244,
+    "section": "PERMISSION ENFORCEMENT",
+    "requirement": "Preserve historical Profile and Department attribution.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P02-245",
+    "part": 2,
+    "step": 245,
+    "section": "PERMISSION ENFORCEMENT",
+    "requirement": "Apply all remaining Field Executive and PRO business rules specified in subsequent Parts.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  }
+]

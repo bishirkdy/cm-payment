@@ -1,0 +1,54 @@
+{
+  "name": "cm-centre-backend",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --env-file=.env --import tsx --watch src/server.ts",
+    "db:local": "node scripts/dev/local-mongo.mjs",
+    "inventory:extract": "node scripts/analysis/inventory.mjs",
+    "plan:extract": "node scripts/analysis/extract_part01.mjs && node scripts/analysis/extract_part02.mjs && node scripts/analysis/extract_part03.mjs && node scripts/analysis/extract_part04.mjs && node scripts/analysis/extract_part05.mjs && node scripts/analysis/extract_part06.mjs && node scripts/analysis/extract_part07.mjs && node scripts/analysis/extract_part08.mjs && node scripts/analysis/extract_part09.mjs && node scripts/analysis/extract_part10.mjs && node scripts/analysis/extract_part11.mjs && node scripts/analysis/extract_part12.mjs && node scripts/analysis/extract_part13.mjs && node scripts/analysis/extract_part14.mjs && node scripts/analysis/extract_part15.mjs",
+    "baseline:legacy": "node scripts/analysis/legacy_baseline.mjs",
+    "styles:extract": "python scripts/analysis/extract_styles.py",
+    "checklist:extract": "python scripts/analysis/extract_checklist.py",
+    "checklist:report": "python scripts/analysis/checklist_report.py",
+    "migration:dry-run": "node --env-file=.env --import tsx src/migration/cli.ts --dry-run",
+    "migration:execute": "node --env-file=.env --import tsx src/migration/cli.ts --execute",
+    "migration:verify": "node --env-file=.env --import tsx src/migration/cli.ts --verify",
+    "migration:test:local": "npm run build && node scripts/migration/local-archive-smoke.mjs",
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run",
+    "test:checklist": "npm run checklist:report",
+    "bootstrap:admin": "node --env-file=.env --import tsx src/bootstrap-admin.ts"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "bson": "^7.4.0",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "express-rate-limit": "^8.1.0",
+    "helmet": "^8.1.0",
+    "mongoose": "^9.13.6",
+    "pino": "^9.14.0",
+    "pino-http": "^10.3.0",
+    "zod": "^4.1.12"
+  },
+  "devDependencies": {
+    "@types/bcryptjs": "^2.4.6",
+    "@types/cookie-parser": "^1.4.9",
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.3",
+    "@types/node": "^24.7.2",
+    "@types/supertest": "^6.0.3",
+    "mongodb": "^7.9.1",
+    "playwright-core": "^1.58.2",
+    "supertest": "^7.1.4",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3",
+    "vitest": "^5.1.2"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}

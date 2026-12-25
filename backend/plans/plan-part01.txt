@@ -1,0 +1,143 @@
+CM CENTRE — CONSOLIDATED MASTER IMPLEMENTATION PROMPT
+
+PART 01/15 — GENERAL REQUIREMENTS, DEPARTMENT CONFIGURATION AND ACCESS PERMISSIONS
+
+GENERAL IMPLEMENTATION
+
+1. Implement all 15 Parts of this Master Prompt in the latest working version of CM Centre.
+2. Treat all 15 Parts as one continuous implementation requirement.
+3. Review the complete existing software before implementing changes.
+4. Preserve all existing valid records and transactions.
+5. Preserve all unrelated existing functionality.
+6. Preserve existing configurations and historical records.
+7. Replace previous requirements wherever they conflict with this Master Prompt.
+8. Implement changes at both interface and functional levels.
+9. Update all affected functions and calculations.
+10. Update all affected validations and data structures.
+11. Update all affected dependencies and integrations.
+12. Update all affected histories and reports.
+13. Do not introduce duplicate modules or functions.
+14. Reuse existing valid functionality wherever possible.
+15. Maintain a consistent professional interface.
+16. Preserve desktop and mobile compatibility.
+
+DEPARTMENT CONFIGURATION
+
+17. Support the following five specifically configured Department categories:
+
+- Field Executive
+- PRO
+- Office
+- Management
+- Cashier
+
+18. Support all other Departments created by Admin.
+19. Preserve Admin as an independent system role.
+20. Do not automatically create Departments.
+21. Allow Admin to create and configure Departments.
+22. Use stable Department IDs.
+23. Do not determine permissions exclusively through Department display names.
+24. Allow Department names to be changed without losing assigned rules.
+25. Assign the appropriate permission and business rule configuration to each Department.
+26. Preserve historical Department information.
+27. Apply the specified default configuration to Other Departments.
+28. Do not apply the Other Department default configuration to the five specifically configured Department categories.
+
+THREE INDEPENDENT CONFIGURATIONS
+
+29. Maintain Department Applicability as an independent configuration.
+30. Maintain User Access Permissions as an independent configuration.
+31. Maintain Department Business Rules as an independent configuration.
+32. Department Applicability shall determine whose records are eligible for a function.
+33. User Access Permissions shall determine who can operate a function.
+34. Business Rules shall determine how an applicable operation is processed.
+35. Do not confuse Department Applicability with User Access Permissions.
+36. Do not grant operational authority merely because a function applies to a Department.
+37. Do not make a business rule applicable merely because a User can view its records.
+38. Allow authorized Users to operate applicable records of other Departments only where explicitly permitted.
+
+ACCESS PERMISSION STRUCTURE
+
+39. Support No Access.
+40. Support View Only.
+41. Support Full Access.
+42. Support Custom Access.
+43. Apply permissions to Main Tabs.
+44. Apply permissions to Sub Tabs.
+45. Apply permissions to Subdivisions.
+46. Apply permissions to Subheadings.
+47. Apply permissions to individual functions.
+48. Maintain the actual software navigation hierarchy.
+49. Do not invent permission entries for nonexistent functions.
+50. View Only shall permit authorized viewing without unauthorized modification.
+51. Full Access shall remain subject to applicable business rules and mandatory restrictions.
+52. Custom Access shall permit individual function-level configuration.
+53. Enforce applicable record-level access scopes.
+54. Support Own Profile access.
+55. Support Own Department access.
+56. Support Selected Departments access.
+57. Support All Applicable Records access.
+58. Prevent unauthorized access outside the assigned scope.
+59. Hide unauthorized navigation items.
+60. Prevent unauthorized operations at the functional level.
+
+DEPARTMENT ACCESS SUMMARY
+
+61. Field Executive shall receive the specifically defined Field Executive access configuration.
+62. PRO shall receive the same access configuration and applicable business rules as Field Executive.
+63. Office shall receive the specifically defined Office access configuration.
+64. Management shall receive complete Software View Access.
+65. Management shall also receive all Office Department operational permissions.
+66. Management View Access shall not automatically grant additional operational authority.
+67. Cashier shall receive Handover access only.
+68. Cashier shall have access to Digital Payment Handover and Admin Handover.
+69. Cashier shall have exclusive Handover Done authority.
+70. Admin shall not have Handover Done authority.
+71. Other Departments shall inherit Office access, excluding Digital Payment.
+72. Other Departments shall follow their separately specified Type-wise Physical Book replacement rules.
+73. Preserve all Department-specific exceptions defined in subsequent Parts.
+
+ADMIN AUTHORITY
+
+74. Preserve Admin's existing administrative authority.
+75. Admin shall manage Department configurations.
+76. Admin shall manage User permissions.
+77. Admin shall manage applicable administrative transactions.
+78. Admin authority shall remain subject to mandatory business rules.
+79. Admin shall not bypass Department Applicability restrictions.
+80. Admin shall not bypass the exclusive Cashier Handover Done restriction.
+81. Preserve Admin's authority over authorized Book Issue and Return operations.
+82. Preserve Admin's authority over authorized Profile-level configurations.
+83. Record administrative permission changes in Administrative History.
+
+MULTI-DEPARTMENT FOUNDATION
+
+84. Allow one User Account to be assigned multiple Departments.
+85. Preserve one User ID for each individual.
+86. Preserve one Profile ID for each individual.
+87. Allow only one active operational Department at a time.
+88. Apply only the selected Department's operational permissions.
+89. Never automatically combine permissions from multiple Departments.
+90. Preserve Profile-specific business rules independently of the User's active operational Department.
+91. Do not allow Department Switching to bypass mandatory restrictions.
+92. Implement the detailed Multi-Department requirements specified in Part 13.
+
+IMPLEMENTATION CONSISTENCY
+
+93. Apply permissions consistently throughout the software.
+94. Apply Department Applicability consistently to Profile selection.
+95. Apply Department Applicability consistently to search results.
+96. Apply Department Applicability consistently to filters and dropdowns.
+97. Apply Department Applicability consistently to applicable Reports.
+98. Use actual configured Department names in relevant interfaces.
+99. Preserve valid historical records when Department configurations change.
+100. Prevent unauthorized access through alternative navigation or direct function execution.
+101. Preserve existing data safety and recovery functionality.
+102. Include all new requirements in the cumulative Master Checklist.
+103. Preserve all previous Checklist Steps and IDs.
+104. Mark tests as PASS only after actual successful verification.
+105. Implement all remaining Parts before declaring the consolidated implementation complete.
+
+END OF PART 01/15
+
+Next: PART 02/15 — Field Executive and PRO: Profile Access, SLR and Calendar.

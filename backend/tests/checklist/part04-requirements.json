@@ -1,0 +1,1793 @@
+[
+  {
+    "id": "CM-P04-426",
+    "part": 4,
+    "step": 426,
+    "section": "GENERAL APPLICABILITY",
+    "requirement": "Apply the specified Field Bill financial rules to Field Executive and PRO profiles.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-427",
+    "part": 4,
+    "step": 427,
+    "section": "GENERAL APPLICABILITY",
+    "requirement": "Apply identical applicable financial rules to both Departments.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-428",
+    "part": 4,
+    "step": 428,
+    "section": "GENERAL APPLICABILITY",
+    "requirement": "Preserve authorized Admin control over Field Bill processing.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-429",
+    "part": 4,
+    "step": 429,
+    "section": "GENERAL APPLICABILITY",
+    "requirement": "Do not grant Field Executive or PRO users administrative Bill editing authority.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-430",
+    "part": 4,
+    "step": 430,
+    "section": "GENERAL APPLICABILITY",
+    "requirement": "Preserve existing valid financial calculations and configurations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-431",
+    "part": 4,
+    "step": 431,
+    "section": "GENERAL APPLICABILITY",
+    "requirement": "Calculate financial values using the applicable historical Issue records.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-432",
+    "part": 4,
+    "step": 432,
+    "section": "GENERAL APPLICABILITY",
+    "requirement": "Maintain independent Group One and Group Two calculations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-433",
+    "part": 4,
+    "step": 433,
+    "section": "GENERAL COMMISSION",
+    "requirement": "Maintain General Commission under Profile → Salary Information.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-434",
+    "part": 4,
+    "step": 434,
+    "section": "GENERAL COMMISSION",
+    "requirement": "Preserve General Commission One.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-435",
+    "part": 4,
+    "step": 435,
+    "section": "GENERAL COMMISSION",
+    "requirement": "Preserve General Commission Two.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-436",
+    "part": 4,
+    "step": 436,
+    "section": "GENERAL COMMISSION",
+    "requirement": "Enable General Commission One when only Period One is configured.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-437",
+    "part": 4,
+    "step": 437,
+    "section": "GENERAL COMMISSION",
+    "requirement": "Enable General Commission Two when only Period Two is configured.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-438",
+    "part": 4,
+    "step": 438,
+    "section": "GENERAL COMMISSION",
+    "requirement": "Enable both General Commissions when both Periods are configured.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-439",
+    "part": 4,
+    "step": 439,
+    "section": "GENERAL COMMISSION",
+    "requirement": "Maintain independent Commission percentages for both Groups.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-440",
+    "part": 4,
+    "step": 440,
+    "section": "GENERAL COMMISSION",
+    "requirement": "Apply General Commission One to applicable Group One collections.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-441",
+    "part": 4,
+    "step": 441,
+    "section": "GENERAL COMMISSION",
+    "requirement": "Apply General Commission Two to applicable Group Two collections.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-442",
+    "part": 4,
+    "step": 442,
+    "section": "GENERAL COMMISSION",
+    "requirement": "Do not apply Group One Commission to Group Two collections.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-443",
+    "part": 4,
+    "step": 443,
+    "section": "GENERAL COMMISSION",
+    "requirement": "Do not apply Group Two Commission to Group One collections.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-444",
+    "part": 4,
+    "step": 444,
+    "section": "GENERAL COMMISSION",
+    "requirement": "Preserve previously recorded Commission values.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-445",
+    "part": 4,
+    "step": 445,
+    "section": "GENERAL COMMISSION",
+    "requirement": "Do not retrospectively modify completed Bills when Commission settings change.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-446",
+    "part": 4,
+    "step": 446,
+    "section": "SPECIAL COMMISSION",
+    "requirement": "Maintain Special Commission under Profile → Salary Information.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-447",
+    "part": 4,
+    "step": 447,
+    "section": "SPECIAL COMMISSION",
+    "requirement": "Associate each Special Commission with its applicable Group.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-448",
+    "part": 4,
+    "step": 448,
+    "section": "SPECIAL COMMISSION",
+    "requirement": "Assign Group One automatically when only Period One is configured.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-449",
+    "part": 4,
+    "step": 449,
+    "section": "SPECIAL COMMISSION",
+    "requirement": "Assign Group Two automatically when only Period Two is configured.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-450",
+    "part": 4,
+    "step": 450,
+    "section": "SPECIAL COMMISSION",
+    "requirement": "Allow Group selection when both Periods are configured.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-451",
+    "part": 4,
+    "step": 451,
+    "section": "SPECIAL COMMISSION",
+    "requirement": "Support multiple Special Commissions within each Group.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-452",
+    "part": 4,
+    "step": 452,
+    "section": "SPECIAL COMMISSION",
+    "requirement": "Allow identical Special Commission names with different percentages where valid.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-453",
+    "part": 4,
+    "step": 453,
+    "section": "SPECIAL COMMISSION",
+    "requirement": "Maintain independent Special Commission records.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-454",
+    "part": 4,
+    "step": 454,
+    "section": "SPECIAL COMMISSION",
+    "requirement": "Preserve Special Commission configuration history.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-455",
+    "part": 4,
+    "step": 455,
+    "section": "SPECIAL COMMISSION",
+    "requirement": "Display applicable Special Commission sections within the Field Bill.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-456",
+    "part": 4,
+    "step": 456,
+    "section": "SPECIAL COMMISSION",
+    "requirement": "Display Special Commission sections below the General Commission table.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-457",
+    "part": 4,
+    "step": 457,
+    "section": "SPECIAL COMMISSION",
+    "requirement": "Display multiple applicable Special Commission sections independently.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-458",
+    "part": 4,
+    "step": 458,
+    "section": "SPECIAL COMMISSION",
+    "requirement": "Preserve entered Special Commission values during valid Bill recalculations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-459",
+    "part": 4,
+    "step": 459,
+    "section": "SPECIAL COMMISSION",
+    "requirement": "Include applicable Special Commission amounts in the Bill financial summary.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-460",
+    "part": 4,
+    "step": 460,
+    "section": "SPECIAL COMMISSION",
+    "requirement": "Prevent duplicate Special Commission calculations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-461",
+    "part": 4,
+    "step": 461,
+    "section": "SPECIAL COMMISSION",
+    "requirement": "Preserve historical Special Commission values after configuration changes.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-462",
+    "part": 4,
+    "step": 462,
+    "section": "COMMISSION AND ALLOWANCE TABLE",
+    "requirement": "Preserve the Commission and Allowance table within Field Bill.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-463",
+    "part": 4,
+    "step": 463,
+    "section": "COMMISSION AND ALLOWANCE TABLE",
+    "requirement": "Display General One and General Two independently.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-464",
+    "part": 4,
+    "step": 464,
+    "section": "COMMISSION AND ALLOWANCE TABLE",
+    "requirement": "Display applicable allocated Commission percentages.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-465",
+    "part": 4,
+    "step": 465,
+    "section": "COMMISSION AND ALLOWANCE TABLE",
+    "requirement": "Display the applicable Collection amount for each Group.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-466",
+    "part": 4,
+    "step": 466,
+    "section": "COMMISSION AND ALLOWANCE TABLE",
+    "requirement": "Display the calculated Commission amount for each Group.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-467",
+    "part": 4,
+    "step": 467,
+    "section": "COMMISSION AND ALLOWANCE TABLE",
+    "requirement": "Display the Net Amount after Commission.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-468",
+    "part": 4,
+    "step": 468,
+    "section": "COMMISSION AND ALLOWANCE TABLE",
+    "requirement": "Display the applicable Allowance percentage.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-469",
+    "part": 4,
+    "step": 469,
+    "section": "COMMISSION AND ALLOWANCE TABLE",
+    "requirement": "Display the calculated Allowance amount.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-470",
+    "part": 4,
+    "step": 470,
+    "section": "COMMISSION AND ALLOWANCE TABLE",
+    "requirement": "Display the Net Amount after Allowance.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-471",
+    "part": 4,
+    "step": 471,
+    "section": "COMMISSION AND ALLOWANCE TABLE",
+    "requirement": "Recalculate applicable values when authorized inputs change.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-472",
+    "part": 4,
+    "step": 472,
+    "section": "COMMISSION AND ALLOWANCE TABLE",
+    "requirement": "Recalculate both Groups independently.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-473",
+    "part": 4,
+    "step": 473,
+    "section": "COMMISSION AND ALLOWANCE TABLE",
+    "requirement": "Do not mix Group One and Group Two Collection amounts.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-474",
+    "part": 4,
+    "step": 474,
+    "section": "COMMISSION AND ALLOWANCE TABLE",
+    "requirement": "Do not mix Group One and Group Two Commission amounts.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-475",
+    "part": 4,
+    "step": 475,
+    "section": "COMMISSION AND ALLOWANCE TABLE",
+    "requirement": "Do not mix Group One and Group Two Allowance amounts.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-476",
+    "part": 4,
+    "step": 476,
+    "section": "COMMISSION AND ALLOWANCE TABLE",
+    "requirement": "Preserve the existing valid calculation formulas unless explicitly corrected by this Master Prompt.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-477",
+    "part": 4,
+    "step": 477,
+    "section": "OVERDUE ALLOWANCE CALCULATION",
+    "requirement": "Calculate overdue status using the original Book Issue Date.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-478",
+    "part": 4,
+    "step": 478,
+    "section": "OVERDUE ALLOWANCE CALCULATION",
+    "requirement": "Use the Group saved in the original Issue record.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-479",
+    "part": 4,
+    "step": 479,
+    "section": "OVERDUE ALLOWANCE CALCULATION",
+    "requirement": "Use the historical Period applicable to that Issue.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-480",
+    "part": 4,
+    "step": 480,
+    "section": "OVERDUE ALLOWANCE CALCULATION",
+    "requirement": "Apply the Period One deadline of 40 days.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-481",
+    "part": 4,
+    "step": 481,
+    "section": "OVERDUE ALLOWANCE CALCULATION",
+    "requirement": "Apply the Period Two deadline of 70 days.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-482",
+    "part": 4,
+    "step": 482,
+    "section": "OVERDUE ALLOWANCE CALCULATION",
+    "requirement": "Include the final deadline day within the timely return period.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-483",
+    "part": 4,
+    "step": 483,
+    "section": "OVERDUE ALLOWANCE CALCULATION",
+    "requirement": "Treat returns after the applicable deadline as overdue.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-484",
+    "part": 4,
+    "step": 484,
+    "section": "OVERDUE ALLOWANCE CALCULATION",
+    "requirement": "Identify the eligible Collection amount associated with each overdue book.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-485",
+    "part": 4,
+    "step": 485,
+    "section": "OVERDUE ALLOWANCE CALCULATION",
+    "requirement": "Apply overdue Allowance deduction to the applicable overdue Book amount.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-486",
+    "part": 4,
+    "step": 486,
+    "section": "OVERDUE ALLOWANCE CALCULATION",
+    "requirement": "Do not automatically deduct Allowance from timely returned books belonging to the same Issue.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-487",
+    "part": 4,
+    "step": 487,
+    "section": "OVERDUE ALLOWANCE CALCULATION",
+    "requirement": "Calculate timely and overdue Book amounts separately.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-488",
+    "part": 4,
+    "step": 488,
+    "section": "OVERDUE ALLOWANCE CALCULATION",
+    "requirement": "Calculate Group One overdue Allowance independently.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-489",
+    "part": 4,
+    "step": 489,
+    "section": "OVERDUE ALLOWANCE CALCULATION",
+    "requirement": "Calculate Group Two overdue Allowance independently.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-490",
+    "part": 4,
+    "step": 490,
+    "section": "OVERDUE ALLOWANCE CALCULATION",
+    "requirement": "Include outstanding overdue books from previous Urgent Issues in the applicable overdue evaluation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-491",
+    "part": 4,
+    "step": 491,
+    "section": "OVERDUE ALLOWANCE CALCULATION",
+    "requirement": "Do not reset previous overdue conditions after Urgent Issue.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-492",
+    "part": 4,
+    "step": 492,
+    "section": "OVERDUE ALLOWANCE CALCULATION",
+    "requirement": "Evaluate overdue books that remain outstanding beyond their original deadline.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-493",
+    "part": 4,
+    "step": 493,
+    "section": "OVERDUE ALLOWANCE CALCULATION",
+    "requirement": "Apply existing applicable outstanding-book Allowance rules.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-494",
+    "part": 4,
+    "step": 494,
+    "section": "OVERDUE ALLOWANCE CALCULATION",
+    "requirement": "Preserve the distinction between overdue returned amounts and overdue outstanding books.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-495",
+    "part": 4,
+    "step": 495,
+    "section": "OVERDUE ALLOWANCE CALCULATION",
+    "requirement": "Do not invent Collection amounts for outstanding books.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-496",
+    "part": 4,
+    "step": 496,
+    "section": "OVERDUE ALLOWANCE CALCULATION",
+    "requirement": "Display the applicable reason for every overdue Allowance deduction.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-497",
+    "part": 4,
+    "step": 497,
+    "section": "OVERDUE ALLOWANCE CALCULATION",
+    "requirement": "Display Overdue status in red.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-498",
+    "part": 4,
+    "step": 498,
+    "section": "OVERDUE ALLOWANCE CALCULATION",
+    "requirement": "Recalculate overdue status when the authorized Bill Date changes.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-499",
+    "part": 4,
+    "step": 499,
+    "section": "OVERDUE ALLOWANCE CALCULATION",
+    "requirement": "Recalculate all affected Allowance amounts after the date change.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-500",
+    "part": 4,
+    "step": 500,
+    "section": "OVERDUE ALLOWANCE CALCULATION",
+    "requirement": "Maintain consistent overdue information across Bills, History, Calendar and Reports.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-501",
+    "part": 4,
+    "step": 501,
+    "section": "MANUAL ALLOWANCE ZERO OPTION",
+    "requirement": "Provide an authorized option to manually set Allowance to zero.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-502",
+    "part": 4,
+    "step": 502,
+    "section": "MANUAL ALLOWANCE ZERO OPTION",
+    "requirement": "Make this option available during applicable Field Bill processing.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-503",
+    "part": 4,
+    "step": 503,
+    "section": "MANUAL ALLOWANCE ZERO OPTION",
+    "requirement": "Do not restrict this option exclusively to overdue Bills.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-504",
+    "part": 4,
+    "step": 504,
+    "section": "MANUAL ALLOWANCE ZERO OPTION",
+    "requirement": "Allow authorized manual zeroing of Group One Allowance.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-505",
+    "part": 4,
+    "step": 505,
+    "section": "MANUAL ALLOWANCE ZERO OPTION",
+    "requirement": "Allow authorized manual zeroing of Group Two Allowance.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-506",
+    "part": 4,
+    "step": 506,
+    "section": "MANUAL ALLOWANCE ZERO OPTION",
+    "requirement": "Maintain independent manual Allowance adjustments for each Group.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-507",
+    "part": 4,
+    "step": 507,
+    "section": "MANUAL ALLOWANCE ZERO OPTION",
+    "requirement": "Recalculate all affected Bill totals immediately.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-508",
+    "part": 4,
+    "step": 508,
+    "section": "MANUAL ALLOWANCE ZERO OPTION",
+    "requirement": "Record the actual operator responsible for the adjustment.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-509",
+    "part": 4,
+    "step": 509,
+    "section": "MANUAL ALLOWANCE ZERO OPTION",
+    "requirement": "Record the adjustment date and time.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-510",
+    "part": 4,
+    "step": 510,
+    "section": "MANUAL ALLOWANCE ZERO OPTION",
+    "requirement": "Record the applicable adjustment reason.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-511",
+    "part": 4,
+    "step": 511,
+    "section": "MANUAL ALLOWANCE ZERO OPTION",
+    "requirement": "Preserve the original calculated Allowance information in the applicable history.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-512",
+    "part": 4,
+    "step": 512,
+    "section": "MANUAL ALLOWANCE ZERO OPTION",
+    "requirement": "Do not grant Field Executive or PRO users authority to perform manual Allowance adjustments.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-513",
+    "part": 4,
+    "step": 513,
+    "section": "MANUAL ALLOWANCE ZERO OPTION",
+    "requirement": "Prevent duplicate deductions following a manual Allowance adjustment.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-514",
+    "part": 4,
+    "step": 514,
+    "section": "DEBT-RELATED ALLOWANCE DEDUCTION",
+    "requirement": "Preserve existing valid Debt-related Allowance deduction rules.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-515",
+    "part": 4,
+    "step": 515,
+    "section": "DEBT-RELATED ALLOWANCE DEDUCTION",
+    "requirement": "Identify new unpaid Debt created through the applicable Bill.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-516",
+    "part": 4,
+    "step": 516,
+    "section": "DEBT-RELATED ALLOWANCE DEDUCTION",
+    "requirement": "Apply the applicable Debt-related Allowance deduction when new unpaid Debt exists.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-517",
+    "part": 4,
+    "step": 517,
+    "section": "DEBT-RELATED ALLOWANCE DEDUCTION",
+    "requirement": "Evaluate Group One independently.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-518",
+    "part": 4,
+    "step": 518,
+    "section": "DEBT-RELATED ALLOWANCE DEDUCTION",
+    "requirement": "Evaluate Group Two independently.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-519",
+    "part": 4,
+    "step": 519,
+    "section": "DEBT-RELATED ALLOWANCE DEDUCTION",
+    "requirement": "If both Groups are present and the new Debt rule applies, deduct the applicable Allowance for both Groups.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-520",
+    "part": 4,
+    "step": 520,
+    "section": "DEBT-RELATED ALLOWANCE DEDUCTION",
+    "requirement": "Apply the existing Debt-related deduction rule when Cash Receipt is zero.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-521",
+    "part": 4,
+    "step": 521,
+    "section": "DEBT-RELATED ALLOWANCE DEDUCTION",
+    "requirement": "Preserve applicable treatment of previous outstanding balances.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-522",
+    "part": 4,
+    "step": 522,
+    "section": "DEBT-RELATED ALLOWANCE DEDUCTION",
+    "requirement": "Do not automatically treat every previous outstanding balance as newly created Debt.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-523",
+    "part": 4,
+    "step": 523,
+    "section": "DEBT-RELATED ALLOWANCE DEDUCTION",
+    "requirement": "Preserve the existing Book Issue eligibility rule where the current Bill is cleared despite a previous outstanding balance.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-524",
+    "part": 4,
+    "step": 524,
+    "section": "DEBT-RELATED ALLOWANCE DEDUCTION",
+    "requirement": "Prevent duplicate Allowance deductions for the same eligible amount.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-525",
+    "part": 4,
+    "step": 525,
+    "section": "DEBT-RELATED ALLOWANCE DEDUCTION",
+    "requirement": "Prevent overlapping overdue and Debt deductions from exceeding the applicable Allowance.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-526",
+    "part": 4,
+    "step": 526,
+    "section": "DEBT-RELATED ALLOWANCE DEDUCTION",
+    "requirement": "Display the applicable deduction reason.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-527",
+    "part": 4,
+    "step": 527,
+    "section": "DEBT-RELATED ALLOWANCE DEDUCTION",
+    "requirement": "Display overdue-related and Debt-related deductions clearly.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-528",
+    "part": 4,
+    "step": 528,
+    "section": "DEBT-RELATED ALLOWANCE DEDUCTION",
+    "requirement": "Recalculate affected values when the Bill amounts change.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-529",
+    "part": 4,
+    "step": 529,
+    "section": "DEBT-RELATED ALLOWANCE DEDUCTION",
+    "requirement": "Preserve completed historical Debt and Allowance records.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-530",
+    "part": 4,
+    "step": 530,
+    "section": "CATEGORY CALCULATION",
+    "requirement": "Apply the specified Management Category business rules to Field Executive and PRO profiles.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-531",
+    "part": 4,
+    "step": 531,
+    "section": "CATEGORY CALCULATION",
+    "requirement": "Preserve the existing configured Category thresholds.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-532",
+    "part": 4,
+    "step": 532,
+    "section": "CATEGORY CALCULATION",
+    "requirement": "Preserve Categories C1, C2, C3, C4 and C5.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-533",
+    "part": 4,
+    "step": 533,
+    "section": "CATEGORY CALCULATION",
+    "requirement": "Preserve Category UN.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-534",
+    "part": 4,
+    "step": 534,
+    "section": "CATEGORY CALCULATION",
+    "requirement": "Preserve Categories C1X, C2X, C3X, C4X and C5X.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-535",
+    "part": 4,
+    "step": 535,
+    "section": "CATEGORY CALCULATION",
+    "requirement": "Preserve Category UNX.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-536",
+    "part": 4,
+    "step": 536,
+    "section": "CATEGORY CALCULATION",
+    "requirement": "Determine the base Category using the applicable configured thresholds.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-537",
+    "part": 4,
+    "step": 537,
+    "section": "CATEGORY CALCULATION",
+    "requirement": "Calculate Category eligibility independently for each applicable Group.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-538",
+    "part": 4,
+    "step": 538,
+    "section": "CATEGORY CALCULATION",
+    "requirement": "Calculate Category eligibility using the original Book Issue records.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-539",
+    "part": 4,
+    "step": 539,
+    "section": "CATEGORY CALCULATION",
+    "requirement": "Use the historical Period and applicable deadline.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-540",
+    "part": 4,
+    "step": 540,
+    "section": "CATEGORY CALCULATION",
+    "requirement": "Include eligible timely Collection amounts.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-541",
+    "part": 4,
+    "step": 541,
+    "section": "CATEGORY CALCULATION",
+    "requirement": "Exclude late Collection amounts from base Category promotion.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-542",
+    "part": 4,
+    "step": 542,
+    "section": "CATEGORY CALCULATION",
+    "requirement": "Do not introduce new Category thresholds based solely on illustrative examples.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-543",
+    "part": 4,
+    "step": 543,
+    "section": "CUMULATIVE TIMELY COLLECTION",
+    "requirement": "Support partial Book Returns across multiple Bills.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-544",
+    "part": 4,
+    "step": 544,
+    "section": "CUMULATIVE TIMELY COLLECTION",
+    "requirement": "Accumulate eligible timely Collection amounts belonging to the same applicable Issue.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-545",
+    "part": 4,
+    "step": 545,
+    "section": "CUMULATIVE TIMELY COLLECTION",
+    "requirement": "Include timely partial Returns completed before the deadline.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-546",
+    "part": 4,
+    "step": 546,
+    "section": "CUMULATIVE TIMELY COLLECTION",
+    "requirement": "Include timely partial Returns completed on the final deadline day.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-547",
+    "part": 4,
+    "step": 547,
+    "section": "CUMULATIVE TIMELY COLLECTION",
+    "requirement": "Recalculate the applicable Category when additional timely Collection amounts are received.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-548",
+    "part": 4,
+    "step": 548,
+    "section": "CUMULATIVE TIMELY COLLECTION",
+    "requirement": "Allow Category promotion when the cumulative eligible amount reaches a higher configured threshold.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-549",
+    "part": 4,
+    "step": 549,
+    "section": "CUMULATIVE TIMELY COLLECTION",
+    "requirement": "Do not require all timely collections to be included in a single Bill.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-550",
+    "part": 4,
+    "step": 550,
+    "section": "CUMULATIVE TIMELY COLLECTION",
+    "requirement": "Do not combine unrelated Issue records incorrectly.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-551",
+    "part": 4,
+    "step": 551,
+    "section": "CUMULATIVE TIMELY COLLECTION",
+    "requirement": "Do not combine Group One and Group Two Collection amounts.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-552",
+    "part": 4,
+    "step": 552,
+    "section": "CUMULATIVE TIMELY COLLECTION",
+    "requirement": "Update the applicable Category without rewriting completed Bill financial records.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-553",
+    "part": 4,
+    "step": 553,
+    "section": "PERIOD ONE CATEGORY EXAMPLE",
+    "requirement": "Consider an Issue containing ten books under Period One.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-554",
+    "part": 4,
+    "step": 554,
+    "section": "PERIOD ONE CATEGORY EXAMPLE",
+    "requirement": "Assume nine books are returned on day 39 with an eligible Collection of ₹50,000.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-555",
+    "part": 4,
+    "step": 555,
+    "section": "PERIOD ONE CATEGORY EXAMPLE",
+    "requirement": "Assume the remaining book is returned on day 40 with an eligible Collection of ₹2,000.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-556",
+    "part": 4,
+    "step": 556,
+    "section": "PERIOD ONE CATEGORY EXAMPLE",
+    "requirement": "Calculate the cumulative eligible timely Collection as ₹52,000.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-557",
+    "part": 4,
+    "step": 557,
+    "section": "PERIOD ONE CATEGORY EXAMPLE",
+    "requirement": "If the actual configured thresholds classify ₹50,000 as C2 and ₹52,000 as C1, update the applicable Category from C2 to C1.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-558",
+    "part": 4,
+    "step": 558,
+    "section": "PERIOD ONE CATEGORY EXAMPLE",
+    "requirement": "Preserve the original financial values of the first Bill.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-559",
+    "part": 4,
+    "step": 559,
+    "section": "PERIOD ONE CATEGORY EXAMPLE",
+    "requirement": "Preserve the original financial values of the second Bill.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-560",
+    "part": 4,
+    "step": 560,
+    "section": "PERIOD ONE CATEGORY EXAMPLE",
+    "requirement": "Update only the applicable Category information and related Category history.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-561",
+    "part": 4,
+    "step": 561,
+    "section": "PERIOD ONE CATEGORY EXAMPLE",
+    "requirement": "Apply the same cumulative principle to Period Two using its 70-day deadline.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-562",
+    "part": 4,
+    "step": 562,
+    "section": "PERIOD ONE CATEGORY EXAMPLE",
+    "requirement": "Treat these amounts and Category thresholds as illustrative examples only.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-563",
+    "part": 4,
+    "step": 563,
+    "section": "OVERDUE CATEGORY AND X CLASSIFICATION",
+    "requirement": "Preserve the eligible base Category when applying an overdue X classification.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-564",
+    "part": 4,
+    "step": 564,
+    "section": "OVERDUE CATEGORY AND X CLASSIFICATION",
+    "requirement": "Convert C1 to C1X when the applicable X condition is satisfied.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-565",
+    "part": 4,
+    "step": 565,
+    "section": "OVERDUE CATEGORY AND X CLASSIFICATION",
+    "requirement": "Convert C2 to C2X when the applicable X condition is satisfied.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-566",
+    "part": 4,
+    "step": 566,
+    "section": "OVERDUE CATEGORY AND X CLASSIFICATION",
+    "requirement": "Convert C3 to C3X when the applicable X condition is satisfied.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-567",
+    "part": 4,
+    "step": 567,
+    "section": "OVERDUE CATEGORY AND X CLASSIFICATION",
+    "requirement": "Convert C4 to C4X when the applicable X condition is satisfied.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-568",
+    "part": 4,
+    "step": 568,
+    "section": "OVERDUE CATEGORY AND X CLASSIFICATION",
+    "requirement": "Convert C5 to C5X when the applicable X condition is satisfied.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-569",
+    "part": 4,
+    "step": 569,
+    "section": "OVERDUE CATEGORY AND X CLASSIFICATION",
+    "requirement": "Convert UN to UNX when the applicable X condition is satisfied.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-570",
+    "part": 4,
+    "step": 570,
+    "section": "OVERDUE CATEGORY AND X CLASSIFICATION",
+    "requirement": "Apply the applicable X classification when overdue Allowance deduction is required.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-571",
+    "part": 4,
+    "step": 571,
+    "section": "OVERDUE CATEGORY AND X CLASSIFICATION",
+    "requirement": "Include applicable overdue outstanding books from previous Urgent Issues.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-572",
+    "part": 4,
+    "step": 572,
+    "section": "OVERDUE CATEGORY AND X CLASSIFICATION",
+    "requirement": "Include applicable current Issue books remaining outstanding beyond the deadline.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-573",
+    "part": 4,
+    "step": 573,
+    "section": "OVERDUE CATEGORY AND X CLASSIFICATION",
+    "requirement": "Preserve the original base Category.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-574",
+    "part": 4,
+    "step": 574,
+    "section": "OVERDUE CATEGORY AND X CLASSIFICATION",
+    "requirement": "Do not promote the base Category using late Collection amounts.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-575",
+    "part": 4,
+    "step": 575,
+    "section": "OVERDUE CATEGORY AND X CLASSIFICATION",
+    "requirement": "Do not reset overdue Category consequences through Urgent Book Issue.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-576",
+    "part": 4,
+    "step": 576,
+    "section": "OVERDUE CATEGORY AND X CLASSIFICATION",
+    "requirement": "Apply Group One Category consequences independently.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-577",
+    "part": 4,
+    "step": 577,
+    "section": "OVERDUE CATEGORY AND X CLASSIFICATION",
+    "requirement": "Apply Group Two Category consequences independently.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-578",
+    "part": 4,
+    "step": 578,
+    "section": "OVERDUE CATEGORY AND X CLASSIFICATION",
+    "requirement": "Preserve existing applicable Category and Allowance deduction relationships.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-579",
+    "part": 4,
+    "step": 579,
+    "section": "OVERDUE CATEGORY AND X CLASSIFICATION",
+    "requirement": "Record the reason for the applicable X classification.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-580",
+    "part": 4,
+    "step": 580,
+    "section": "OVERDUE CATEGORY AND X CLASSIFICATION",
+    "requirement": "Preserve historical Category changes.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-581",
+    "part": 4,
+    "step": 581,
+    "section": "BILL FINANCIAL SUMMARY",
+    "requirement": "Preserve the following Bill summary order:\n- Net Amount\n- Bank Amount\n- Advance Due\n- Balance Due\n- Cash Receipt\n- Advance Paid\n- Balance Paid",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-582",
+    "part": 4,
+    "step": 582,
+    "section": "BILL FINANCIAL SUMMARY",
+    "requirement": "Calculate Net Amount using all applicable financial components.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-583",
+    "part": 4,
+    "step": 583,
+    "section": "BILL FINANCIAL SUMMARY",
+    "requirement": "Preserve applicable Bank Amount calculations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-584",
+    "part": 4,
+    "step": 584,
+    "section": "BILL FINANCIAL SUMMARY",
+    "requirement": "Preserve applicable Advance Due calculations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-585",
+    "part": 4,
+    "step": 585,
+    "section": "BILL FINANCIAL SUMMARY",
+    "requirement": "Preserve applicable Balance Due calculations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-586",
+    "part": 4,
+    "step": 586,
+    "section": "BILL FINANCIAL SUMMARY",
+    "requirement": "Calculate the expected Cash Receipt automatically.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-587",
+    "part": 4,
+    "step": 587,
+    "section": "BILL FINANCIAL SUMMARY",
+    "requirement": "Allow authorized manual Cash Receipt override.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-588",
+    "part": 4,
+    "step": 588,
+    "section": "BILL FINANCIAL SUMMARY",
+    "requirement": "Recalculate the expected Cash Receipt when a related financial amount changes.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-589",
+    "part": 4,
+    "step": 589,
+    "section": "BILL FINANCIAL SUMMARY",
+    "requirement": "Discard the previous manual override when such recalculation is required.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-590",
+    "part": 4,
+    "step": 590,
+    "section": "BILL FINANCIAL SUMMARY",
+    "requirement": "Update In-Hand Cash according to the actual Cash Receipt.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-591",
+    "part": 4,
+    "step": 591,
+    "section": "BILL FINANCIAL SUMMARY",
+    "requirement": "If Cash Receipt is zero, In-Hand Cash for that transaction shall be zero.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-592",
+    "part": 4,
+    "step": 592,
+    "section": "BILL FINANCIAL SUMMARY",
+    "requirement": "Preserve applicable Advance Paid calculations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-593",
+    "part": 4,
+    "step": 593,
+    "section": "BILL FINANCIAL SUMMARY",
+    "requirement": "Display the applicable Debt component within Balance Paid.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-594",
+    "part": 4,
+    "step": 594,
+    "section": "BILL FINANCIAL SUMMARY",
+    "requirement": "Display the applicable Group One deducted Allowance component.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-595",
+    "part": 4,
+    "step": 595,
+    "section": "BILL FINANCIAL SUMMARY",
+    "requirement": "Display the applicable Group Two deducted Allowance component.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-596",
+    "part": 4,
+    "step": 596,
+    "section": "BILL FINANCIAL SUMMARY",
+    "requirement": "Prevent duplicate inclusion of deducted Allowance.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-597",
+    "part": 4,
+    "step": 597,
+    "section": "BILL FINANCIAL SUMMARY",
+    "requirement": "Preserve the existing valid financial summary relationships.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-598",
+    "part": 4,
+    "step": 598,
+    "section": "BILL FINANCIAL SUMMARY",
+    "requirement": "Update all affected totals consistently before Bill confirmation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-599",
+    "part": 4,
+    "step": 599,
+    "section": "PERMISSION LETTER AND OUTSTANDING DEBT",
+    "requirement": "Preserve the existing Permission Letter workflow.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-600",
+    "part": 4,
+    "step": 600,
+    "section": "PERMISSION LETTER AND OUTSTANDING DEBT",
+    "requirement": "Allow authorized attachment of a Permission Letter through the applicable History Pin option.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-601",
+    "part": 4,
+    "step": 601,
+    "section": "PERMISSION LETTER AND OUTSTANDING DEBT",
+    "requirement": "Associate the Permission Letter with the relevant Profile and Debt record.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-602",
+    "part": 4,
+    "step": 602,
+    "section": "PERMISSION LETTER AND OUTSTANDING DEBT",
+    "requirement": "Preserve the attached Permission Letter in applicable History.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-603",
+    "part": 4,
+    "step": 603,
+    "section": "PERMISSION LETTER AND OUTSTANDING DEBT",
+    "requirement": "Allow the authorized Done confirmation for the Permission Letter workflow.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-604",
+    "part": 4,
+    "step": 604,
+    "section": "PERMISSION LETTER AND OUTSTANDING DEBT",
+    "requirement": "Apply the existing Book Issue permission exception after successful attachment and confirmation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-605",
+    "part": 4,
+    "step": 605,
+    "section": "PERMISSION LETTER AND OUTSTANDING DEBT",
+    "requirement": "Do not confuse Permission Letter Done with Cashier-only Handover Done.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-606",
+    "part": 4,
+    "step": 606,
+    "section": "PERMISSION LETTER AND OUTSTANDING DEBT",
+    "requirement": "Do not allow a Permission Letter to bypass unrelated Book Issue restrictions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-607",
+    "part": 4,
+    "step": 607,
+    "section": "PERMISSION LETTER AND OUTSTANDING DEBT",
+    "requirement": "Include applicable Permission Letters in Reports.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-608",
+    "part": 4,
+    "step": 608,
+    "section": "PERMISSION LETTER AND OUTSTANDING DEBT",
+    "requirement": "Preserve Permission Letter history.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-609",
+    "part": 4,
+    "step": 609,
+    "section": "FINANCIAL HISTORY AND REPORT CONSISTENCY",
+    "requirement": "Preserve original Bill financial values after completion.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-610",
+    "part": 4,
+    "step": 610,
+    "section": "FINANCIAL HISTORY AND REPORT CONSISTENCY",
+    "requirement": "Preserve historical Commission values.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-611",
+    "part": 4,
+    "step": 611,
+    "section": "FINANCIAL HISTORY AND REPORT CONSISTENCY",
+    "requirement": "Preserve historical Allowance values.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-612",
+    "part": 4,
+    "step": 612,
+    "section": "FINANCIAL HISTORY AND REPORT CONSISTENCY",
+    "requirement": "Preserve historical Debt values.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-613",
+    "part": 4,
+    "step": 613,
+    "section": "FINANCIAL HISTORY AND REPORT CONSISTENCY",
+    "requirement": "Preserve historical Group assignments.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-614",
+    "part": 4,
+    "step": 614,
+    "section": "FINANCIAL HISTORY AND REPORT CONSISTENCY",
+    "requirement": "Preserve historical Period assignments.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-615",
+    "part": 4,
+    "step": 615,
+    "section": "FINANCIAL HISTORY AND REPORT CONSISTENCY",
+    "requirement": "Preserve applicable Category history.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-616",
+    "part": 4,
+    "step": 616,
+    "section": "FINANCIAL HISTORY AND REPORT CONSISTENCY",
+    "requirement": "Maintain consistent financial values across Bills and History.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-617",
+    "part": 4,
+    "step": 617,
+    "section": "FINANCIAL HISTORY AND REPORT CONSISTENCY",
+    "requirement": "Maintain consistent financial values across Reports.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-618",
+    "part": 4,
+    "step": 618,
+    "section": "FINANCIAL HISTORY AND REPORT CONSISTENCY",
+    "requirement": "Maintain consistent financial values across Cashbook and applicable ledgers.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-619",
+    "part": 4,
+    "step": 619,
+    "section": "FINANCIAL HISTORY AND REPORT CONSISTENCY",
+    "requirement": "Maintain consistent overdue information across all affected modules.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-620",
+    "part": 4,
+    "step": 620,
+    "section": "FINANCIAL HISTORY AND REPORT CONSISTENCY",
+    "requirement": "Prevent duplicate financial entries.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-621",
+    "part": 4,
+    "step": 621,
+    "section": "FINANCIAL HISTORY AND REPORT CONSISTENCY",
+    "requirement": "Prevent failed or cancelled transactions from modifying confirmed financial balances.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-622",
+    "part": 4,
+    "step": 622,
+    "section": "FINANCIAL HISTORY AND REPORT CONSISTENCY",
+    "requirement": "Process related financial updates consistently and atomically wherever supported.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-623",
+    "part": 4,
+    "step": 623,
+    "section": "FINANCIAL HISTORY AND REPORT CONSISTENCY",
+    "requirement": "Preserve all applicable audit information.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P04-624",
+    "part": 4,
+    "step": 624,
+    "section": "FINANCIAL HISTORY AND REPORT CONSISTENCY",
+    "requirement": "Include every applicable financial calculation and validation in the cumulative Master Checklist.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  }
+]

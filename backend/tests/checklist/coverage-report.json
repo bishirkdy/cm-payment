@@ -1,0 +1,25 @@
+{
+  "rowCount": 75555,
+  "originalRows": 72095,
+  "additionalParts": {
+    "part01-requirements": 105,
+    "part02-requirements": 140,
+    "part03-requirements": 180,
+    "part04-requirements": 199,
+    "part05-requirements": 240,
+    "part06-requirements": 194,
+    "part07-requirements": 229,
+    "part08-requirements": 267,
+    "part09-requirements": 213,
+    "part10-requirements": 270,
+    "part11-requirements": 280,
+    "part12-requirements": 209,
+    "part13-requirements": 214,
+    "part14-requirements": 220,
+    "part15-requirements": 500
+  },
+  "migrationStatuses": {
+    "NOT_RUN": 75555
+  },
+  "executed": 0
+}

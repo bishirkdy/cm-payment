@@ -1,0 +1,2162 @@
+[
+  {
+    "id": "CM-P05-625",
+    "part": 5,
+    "step": 625,
+    "section": "DEPARTMENT APPLICABILITY",
+    "requirement": "Apply the following common Boxes permissions to Field Executive.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-626",
+    "part": 5,
+    "step": 626,
+    "section": "DEPARTMENT APPLICABILITY",
+    "requirement": "Apply the same Boxes permissions to PRO.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-627",
+    "part": 5,
+    "step": 627,
+    "section": "DEPARTMENT APPLICABILITY",
+    "requirement": "Apply the same Boxes permissions to Office.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-628",
+    "part": 5,
+    "step": 628,
+    "section": "DEPARTMENT APPLICABILITY",
+    "requirement": "Apply the same Boxes permissions to Management.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-629",
+    "part": 5,
+    "step": 629,
+    "section": "DEPARTMENT APPLICABILITY",
+    "requirement": "Apply the same Boxes permissions to Other Departments.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-630",
+    "part": 5,
+    "step": 630,
+    "section": "DEPARTMENT APPLICABILITY",
+    "requirement": "Exclude Cashier from Boxes applicability and operational access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-631",
+    "part": 5,
+    "step": 631,
+    "section": "DEPARTMENT APPLICABILITY",
+    "requirement": "Preserve Management's additional complete Software View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-632",
+    "part": 5,
+    "step": 632,
+    "section": "DEPARTMENT APPLICABILITY",
+    "requirement": "Do not expand Management's operational permissions merely because additional records are visible.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-633",
+    "part": 5,
+    "step": 633,
+    "section": "DEPARTMENT APPLICABILITY",
+    "requirement": "Preserve authorized Admin control over administrative Boxes operations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-634",
+    "part": 5,
+    "step": 634,
+    "section": "DEPARTMENT APPLICABILITY",
+    "requirement": "Maintain Boxes rules independently of Physical Book rules.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-635",
+    "part": 5,
+    "step": 635,
+    "section": "PROFILE BOXES ACCESS",
+    "requirement": "Provide the Boxes section within applicable Profiles.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-636",
+    "part": 5,
+    "step": 636,
+    "section": "PROFILE BOXES ACCESS",
+    "requirement": "Provide access to Order.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-637",
+    "part": 5,
+    "step": 637,
+    "section": "PROFILE BOXES ACCESS",
+    "requirement": "Provide access to Customer Box Issue.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-638",
+    "part": 5,
+    "step": 638,
+    "section": "PROFILE BOXES ACCESS",
+    "requirement": "Provide access to Customer Box Return.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-639",
+    "part": 5,
+    "step": 639,
+    "section": "PROFILE BOXES ACCESS",
+    "requirement": "Provide access to Add Collection.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-640",
+    "part": 5,
+    "step": 640,
+    "section": "PROFILE BOXES ACCESS",
+    "requirement": "Provide access to Issued Boxes.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-641",
+    "part": 5,
+    "step": 641,
+    "section": "PROFILE BOXES ACCESS",
+    "requirement": "Provide access to Box History.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-642",
+    "part": 5,
+    "step": 642,
+    "section": "PROFILE BOXES ACCESS",
+    "requirement": "Provide access to Customers.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-643",
+    "part": 5,
+    "step": 643,
+    "section": "PROFILE BOXES ACCESS",
+    "requirement": "Provide access to Collection Tracking.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-644",
+    "part": 5,
+    "step": 644,
+    "section": "PROFILE BOXES ACCESS",
+    "requirement": "Provide access to Collected by Others.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-645",
+    "part": 5,
+    "step": 645,
+    "section": "PROFILE BOXES ACCESS",
+    "requirement": "Preserve existing applicable Boxes subheadings.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-646",
+    "part": 5,
+    "step": 646,
+    "section": "PROFILE BOXES ACCESS",
+    "requirement": "Allow authorized operational functions within the Boxes section.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-647",
+    "part": 5,
+    "step": 647,
+    "section": "PROFILE BOXES ACCESS",
+    "requirement": "Restrict other functions to their configured View permissions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-648",
+    "part": 5,
+    "step": 648,
+    "section": "ADMINISTRATIVE BOX ISSUE AND RETURN",
+    "requirement": "Allow authorized Admin users to issue Boxes to applicable Profiles.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-649",
+    "part": 5,
+    "step": 649,
+    "section": "ADMINISTRATIVE BOX ISSUE AND RETURN",
+    "requirement": "Record the receiving Profile.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-650",
+    "part": 5,
+    "step": 650,
+    "section": "ADMINISTRATIVE BOX ISSUE AND RETURN",
+    "requirement": "Record the issued Box identity.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-651",
+    "part": 5,
+    "step": 651,
+    "section": "ADMINISTRATIVE BOX ISSUE AND RETURN",
+    "requirement": "Record the Issue Date.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-652",
+    "part": 5,
+    "step": 652,
+    "section": "ADMINISTRATIVE BOX ISSUE AND RETURN",
+    "requirement": "Update the receiving Profile's Box stock.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-653",
+    "part": 5,
+    "step": 653,
+    "section": "ADMINISTRATIVE BOX ISSUE AND RETURN",
+    "requirement": "Update the administrative Box stock.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-654",
+    "part": 5,
+    "step": 654,
+    "section": "ADMINISTRATIVE BOX ISSUE AND RETURN",
+    "requirement": "Preserve the Box Issue history.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-655",
+    "part": 5,
+    "step": 655,
+    "section": "ADMINISTRATIVE BOX ISSUE AND RETURN",
+    "requirement": "Allow authorized Admin users to receive Boxes returned by Profiles.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-656",
+    "part": 5,
+    "step": 656,
+    "section": "ADMINISTRATIVE BOX ISSUE AND RETURN",
+    "requirement": "Record the returning Profile.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-657",
+    "part": 5,
+    "step": 657,
+    "section": "ADMINISTRATIVE BOX ISSUE AND RETURN",
+    "requirement": "Record the returned Box identity.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-658",
+    "part": 5,
+    "step": 658,
+    "section": "ADMINISTRATIVE BOX ISSUE AND RETURN",
+    "requirement": "Record the Return Date.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-659",
+    "part": 5,
+    "step": 659,
+    "section": "ADMINISTRATIVE BOX ISSUE AND RETURN",
+    "requirement": "Update the applicable Profile stock.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-660",
+    "part": 5,
+    "step": 660,
+    "section": "ADMINISTRATIVE BOX ISSUE AND RETURN",
+    "requirement": "Update the administrative stock.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-661",
+    "part": 5,
+    "step": 661,
+    "section": "ADMINISTRATIVE BOX ISSUE AND RETURN",
+    "requirement": "Preserve the administrative Box Return history.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-662",
+    "part": 5,
+    "step": 662,
+    "section": "ADMINISTRATIVE BOX ISSUE AND RETURN",
+    "requirement": "Prevent unauthorized administrative Box Issue.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-663",
+    "part": 5,
+    "step": 663,
+    "section": "ADMINISTRATIVE BOX ISSUE AND RETURN",
+    "requirement": "Prevent unauthorized administrative Box Return.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-664",
+    "part": 5,
+    "step": 664,
+    "section": "ADMINISTRATIVE BOX ISSUE AND RETURN",
+    "requirement": "Prevent duplicate administrative Box transactions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-665",
+    "part": 5,
+    "step": 665,
+    "section": "CUSTOMER BOX ISSUE",
+    "requirement": "Allow applicable Users to issue Boxes to Customers.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-666",
+    "part": 5,
+    "step": 666,
+    "section": "CUSTOMER BOX ISSUE",
+    "requirement": "Allow Customer Box Issue from the User's authorized available stock.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-667",
+    "part": 5,
+    "step": 667,
+    "section": "CUSTOMER BOX ISSUE",
+    "requirement": "Validate the selected Box identity.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-668",
+    "part": 5,
+    "step": 668,
+    "section": "CUSTOMER BOX ISSUE",
+    "requirement": "Validate the current Box holder.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-669",
+    "part": 5,
+    "step": 669,
+    "section": "CUSTOMER BOX ISSUE",
+    "requirement": "Validate the available stock.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-670",
+    "part": 5,
+    "step": 670,
+    "section": "CUSTOMER BOX ISSUE",
+    "requirement": "Validate the selected Customer.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-671",
+    "part": 5,
+    "step": 671,
+    "section": "CUSTOMER BOX ISSUE",
+    "requirement": "Prevent issuing unavailable Boxes.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-672",
+    "part": 5,
+    "step": 672,
+    "section": "CUSTOMER BOX ISSUE",
+    "requirement": "Prevent issuing a Box already assigned to another Customer.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-673",
+    "part": 5,
+    "step": 673,
+    "section": "CUSTOMER BOX ISSUE",
+    "requirement": "Prevent duplicate Box Issue transactions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-674",
+    "part": 5,
+    "step": 674,
+    "section": "CUSTOMER BOX ISSUE",
+    "requirement": "Record the actual issuing Profile.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-675",
+    "part": 5,
+    "step": 675,
+    "section": "CUSTOMER BOX ISSUE",
+    "requirement": "Record the actual User performing the operation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-676",
+    "part": 5,
+    "step": 676,
+    "section": "CUSTOMER BOX ISSUE",
+    "requirement": "Record the active operational Department.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-677",
+    "part": 5,
+    "step": 677,
+    "section": "CUSTOMER BOX ISSUE",
+    "requirement": "Record the receiving Customer.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-678",
+    "part": 5,
+    "step": 678,
+    "section": "CUSTOMER BOX ISSUE",
+    "requirement": "Record the Issue Date and time.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-679",
+    "part": 5,
+    "step": 679,
+    "section": "CUSTOMER BOX ISSUE",
+    "requirement": "Update the Customer's assigned Boxes.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-680",
+    "part": 5,
+    "step": 680,
+    "section": "CUSTOMER BOX ISSUE",
+    "requirement": "Update the issuing Profile's available stock.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-681",
+    "part": 5,
+    "step": 681,
+    "section": "CUSTOMER BOX ISSUE",
+    "requirement": "Update the Box's current holder and Location.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-682",
+    "part": 5,
+    "step": 682,
+    "section": "CUSTOMER BOX ISSUE",
+    "requirement": "Preserve the complete Issue history.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-683",
+    "part": 5,
+    "step": 683,
+    "section": "CUSTOMER BOX RETURN",
+    "requirement": "Allow authorized Users to receive Boxes returned by Customers.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-684",
+    "part": 5,
+    "step": 684,
+    "section": "CUSTOMER BOX RETURN",
+    "requirement": "Identify the actual Customer holding the Box.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-685",
+    "part": 5,
+    "step": 685,
+    "section": "CUSTOMER BOX RETURN",
+    "requirement": "Identify the actual Box being returned.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-686",
+    "part": 5,
+    "step": 686,
+    "section": "CUSTOMER BOX RETURN",
+    "requirement": "Validate the current Box assignment.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-687",
+    "part": 5,
+    "step": 687,
+    "section": "CUSTOMER BOX RETURN",
+    "requirement": "Record the actual receiving Profile.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-688",
+    "part": 5,
+    "step": 688,
+    "section": "CUSTOMER BOX RETURN",
+    "requirement": "Record the actual User performing the Return.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-689",
+    "part": 5,
+    "step": 689,
+    "section": "CUSTOMER BOX RETURN",
+    "requirement": "Record the active operational Department.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-690",
+    "part": 5,
+    "step": 690,
+    "section": "CUSTOMER BOX RETURN",
+    "requirement": "Record the Return Date and time.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-691",
+    "part": 5,
+    "step": 691,
+    "section": "CUSTOMER BOX RETURN",
+    "requirement": "Remove the returned Box from the Customer's current assigned Boxes.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-692",
+    "part": 5,
+    "step": 692,
+    "section": "CUSTOMER BOX RETURN",
+    "requirement": "Update the receiving Profile's available stock.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-693",
+    "part": 5,
+    "step": 693,
+    "section": "CUSTOMER BOX RETURN",
+    "requirement": "Update the Box's current holder.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-694",
+    "part": 5,
+    "step": 694,
+    "section": "CUSTOMER BOX RETURN",
+    "requirement": "Update the Box's current Location.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-695",
+    "part": 5,
+    "step": 695,
+    "section": "CUSTOMER BOX RETURN",
+    "requirement": "Preserve the original Issue record.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-696",
+    "part": 5,
+    "step": 696,
+    "section": "CUSTOMER BOX RETURN",
+    "requirement": "Preserve the complete Return history.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-697",
+    "part": 5,
+    "step": 697,
+    "section": "CUSTOMER BOX RETURN",
+    "requirement": "Prevent duplicate Return transactions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-698",
+    "part": 5,
+    "step": 698,
+    "section": "CUSTOMER BOX RETURN",
+    "requirement": "Prevent returning a Box against an incorrect Customer assignment.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-699",
+    "part": 5,
+    "step": 699,
+    "section": "BOX ORDER OPERATIONS",
+    "requirement": "Provide the existing authorized Box Order functionality.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-700",
+    "part": 5,
+    "step": 700,
+    "section": "BOX ORDER OPERATIONS",
+    "requirement": "Allow applicable Users to create valid Box Orders.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-701",
+    "part": 5,
+    "step": 701,
+    "section": "BOX ORDER OPERATIONS",
+    "requirement": "Preserve the existing Order workflow.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-702",
+    "part": 5,
+    "step": 702,
+    "section": "BOX ORDER OPERATIONS",
+    "requirement": "Preserve applicable Order status information.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-703",
+    "part": 5,
+    "step": 703,
+    "section": "BOX ORDER OPERATIONS",
+    "requirement": "Preserve existing Order-related stock validations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-704",
+    "part": 5,
+    "step": 704,
+    "section": "BOX ORDER OPERATIONS",
+    "requirement": "Preserve authorized Order modification functionality.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-705",
+    "part": 5,
+    "step": 705,
+    "section": "BOX ORDER OPERATIONS",
+    "requirement": "Preserve Order creation and modification history.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-706",
+    "part": 5,
+    "step": 706,
+    "section": "BOX ORDER OPERATIONS",
+    "requirement": "Prevent duplicate Order processing.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-707",
+    "part": 5,
+    "step": 707,
+    "section": "BOX ORDER OPERATIONS",
+    "requirement": "Do not create confirmed stock movements from incomplete Orders unless required by the existing valid workflow.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-708",
+    "part": 5,
+    "step": 708,
+    "section": "CUSTOMER RECORDS AND OWNERSHIP",
+    "requirement": "Maintain a unique Customer ID.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-709",
+    "part": 5,
+    "step": 709,
+    "section": "CUSTOMER RECORDS AND OWNERSHIP",
+    "requirement": "Preserve the original Customer creator.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-710",
+    "part": 5,
+    "step": 710,
+    "section": "CUSTOMER RECORDS AND OWNERSHIP",
+    "requirement": "Preserve the original Customer owner.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-711",
+    "part": 5,
+    "step": 711,
+    "section": "CUSTOMER RECORDS AND OWNERSHIP",
+    "requirement": "Maintain Customer ownership independently of subsequent transaction operators.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-712",
+    "part": 5,
+    "step": 712,
+    "section": "CUSTOMER RECORDS AND OWNERSHIP",
+    "requirement": "Display Customers created by the applicable Profile within its own Customers list.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-713",
+    "part": 5,
+    "step": 713,
+    "section": "CUSTOMER RECORDS AND OWNERSHIP",
+    "requirement": "Preserve Management's separately authorized additional Customer View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-714",
+    "part": 5,
+    "step": 714,
+    "section": "CUSTOMER RECORDS AND OWNERSHIP",
+    "requirement": "Do not transfer Customer ownership automatically when another Profile performs an operation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-715",
+    "part": 5,
+    "step": 715,
+    "section": "CUSTOMER RECORDS AND OWNERSHIP",
+    "requirement": "Do not transfer Customer ownership automatically when another Profile receives a Box Return.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-716",
+    "part": 5,
+    "step": 716,
+    "section": "CUSTOMER RECORDS AND OWNERSHIP",
+    "requirement": "Do not transfer Customer ownership automatically when another Profile collects money.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-717",
+    "part": 5,
+    "step": 717,
+    "section": "CUSTOMER RECORDS AND OWNERSHIP",
+    "requirement": "Do not create duplicate Customer records for cross-profile operations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-718",
+    "part": 5,
+    "step": 718,
+    "section": "CUSTOMER RECORDS AND OWNERSHIP",
+    "requirement": "Reuse the existing Customer record when a matching Customer is selected.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-719",
+    "part": 5,
+    "step": 719,
+    "section": "CUSTOMER RECORDS AND OWNERSHIP",
+    "requirement": "Preserve Customer history after ownership-related or Department changes.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-720",
+    "part": 5,
+    "step": 720,
+    "section": "CUSTOMER SEARCH AND FILTERS",
+    "requirement": "Provide Customer search functionality.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-721",
+    "part": 5,
+    "step": 721,
+    "section": "CUSTOMER SEARCH AND FILTERS",
+    "requirement": "Support search by Customer Name.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-722",
+    "part": 5,
+    "step": 722,
+    "section": "CUSTOMER SEARCH AND FILTERS",
+    "requirement": "Support search by Mobile Number.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-723",
+    "part": 5,
+    "step": 723,
+    "section": "CUSTOMER SEARCH AND FILTERS",
+    "requirement": "Support search by Box Number.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-724",
+    "part": 5,
+    "step": 724,
+    "section": "CUSTOMER SEARCH AND FILTERS",
+    "requirement": "Support search by Address.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-725",
+    "part": 5,
+    "step": 725,
+    "section": "CUSTOMER SEARCH AND FILTERS",
+    "requirement": "Display matching Customer suggestions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-726",
+    "part": 5,
+    "step": 726,
+    "section": "CUSTOMER SEARCH AND FILTERS",
+    "requirement": "Allow selection of the correct existing Customer.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-727",
+    "part": 5,
+    "step": 727,
+    "section": "CUSTOMER SEARCH AND FILTERS",
+    "requirement": "Preserve applicable Customer filters.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-728",
+    "part": 5,
+    "step": 728,
+    "section": "CUSTOMER SEARCH AND FILTERS",
+    "requirement": "Provide the applicable All option.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-729",
+    "part": 5,
+    "step": 729,
+    "section": "CUSTOMER SEARCH AND FILTERS",
+    "requirement": "Display Customer Box Count.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-730",
+    "part": 5,
+    "step": 730,
+    "section": "CUSTOMER SEARCH AND FILTERS",
+    "requirement": "Display Customer Box Account.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-731",
+    "part": 5,
+    "step": 731,
+    "section": "CUSTOMER SEARCH AND FILTERS",
+    "requirement": "Display Customer Full Address.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-732",
+    "part": 5,
+    "step": 732,
+    "section": "CUSTOMER SEARCH AND FILTERS",
+    "requirement": "Preserve existing applicable Customer details.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-733",
+    "part": 5,
+    "step": 733,
+    "section": "CUSTOMER SEARCH AND FILTERS",
+    "requirement": "Use authorized data scopes when displaying Customer lists.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-734",
+    "part": 5,
+    "step": 734,
+    "section": "CUSTOMER SEARCH AND FILTERS",
+    "requirement": "Allow broader Customer search where explicitly required for cross-profile operations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-735",
+    "part": 5,
+    "step": 735,
+    "section": "CUSTOMER SEARCH AND FILTERS",
+    "requirement": "Do not grant unrestricted access to unrelated private Profile information through Customer search.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-736",
+    "part": 5,
+    "step": 736,
+    "section": "CROSS-PROFILE CUSTOMER OPERATIONS",
+    "requirement": "Allow authorized Users to search Customers belonging to other Profiles.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-737",
+    "part": 5,
+    "step": 737,
+    "section": "CROSS-PROFILE CUSTOMER OPERATIONS",
+    "requirement": "Allow authorized Customer Box Issue to Customers created by another Profile.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-738",
+    "part": 5,
+    "step": 738,
+    "section": "CROSS-PROFILE CUSTOMER OPERATIONS",
+    "requirement": "Allow authorized Customer Box Return from Customers created by another Profile.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-739",
+    "part": 5,
+    "step": 739,
+    "section": "CROSS-PROFILE CUSTOMER OPERATIONS",
+    "requirement": "Allow authorized Collection from Customers created by another Profile.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-740",
+    "part": 5,
+    "step": 740,
+    "section": "CROSS-PROFILE CUSTOMER OPERATIONS",
+    "requirement": "Preserve the original Customer ID.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-741",
+    "part": 5,
+    "step": 741,
+    "section": "CROSS-PROFILE CUSTOMER OPERATIONS",
+    "requirement": "Preserve the original Customer owner.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-742",
+    "part": 5,
+    "step": 742,
+    "section": "CROSS-PROFILE CUSTOMER OPERATIONS",
+    "requirement": "Preserve the original Customer creator.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-743",
+    "part": 5,
+    "step": 743,
+    "section": "CROSS-PROFILE CUSTOMER OPERATIONS",
+    "requirement": "Record the actual Profile performing each operation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-744",
+    "part": 5,
+    "step": 744,
+    "section": "CROSS-PROFILE CUSTOMER OPERATIONS",
+    "requirement": "Record the actual User performing each operation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-745",
+    "part": 5,
+    "step": 745,
+    "section": "CROSS-PROFILE CUSTOMER OPERATIONS",
+    "requirement": "Record the active operational Department.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-746",
+    "part": 5,
+    "step": 746,
+    "section": "CROSS-PROFILE CUSTOMER OPERATIONS",
+    "requirement": "Record the transaction date and time.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-747",
+    "part": 5,
+    "step": 747,
+    "section": "CROSS-PROFILE CUSTOMER OPERATIONS",
+    "requirement": "Preserve the distinction between Customer ownership and transaction responsibility.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-748",
+    "part": 5,
+    "step": 748,
+    "section": "CROSS-PROFILE CUSTOMER OPERATIONS",
+    "requirement": "Do not create a second Customer record merely because another Profile performs an operation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-749",
+    "part": 5,
+    "step": 749,
+    "section": "CROSS-PROFILE CUSTOMER OPERATIONS",
+    "requirement": "Do not provide general access to another Profile's protected information.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-750",
+    "part": 5,
+    "step": 750,
+    "section": "CROSS-PROFILE CUSTOMER OPERATIONS",
+    "requirement": "Apply the same applicable cross-profile operation rules to Field Executive, PRO, Office, Management and Other Departments.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-751",
+    "part": 5,
+    "step": 751,
+    "section": "INTER-PROFILE BOX RETURN AND REISSUE",
+    "requirement": "Allow a Customer to return a Box to an authorized Profile other than the original issuing Profile.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-752",
+    "part": 5,
+    "step": 752,
+    "section": "INTER-PROFILE BOX RETURN AND REISSUE",
+    "requirement": "Increase the stock of the Profile that actually receives the returned Box.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-753",
+    "part": 5,
+    "step": 753,
+    "section": "INTER-PROFILE BOX RETURN AND REISSUE",
+    "requirement": "Do not incorrectly increase the stock of the original issuing Profile.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-754",
+    "part": 5,
+    "step": 754,
+    "section": "INTER-PROFILE BOX RETURN AND REISSUE",
+    "requirement": "Update the Box's current holder to the actual receiving Profile.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-755",
+    "part": 5,
+    "step": 755,
+    "section": "INTER-PROFILE BOX RETURN AND REISSUE",
+    "requirement": "Update the Box's current Location.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-756",
+    "part": 5,
+    "step": 756,
+    "section": "INTER-PROFILE BOX RETURN AND REISSUE",
+    "requirement": "Preserve the original issuing Profile in historical records.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-757",
+    "part": 5,
+    "step": 757,
+    "section": "INTER-PROFILE BOX RETURN AND REISSUE",
+    "requirement": "Preserve the actual receiving Profile in the Return record.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-758",
+    "part": 5,
+    "step": 758,
+    "section": "INTER-PROFILE BOX RETURN AND REISSUE",
+    "requirement": "Allow the receiving Profile to reissue the returned Box from its available stock.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-759",
+    "part": 5,
+    "step": 759,
+    "section": "INTER-PROFILE BOX RETURN AND REISSUE",
+    "requirement": "Validate the Box's current ownership or custody before reissue.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-760",
+    "part": 5,
+    "step": 760,
+    "section": "INTER-PROFILE BOX RETURN AND REISSUE",
+    "requirement": "Preserve the complete sequence of Issue, Return and Reissue records.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-761",
+    "part": 5,
+    "step": 761,
+    "section": "INTER-PROFILE BOX RETURN AND REISSUE",
+    "requirement": "Prevent the same Box from appearing in multiple Profiles' available stock simultaneously.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-762",
+    "part": 5,
+    "step": 762,
+    "section": "INTER-PROFILE BOX RETURN AND REISSUE",
+    "requirement": "Update Customer status according to the existing valid Customer activation rules.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-763",
+    "part": 5,
+    "step": 763,
+    "section": "INTER-PROFILE BOX RETURN AND REISSUE",
+    "requirement": "Mark the Customer Non-active when no Box remains assigned, where required by the existing workflow.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-764",
+    "part": 5,
+    "step": 764,
+    "section": "INTER-PROFILE BOX RETURN AND REISSUE",
+    "requirement": "Preserve all previous Customer transactions after the Customer becomes Non-active.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-765",
+    "part": 5,
+    "step": 765,
+    "section": "ADD COLLECTION",
+    "requirement": "Provide Add Collection within the applicable Boxes workflow.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-766",
+    "part": 5,
+    "step": 766,
+    "section": "ADD COLLECTION",
+    "requirement": "Preserve the existing Add Box option.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-767",
+    "part": 5,
+    "step": 767,
+    "section": "ADD COLLECTION",
+    "requirement": "Preserve Customer search within Add Collection.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-768",
+    "part": 5,
+    "step": 768,
+    "section": "ADD COLLECTION",
+    "requirement": "Allow searching Customers across authorized Profiles.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-769",
+    "part": 5,
+    "step": 769,
+    "section": "ADD COLLECTION",
+    "requirement": "Display matching Customer details.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-770",
+    "part": 5,
+    "step": 770,
+    "section": "ADD COLLECTION",
+    "requirement": "Display the selected Customer's assigned Boxes.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-771",
+    "part": 5,
+    "step": 771,
+    "section": "ADD COLLECTION",
+    "requirement": "Display the applicable Box Count.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-772",
+    "part": 5,
+    "step": 772,
+    "section": "ADD COLLECTION",
+    "requirement": "Display the Customer's Full Address.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-773",
+    "part": 5,
+    "step": 773,
+    "section": "ADD COLLECTION",
+    "requirement": "Allow authorized Collection amount entry.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-774",
+    "part": 5,
+    "step": 774,
+    "section": "ADD COLLECTION",
+    "requirement": "Validate the selected Customer.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-775",
+    "part": 5,
+    "step": 775,
+    "section": "ADD COLLECTION",
+    "requirement": "Validate the applicable Collection information.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-776",
+    "part": 5,
+    "step": 776,
+    "section": "ADD COLLECTION",
+    "requirement": "Record the actual Collection amount.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-777",
+    "part": 5,
+    "step": 777,
+    "section": "ADD COLLECTION",
+    "requirement": "Record the actual collecting Profile.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-778",
+    "part": 5,
+    "step": 778,
+    "section": "ADD COLLECTION",
+    "requirement": "Record the actual User.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-779",
+    "part": 5,
+    "step": 779,
+    "section": "ADD COLLECTION",
+    "requirement": "Record the active operational Department.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-780",
+    "part": 5,
+    "step": 780,
+    "section": "ADD COLLECTION",
+    "requirement": "Record the Collection date and time.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-781",
+    "part": 5,
+    "step": 781,
+    "section": "ADD COLLECTION",
+    "requirement": "Preserve the original Customer owner.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-782",
+    "part": 5,
+    "step": 782,
+    "section": "ADD COLLECTION",
+    "requirement": "Update the applicable Customer Collection history.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-783",
+    "part": 5,
+    "step": 783,
+    "section": "ADD COLLECTION",
+    "requirement": "Update all related authorized financial records.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-784",
+    "part": 5,
+    "step": 784,
+    "section": "ADD COLLECTION",
+    "requirement": "Prevent duplicate Collection entries.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-785",
+    "part": 5,
+    "step": 785,
+    "section": "ADD COLLECTION",
+    "requirement": "Prevent unauthorized Collection editing or deletion.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-786",
+    "part": 5,
+    "step": 786,
+    "section": "COLLECTED BY OTHERS",
+    "requirement": "Identify Collection transactions performed by a Profile other than the Customer's original owner.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-787",
+    "part": 5,
+    "step": 787,
+    "section": "COLLECTED BY OTHERS",
+    "requirement": "Record these transactions as Collected by Others.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-788",
+    "part": 5,
+    "step": 788,
+    "section": "COLLECTED BY OTHERS",
+    "requirement": "Display Collected by Others information within the applicable Customer record.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-789",
+    "part": 5,
+    "step": 789,
+    "section": "COLLECTED BY OTHERS",
+    "requirement": "Display the actual collecting Profile.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-790",
+    "part": 5,
+    "step": 790,
+    "section": "COLLECTED BY OTHERS",
+    "requirement": "Display the original Customer owner.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-791",
+    "part": 5,
+    "step": 791,
+    "section": "COLLECTED BY OTHERS",
+    "requirement": "Display the Customer Name.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-792",
+    "part": 5,
+    "step": 792,
+    "section": "COLLECTED BY OTHERS",
+    "requirement": "Display the Collection amount.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-793",
+    "part": 5,
+    "step": 793,
+    "section": "COLLECTED BY OTHERS",
+    "requirement": "Display the Collection date.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-794",
+    "part": 5,
+    "step": 794,
+    "section": "COLLECTED BY OTHERS",
+    "requirement": "Display the Collection time.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-795",
+    "part": 5,
+    "step": 795,
+    "section": "COLLECTED BY OTHERS",
+    "requirement": "Preserve the dedicated Collected by Others list.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-796",
+    "part": 5,
+    "step": 796,
+    "section": "COLLECTED BY OTHERS",
+    "requirement": "Preserve the applicable Inventory → Boxes → Collected by Others section.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-797",
+    "part": 5,
+    "step": 797,
+    "section": "COLLECTED BY OTHERS",
+    "requirement": "Display authorized Collected by Others records within the applicable Profile.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-798",
+    "part": 5,
+    "step": 798,
+    "section": "COLLECTED BY OTHERS",
+    "requirement": "Maintain consistent information across Customer, Profile and Inventory views.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-799",
+    "part": 5,
+    "step": 799,
+    "section": "COLLECTED BY OTHERS",
+    "requirement": "Do not create duplicate financial entries when displaying the same Collection in multiple sections.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-800",
+    "part": 5,
+    "step": 800,
+    "section": "COLLECTED BY OTHERS",
+    "requirement": "Provide applicable Print functionality.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-801",
+    "part": 5,
+    "step": 801,
+    "section": "COLLECTED BY OTHERS",
+    "requirement": "Provide applicable Download functionality.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-802",
+    "part": 5,
+    "step": 802,
+    "section": "COLLECTED BY OTHERS",
+    "requirement": "Provide applicable Share functionality.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-803",
+    "part": 5,
+    "step": 803,
+    "section": "COLLECTION TRACKING",
+    "requirement": "Provide Collection Tracking View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-804",
+    "part": 5,
+    "step": 804,
+    "section": "COLLECTION TRACKING",
+    "requirement": "Display the applicable Customer Collection history.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-805",
+    "part": 5,
+    "step": 805,
+    "section": "COLLECTION TRACKING",
+    "requirement": "Display the actual collecting Profile.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-806",
+    "part": 5,
+    "step": 806,
+    "section": "COLLECTION TRACKING",
+    "requirement": "Display the applicable Collection amounts.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-807",
+    "part": 5,
+    "step": 807,
+    "section": "COLLECTION TRACKING",
+    "requirement": "Display the applicable Collection dates.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-808",
+    "part": 5,
+    "step": 808,
+    "section": "COLLECTION TRACKING",
+    "requirement": "Preserve existing Collection Tracking filters.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-809",
+    "part": 5,
+    "step": 809,
+    "section": "COLLECTION TRACKING",
+    "requirement": "Preserve applicable authorized Profile-based filtering.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-810",
+    "part": 5,
+    "step": 810,
+    "section": "COLLECTION TRACKING",
+    "requirement": "Provide Print functionality.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-811",
+    "part": 5,
+    "step": 811,
+    "section": "COLLECTION TRACKING",
+    "requirement": "Provide Download functionality.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-812",
+    "part": 5,
+    "step": 812,
+    "section": "COLLECTION TRACKING",
+    "requirement": "Provide Share functionality.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-813",
+    "part": 5,
+    "step": 813,
+    "section": "COLLECTION TRACKING",
+    "requirement": "Do not grant unauthorized editing through Collection Tracking.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-814",
+    "part": 5,
+    "step": 814,
+    "section": "ISSUED BOXES AND HISTORY",
+    "requirement": "Provide Issued Boxes View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-815",
+    "part": 5,
+    "step": 815,
+    "section": "ISSUED BOXES AND HISTORY",
+    "requirement": "Display the applicable issued Box records.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-816",
+    "part": 5,
+    "step": 816,
+    "section": "ISSUED BOXES AND HISTORY",
+    "requirement": "Display the current Box status.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-817",
+    "part": 5,
+    "step": 817,
+    "section": "ISSUED BOXES AND HISTORY",
+    "requirement": "Display the current Box holder.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-818",
+    "part": 5,
+    "step": 818,
+    "section": "ISSUED BOXES AND HISTORY",
+    "requirement": "Display applicable Box Number and Serial Number information.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-819",
+    "part": 5,
+    "step": 819,
+    "section": "ISSUED BOXES AND HISTORY",
+    "requirement": "Display applicable Customer information.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-820",
+    "part": 5,
+    "step": 820,
+    "section": "ISSUED BOXES AND HISTORY",
+    "requirement": "Preserve existing Issue Date information.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-821",
+    "part": 5,
+    "step": 821,
+    "section": "ISSUED BOXES AND HISTORY",
+    "requirement": "Provide Box History View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-822",
+    "part": 5,
+    "step": 822,
+    "section": "ISSUED BOXES AND HISTORY",
+    "requirement": "Preserve Issue, Return and Reissue history.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-823",
+    "part": 5,
+    "step": 823,
+    "section": "ISSUED BOXES AND HISTORY",
+    "requirement": "Preserve applicable Box Condition history.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-824",
+    "part": 5,
+    "step": 824,
+    "section": "ISSUED BOXES AND HISTORY",
+    "requirement": "Provide applicable Print functionality.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-825",
+    "part": 5,
+    "step": 825,
+    "section": "ISSUED BOXES AND HISTORY",
+    "requirement": "Provide applicable Download functionality.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-826",
+    "part": 5,
+    "step": 826,
+    "section": "ISSUED BOXES AND HISTORY",
+    "requirement": "Provide applicable Share functionality.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-827",
+    "part": 5,
+    "step": 827,
+    "section": "ISSUED BOXES AND HISTORY",
+    "requirement": "Prevent unauthorized administrative modifications through Issued Boxes.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-828",
+    "part": 5,
+    "step": 828,
+    "section": "ISSUED BOXES AND HISTORY",
+    "requirement": "Prevent unauthorized administrative modifications through Box History.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-829",
+    "part": 5,
+    "step": 829,
+    "section": "COMMON EXPORT REQUIREMENTS",
+    "requirement": "Preserve the standardized export toolbar.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-830",
+    "part": 5,
+    "step": 830,
+    "section": "COMMON EXPORT REQUIREMENTS",
+    "requirement": "Use the existing applicable Format, Download, Share and Print controls.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-831",
+    "part": 5,
+    "step": 831,
+    "section": "COMMON EXPORT REQUIREMENTS",
+    "requirement": "Preserve authorized export locations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-832",
+    "part": 5,
+    "step": 832,
+    "section": "COMMON EXPORT REQUIREMENTS",
+    "requirement": "Export only records the User is authorized to view.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-833",
+    "part": 5,
+    "step": 833,
+    "section": "COMMON EXPORT REQUIREMENTS",
+    "requirement": "Respect applicable search and filter selections.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-834",
+    "part": 5,
+    "step": 834,
+    "section": "COMMON EXPORT REQUIREMENTS",
+    "requirement": "Preserve the existing automatic PDF-only exceptions wherever applicable.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-835",
+    "part": 5,
+    "step": 835,
+    "section": "COMMON EXPORT REQUIREMENTS",
+    "requirement": "Do not introduce unnecessary duplicate export controls.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-836",
+    "part": 5,
+    "step": 836,
+    "section": "COMMON EXPORT REQUIREMENTS",
+    "requirement": "Preserve actual supported file-sharing behaviour.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-837",
+    "part": 5,
+    "step": 837,
+    "section": "COMMON EXPORT REQUIREMENTS",
+    "requirement": "Do not claim successful external sharing without actual confirmation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-838",
+    "part": 5,
+    "step": 838,
+    "section": "BOXES BUSINESS RULE INDEPENDENCE",
+    "requirement": "Do not apply Physical Book complete-return restrictions to Boxes.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-839",
+    "part": 5,
+    "step": 839,
+    "section": "BOXES BUSINESS RULE INDEPENDENCE",
+    "requirement": "Do not require all previously issued Boxes to be returned before a new eligible Box Issue.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-840",
+    "part": 5,
+    "step": 840,
+    "section": "BOXES BUSINESS RULE INDEPENDENCE",
+    "requirement": "Do not apply Physical Book Type-wise replacement restrictions to Boxes.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-841",
+    "part": 5,
+    "step": 841,
+    "section": "BOXES BUSINESS RULE INDEPENDENCE",
+    "requirement": "Do not apply Period One or Period Two Book deadlines automatically to Boxes.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-842",
+    "part": 5,
+    "step": 842,
+    "section": "BOXES BUSINESS RULE INDEPENDENCE",
+    "requirement": "Preserve existing valid Box-specific stock and Collection rules.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-843",
+    "part": 5,
+    "step": 843,
+    "section": "BOXES BUSINESS RULE INDEPENDENCE",
+    "requirement": "Maintain independent Book and Box inventory records.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-844",
+    "part": 5,
+    "step": 844,
+    "section": "BOXES BUSINESS RULE INDEPENDENCE",
+    "requirement": "Maintain independent Book and Box Issue eligibility.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-845",
+    "part": 5,
+    "step": 845,
+    "section": "BOXES BUSINESS RULE INDEPENDENCE",
+    "requirement": "Maintain independent Book and Box transaction histories.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-846",
+    "part": 5,
+    "step": 846,
+    "section": "DATA INTEGRITY AND PERMISSION ENFORCEMENT",
+    "requirement": "Maintain accurate Box stock for every applicable Profile.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-847",
+    "part": 5,
+    "step": 847,
+    "section": "DATA INTEGRITY AND PERMISSION ENFORCEMENT",
+    "requirement": "Maintain accurate administrative Box stock.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-848",
+    "part": 5,
+    "step": 848,
+    "section": "DATA INTEGRITY AND PERMISSION ENFORCEMENT",
+    "requirement": "Maintain accurate Customer Box assignments.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-849",
+    "part": 5,
+    "step": 849,
+    "section": "DATA INTEGRITY AND PERMISSION ENFORCEMENT",
+    "requirement": "Maintain accurate Box Location information.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-850",
+    "part": 5,
+    "step": 850,
+    "section": "DATA INTEGRITY AND PERMISSION ENFORCEMENT",
+    "requirement": "Maintain accurate Box Status information.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-851",
+    "part": 5,
+    "step": 851,
+    "section": "DATA INTEGRITY AND PERMISSION ENFORCEMENT",
+    "requirement": "Preserve existing Box Condition functionality.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-852",
+    "part": 5,
+    "step": 852,
+    "section": "DATA INTEGRITY AND PERMISSION ENFORCEMENT",
+    "requirement": "Preserve existing Lost and Lost Returned records.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-853",
+    "part": 5,
+    "step": 853,
+    "section": "DATA INTEGRITY AND PERMISSION ENFORCEMENT",
+    "requirement": "Preserve applicable Lost Return reasons.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-854",
+    "part": 5,
+    "step": 854,
+    "section": "DATA INTEGRITY AND PERMISSION ENFORCEMENT",
+    "requirement": "Prevent unauthorized Box transactions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-855",
+    "part": 5,
+    "step": 855,
+    "section": "DATA INTEGRITY AND PERMISSION ENFORCEMENT",
+    "requirement": "Prevent unauthorized Customer modifications.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-856",
+    "part": 5,
+    "step": 856,
+    "section": "DATA INTEGRITY AND PERMISSION ENFORCEMENT",
+    "requirement": "Prevent unauthorized Collection modifications.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-857",
+    "part": 5,
+    "step": 857,
+    "section": "DATA INTEGRITY AND PERMISSION ENFORCEMENT",
+    "requirement": "Prevent duplicate Customer records.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-858",
+    "part": 5,
+    "step": 858,
+    "section": "DATA INTEGRITY AND PERMISSION ENFORCEMENT",
+    "requirement": "Prevent duplicate Box stock movements.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-859",
+    "part": 5,
+    "step": 859,
+    "section": "DATA INTEGRITY AND PERMISSION ENFORCEMENT",
+    "requirement": "Prevent duplicate financial entries.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-860",
+    "part": 5,
+    "step": 860,
+    "section": "DATA INTEGRITY AND PERMISSION ENFORCEMENT",
+    "requirement": "Preserve original Customer ownership during synchronization.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-861",
+    "part": 5,
+    "step": 861,
+    "section": "DATA INTEGRITY AND PERMISSION ENFORCEMENT",
+    "requirement": "Preserve actual transaction operator attribution.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-862",
+    "part": 5,
+    "step": 862,
+    "section": "DATA INTEGRITY AND PERMISSION ENFORCEMENT",
+    "requirement": "Preserve all valid Box and Customer records during Backup and Restore.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-863",
+    "part": 5,
+    "step": 863,
+    "section": "DATA INTEGRITY AND PERMISSION ENFORCEMENT",
+    "requirement": "Apply these rules consistently across all authorized Departments.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P05-864",
+    "part": 5,
+    "step": 864,
+    "section": "DATA INTEGRITY AND PERMISSION ENFORCEMENT",
+    "requirement": "Include every applicable Boxes, Customer and Collection requirement in the cumulative Master Checklist.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  }
+]

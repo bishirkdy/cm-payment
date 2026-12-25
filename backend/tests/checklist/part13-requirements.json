@@ -1,0 +1,1928 @@
+[
+  {
+    "id": "CM-P13-2527",
+    "part": 13,
+    "step": 2527,
+    "section": "MULTI-DEPARTMENT USER ACCOUNT STRUCTURE",
+    "requirement": "Allow one User Account to have multiple Department assignments.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2528",
+    "part": 13,
+    "step": 2528,
+    "section": "MULTI-DEPARTMENT USER ACCOUNT STRUCTURE",
+    "requirement": "Allow authorized Admin users to assign one Department to a User.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2529",
+    "part": 13,
+    "step": 2529,
+    "section": "MULTI-DEPARTMENT USER ACCOUNT STRUCTURE",
+    "requirement": "Allow authorized Admin users to assign multiple Departments to a User.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2530",
+    "part": 13,
+    "step": 2530,
+    "section": "MULTI-DEPARTMENT USER ACCOUNT STRUCTURE",
+    "requirement": "Support all existing authorized Departments.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2531",
+    "part": 13,
+    "step": 2531,
+    "section": "MULTI-DEPARTMENT USER ACCOUNT STRUCTURE",
+    "requirement": "Support future authorized Departments.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2532",
+    "part": 13,
+    "step": 2532,
+    "section": "MULTI-DEPARTMENT USER ACCOUNT STRUCTURE",
+    "requirement": "Allow applicable combinations of Field Executive, PRO, Office, Management, Cashier and Other Departments.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2533",
+    "part": 13,
+    "step": 2533,
+    "section": "MULTI-DEPARTMENT USER ACCOUNT STRUCTURE",
+    "requirement": "Maintain one unique User Account identity.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2534",
+    "part": 13,
+    "step": 2534,
+    "section": "MULTI-DEPARTMENT USER ACCOUNT STRUCTURE",
+    "requirement": "Maintain one login identity for the same User.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2535",
+    "part": 13,
+    "step": 2535,
+    "section": "MULTI-DEPARTMENT USER ACCOUNT STRUCTURE",
+    "requirement": "Preserve the associated Profile identity.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2536",
+    "part": 13,
+    "step": 2536,
+    "section": "MULTI-DEPARTMENT USER ACCOUNT STRUCTURE",
+    "requirement": "Do not create separate User Accounts merely because multiple Departments are assigned.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2537",
+    "part": 13,
+    "step": 2537,
+    "section": "MULTI-DEPARTMENT USER ACCOUNT STRUCTURE",
+    "requirement": "Do not create duplicate People records.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2538",
+    "part": 13,
+    "step": 2538,
+    "section": "MULTI-DEPARTMENT USER ACCOUNT STRUCTURE",
+    "requirement": "Do not create duplicate Profile records.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2539",
+    "part": 13,
+    "step": 2539,
+    "section": "MULTI-DEPARTMENT USER ACCOUNT STRUCTURE",
+    "requirement": "Maintain independent User-to-Department assignment relationships.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2540",
+    "part": 13,
+    "step": 2540,
+    "section": "MULTI-DEPARTMENT USER ACCOUNT STRUCTURE",
+    "requirement": "Identify each assigned Department using its stable Department ID.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2541",
+    "part": 13,
+    "step": 2541,
+    "section": "MULTI-DEPARTMENT USER ACCOUNT STRUCTURE",
+    "requirement": "Preserve Department assignments when a Department is renamed.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2542",
+    "part": 13,
+    "step": 2542,
+    "section": "MULTI-DEPARTMENT USER ACCOUNT STRUCTURE",
+    "requirement": "Preserve User assignments when the User's display name changes.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2543",
+    "part": 13,
+    "step": 2543,
+    "section": "MULTI-DEPARTMENT USER ACCOUNT STRUCTURE",
+    "requirement": "Preserve historical Department assignment records.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2544",
+    "part": 13,
+    "step": 2544,
+    "section": "MULTI-DEPARTMENT USER ACCOUNT STRUCTURE",
+    "requirement": "Distinguish User Department assignments from historical transaction Department information.\nADMINISTRATION — USERS",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2545",
+    "part": 13,
+    "step": 2545,
+    "section": "MULTI-DEPARTMENT USER ACCOUNT STRUCTURE",
+    "requirement": "Update Administration → Users to support multiple Department assignments.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2546",
+    "part": 13,
+    "step": 2546,
+    "section": "MULTI-DEPARTMENT USER ACCOUNT STRUCTURE",
+    "requirement": "Replace any applicable single-Department assignment restriction with authorized multi-Department selection.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2547",
+    "part": 13,
+    "step": 2547,
+    "section": "MULTI-DEPARTMENT USER ACCOUNT STRUCTURE",
+    "requirement": "Display all applicable active Departments.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2548",
+    "part": 13,
+    "step": 2548,
+    "section": "MULTI-DEPARTMENT USER ACCOUNT STRUCTURE",
+    "requirement": "Display the actual configured Department names.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2549",
+    "part": 13,
+    "step": 2549,
+    "section": "MULTI-DEPARTMENT USER ACCOUNT STRUCTURE",
+    "requirement": "Allow Admin to select one Department.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2550",
+    "part": 13,
+    "step": 2550,
+    "section": "MULTI-DEPARTMENT USER ACCOUNT STRUCTURE",
+    "requirement": "Allow Admin to select multiple Departments.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2551",
+    "part": 13,
+    "step": 2551,
+    "section": "MULTI-DEPARTMENT USER ACCOUNT STRUCTURE",
+    "requirement": "Display the User's currently assigned Departments.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2552",
+    "part": 13,
+    "step": 2552,
+    "section": "MULTI-DEPARTMENT USER ACCOUNT STRUCTURE",
+    "requirement": "Allow Admin to add another authorized Department.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2553",
+    "part": 13,
+    "step": 2553,
+    "section": "MULTI-DEPARTMENT USER ACCOUNT STRUCTURE",
+    "requirement": "Allow Admin to remove an existing Department assignment.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2554",
+    "part": 13,
+    "step": 2554,
+    "section": "MULTI-DEPARTMENT USER ACCOUNT STRUCTURE",
+    "requirement": "Preserve unrelated User Account information during assignment changes.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2555",
+    "part": 13,
+    "step": 2555,
+    "section": "MULTI-DEPARTMENT USER ACCOUNT STRUCTURE",
+    "requirement": "Preserve existing User credentials during assignment changes.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2556",
+    "part": 13,
+    "step": 2556,
+    "section": "MULTI-DEPARTMENT USER ACCOUNT STRUCTURE",
+    "requirement": "Preserve the associated Profile relationship.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2557",
+    "part": 13,
+    "step": 2557,
+    "section": "MULTI-DEPARTMENT USER ACCOUNT STRUCTURE",
+    "requirement": "Preserve applicable Department-specific Roles.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2558",
+    "part": 13,
+    "step": 2558,
+    "section": "MULTI-DEPARTMENT USER ACCOUNT STRUCTURE",
+    "requirement": "Preserve applicable Department-specific permissions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2559",
+    "part": 13,
+    "step": 2559,
+    "section": "MULTI-DEPARTMENT USER ACCOUNT STRUCTURE",
+    "requirement": "Validate the selected Department assignments before saving.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2560",
+    "part": 13,
+    "step": 2560,
+    "section": "MULTI-DEPARTMENT USER ACCOUNT STRUCTURE",
+    "requirement": "Prevent duplicate Department assignments.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2561",
+    "part": 13,
+    "step": 2561,
+    "section": "MULTI-DEPARTMENT USER ACCOUNT STRUCTURE",
+    "requirement": "Prevent assignment to nonexistent Departments.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2562",
+    "part": 13,
+    "step": 2562,
+    "section": "MULTI-DEPARTMENT USER ACCOUNT STRUCTURE",
+    "requirement": "Prevent unauthorized assignment to inactive Departments.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2563",
+    "part": 13,
+    "step": 2563,
+    "section": "MULTI-DEPARTMENT USER ACCOUNT STRUCTURE",
+    "requirement": "Prevent unauthorized assignment to archived Departments.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2564",
+    "part": 13,
+    "step": 2564,
+    "section": "MULTI-DEPARTMENT USER ACCOUNT STRUCTURE",
+    "requirement": "Display a clear confirmation after successful assignment changes.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2565",
+    "part": 13,
+    "step": 2565,
+    "section": "MULTI-DEPARTMENT USER ACCOUNT STRUCTURE",
+    "requirement": "Record assignment changes in the applicable administrative History.\nLOGIN — SINGLE DEPARTMENT",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2566",
+    "part": 13,
+    "step": 2566,
+    "section": "MULTI-DEPARTMENT USER ACCOUNT STRUCTURE",
+    "requirement": "Authenticate the User using the existing authorized login mechanism.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2567",
+    "part": 13,
+    "step": 2567,
+    "section": "MULTI-DEPARTMENT USER ACCOUNT STRUCTURE",
+    "requirement": "Retrieve the User's currently authorized Department assignments.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2568",
+    "part": 13,
+    "step": 2568,
+    "section": "MULTI-DEPARTMENT USER ACCOUNT STRUCTURE",
+    "requirement": "Identify the active and available Department assignments.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2569",
+    "part": 13,
+    "step": 2569,
+    "section": "MULTI-DEPARTMENT USER ACCOUNT STRUCTURE",
+    "requirement": "If exactly one authorized active Department is available, select it automatically.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2570",
+    "part": 13,
+    "step": 2570,
+    "section": "MULTI-DEPARTMENT USER ACCOUNT STRUCTURE",
+    "requirement": "Open the software directly under that Department.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2571",
+    "part": 13,
+    "step": 2571,
+    "section": "MULTI-DEPARTMENT USER ACCOUNT STRUCTURE",
+    "requirement": "Do not display an unnecessary Department Selection screen.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2572",
+    "part": 13,
+    "step": 2572,
+    "section": "MULTI-DEPARTMENT USER ACCOUNT STRUCTURE",
+    "requirement": "Load the selected Department's applicable navigation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2573",
+    "part": 13,
+    "step": 2573,
+    "section": "MULTI-DEPARTMENT USER ACCOUNT STRUCTURE",
+    "requirement": "Load the selected Department's applicable permissions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2574",
+    "part": 13,
+    "step": 2574,
+    "section": "MULTI-DEPARTMENT USER ACCOUNT STRUCTURE",
+    "requirement": "Load the selected Department's applicable data access scope.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2575",
+    "part": 13,
+    "step": 2575,
+    "section": "MULTI-DEPARTMENT USER ACCOUNT STRUCTURE",
+    "requirement": "Display the currently active Department clearly.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2576",
+    "part": 13,
+    "step": 2576,
+    "section": "MULTI-DEPARTMENT USER ACCOUNT STRUCTURE",
+    "requirement": "Preserve the authenticated User identity.\nLOGIN — MULTIPLE DEPARTMENTS",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2577",
+    "part": 13,
+    "step": 2577,
+    "section": "MULTI-DEPARTMENT USER ACCOUNT STRUCTURE",
+    "requirement": "If multiple authorized active Departments are available, display a Department Selection screen after successful authentication.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2578",
+    "part": 13,
+    "step": 2578,
+    "section": "MULTI-DEPARTMENT USER ACCOUNT STRUCTURE",
+    "requirement": "Display only Departments assigned to the authenticated User.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2579",
+    "part": 13,
+    "step": 2579,
+    "section": "MULTI-DEPARTMENT USER ACCOUNT STRUCTURE",
+    "requirement": "Display only currently active and authorized Departments.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2580",
+    "part": 13,
+    "step": 2580,
+    "section": "MULTI-DEPARTMENT USER ACCOUNT STRUCTURE",
+    "requirement": "Do not display unrelated Departments.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2581",
+    "part": 13,
+    "step": 2581,
+    "section": "MULTI-DEPARTMENT USER ACCOUNT STRUCTURE",
+    "requirement": "Do not display archived Departments.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2582",
+    "part": 13,
+    "step": 2582,
+    "section": "MULTI-DEPARTMENT USER ACCOUNT STRUCTURE",
+    "requirement": "Do not display inactive Departments.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2583",
+    "part": 13,
+    "step": 2583,
+    "section": "MULTI-DEPARTMENT USER ACCOUNT STRUCTURE",
+    "requirement": "Do not display revoked Department assignments.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2584",
+    "part": 13,
+    "step": 2584,
+    "section": "MULTI-DEPARTMENT USER ACCOUNT STRUCTURE",
+    "requirement": "Display actual configured Department names.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2585",
+    "part": 13,
+    "step": 2585,
+    "section": "MULTI-DEPARTMENT USER ACCOUNT STRUCTURE",
+    "requirement": "Provide a clear Department Selection heading.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2586",
+    "part": 13,
+    "step": 2586,
+    "section": "MULTI-DEPARTMENT USER ACCOUNT STRUCTURE",
+    "requirement": "Allow the User to select one authorized Department.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2587",
+    "part": 13,
+    "step": 2587,
+    "section": "MULTI-DEPARTMENT USER ACCOUNT STRUCTURE",
+    "requirement": "Do not activate multiple Departments simultaneously.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2588",
+    "part": 13,
+    "step": 2588,
+    "section": "MULTI-DEPARTMENT USER ACCOUNT STRUCTURE",
+    "requirement": "Validate the selected Department before opening the software.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2589",
+    "part": 13,
+    "step": 2589,
+    "section": "MULTI-DEPARTMENT USER ACCOUNT STRUCTURE",
+    "requirement": "Establish the selected Department as the active operational Department.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2590",
+    "part": 13,
+    "step": 2590,
+    "section": "MULTI-DEPARTMENT USER ACCOUNT STRUCTURE",
+    "requirement": "Load the applicable Department interface.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2591",
+    "part": 13,
+    "step": 2591,
+    "section": "MULTI-DEPARTMENT USER ACCOUNT STRUCTURE",
+    "requirement": "Load the applicable Department permissions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2592",
+    "part": 13,
+    "step": 2592,
+    "section": "MULTI-DEPARTMENT USER ACCOUNT STRUCTURE",
+    "requirement": "Load the applicable Department data scope.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2593",
+    "part": 13,
+    "step": 2593,
+    "section": "MULTI-DEPARTMENT USER ACCOUNT STRUCTURE",
+    "requirement": "Preserve the same authenticated User Account.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2594",
+    "part": 13,
+    "step": 2594,
+    "section": "MULTI-DEPARTMENT USER ACCOUNT STRUCTURE",
+    "requirement": "Preserve the same associated Profile identity.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2595",
+    "part": 13,
+    "step": 2595,
+    "section": "MULTI-DEPARTMENT USER ACCOUNT STRUCTURE",
+    "requirement": "Do not require separate login credentials for each assigned Department.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2596",
+    "part": 13,
+    "step": 2596,
+    "section": "NO AVAILABLE DEPARTMENT",
+    "requirement": "Detect when a Department-based User has no authorized active Department assignment.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2597",
+    "part": 13,
+    "step": 2597,
+    "section": "NO AVAILABLE DEPARTMENT",
+    "requirement": "Prevent unauthorized operational access in that situation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2598",
+    "part": 13,
+    "step": 2598,
+    "section": "NO AVAILABLE DEPARTMENT",
+    "requirement": "Display a clear message explaining that no authorized active Department is available.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2599",
+    "part": 13,
+    "step": 2599,
+    "section": "NO AVAILABLE DEPARTMENT",
+    "requirement": "Allow the User to log out.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2600",
+    "part": 13,
+    "step": 2600,
+    "section": "NO AVAILABLE DEPARTMENT",
+    "requirement": "Allow authorized Admin users to correct the assignment.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2601",
+    "part": 13,
+    "step": 2601,
+    "section": "NO AVAILABLE DEPARTMENT",
+    "requirement": "Do not automatically assign an unrelated Department.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2602",
+    "part": 13,
+    "step": 2602,
+    "section": "NO AVAILABLE DEPARTMENT",
+    "requirement": "Do not automatically grant Office permissions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2603",
+    "part": 13,
+    "step": 2603,
+    "section": "NO AVAILABLE DEPARTMENT",
+    "requirement": "Do not automatically grant Management permissions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2604",
+    "part": 13,
+    "step": 2604,
+    "section": "NO AVAILABLE DEPARTMENT",
+    "requirement": "Do not automatically grant Cashier permissions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2605",
+    "part": 13,
+    "step": 2605,
+    "section": "NO AVAILABLE DEPARTMENT",
+    "requirement": "Preserve the independent authorized Admin login mechanism.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2606",
+    "part": 13,
+    "step": 2606,
+    "section": "ACTIVE DEPARTMENT PERMISSION PRINCIPLE",
+    "requirement": "Maintain exactly one active operational Department for each Department-based session.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2607",
+    "part": 13,
+    "step": 2607,
+    "section": "ACTIVE DEPARTMENT PERMISSION PRINCIPLE",
+    "requirement": "Apply only the active Department's authorized permissions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2608",
+    "part": 13,
+    "step": 2608,
+    "section": "ACTIVE DEPARTMENT PERMISSION PRINCIPLE",
+    "requirement": "Do not combine permissions from multiple assigned Departments.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2609",
+    "part": 13,
+    "step": 2609,
+    "section": "ACTIVE DEPARTMENT PERMISSION PRINCIPLE",
+    "requirement": "Do not grant inactive Department permissions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2610",
+    "part": 13,
+    "step": 2610,
+    "section": "ACTIVE DEPARTMENT PERMISSION PRINCIPLE",
+    "requirement": "Apply the active Department's Main Tab configuration.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2611",
+    "part": 13,
+    "step": 2611,
+    "section": "ACTIVE DEPARTMENT PERMISSION PRINCIPLE",
+    "requirement": "Apply the active Department's Sub Tab configuration.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2612",
+    "part": 13,
+    "step": 2612,
+    "section": "ACTIVE DEPARTMENT PERMISSION PRINCIPLE",
+    "requirement": "Apply the active Department's authorized operational functions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2613",
+    "part": 13,
+    "step": 2613,
+    "section": "ACTIVE DEPARTMENT PERMISSION PRINCIPLE",
+    "requirement": "Apply the active Department's authorized View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2614",
+    "part": 13,
+    "step": 2614,
+    "section": "ACTIVE DEPARTMENT PERMISSION PRINCIPLE",
+    "requirement": "Apply the active Department's applicable data access scope.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2615",
+    "part": 13,
+    "step": 2615,
+    "section": "ACTIVE DEPARTMENT PERMISSION PRINCIPLE",
+    "requirement": "Apply the active Department's applicable operational restrictions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2616",
+    "part": 13,
+    "step": 2616,
+    "section": "ACTIVE DEPARTMENT PERMISSION PRINCIPLE",
+    "requirement": "Preserve independent Profile-specific business rules.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2617",
+    "part": 13,
+    "step": 2617,
+    "section": "ACTIVE DEPARTMENT PERMISSION PRINCIPLE",
+    "requirement": "Do not replace historical transaction rules with the operator's active Department rules.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2618",
+    "part": 13,
+    "step": 2618,
+    "section": "ACTIVE DEPARTMENT PERMISSION PRINCIPLE",
+    "requirement": "Do not allow Department Selection to bypass transaction recipient eligibility.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2619",
+    "part": 13,
+    "step": 2619,
+    "section": "ACTIVE DEPARTMENT PERMISSION PRINCIPLE",
+    "requirement": "Preserve mandatory Department-specific business restrictions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2620",
+    "part": 13,
+    "step": 2620,
+    "section": "ACTIVE DEPARTMENT PERMISSION PRINCIPLE",
+    "requirement": "Preserve exclusive Cashier Handover Done authority.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2621",
+    "part": 13,
+    "step": 2621,
+    "section": "MANAGEMENT AND CASHIER EXAMPLE",
+    "requirement": "Allow one User Account to be assigned both Management and Cashier.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2622",
+    "part": 13,
+    "step": 2622,
+    "section": "MANAGEMENT AND CASHIER EXAMPLE",
+    "requirement": "Display Management and Cashier as separate authorized Department choices.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2623",
+    "part": 13,
+    "step": 2623,
+    "section": "MANAGEMENT AND CASHIER EXAMPLE",
+    "requirement": "When Management is selected, provide complete applicable Software View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2624",
+    "part": 13,
+    "step": 2624,
+    "section": "MANAGEMENT AND CASHIER EXAMPLE",
+    "requirement": "When Management is selected, provide inherited Office operational permissions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2625",
+    "part": 13,
+    "step": 2625,
+    "section": "MANAGEMENT AND CASHIER EXAMPLE",
+    "requirement": "When Management is selected, provide applicable Handover View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2626",
+    "part": 13,
+    "step": 2626,
+    "section": "MANAGEMENT AND CASHIER EXAMPLE",
+    "requirement": "When Management is selected, do not provide Handover Done authority.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2627",
+    "part": 13,
+    "step": 2627,
+    "section": "MANAGEMENT AND CASHIER EXAMPLE",
+    "requirement": "When Cashier is selected, provide Digital Payment Handover access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2628",
+    "part": 13,
+    "step": 2628,
+    "section": "MANAGEMENT AND CASHIER EXAMPLE",
+    "requirement": "When Cashier is selected, provide Admin Handover access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2629",
+    "part": 13,
+    "step": 2629,
+    "section": "MANAGEMENT AND CASHIER EXAMPLE",
+    "requirement": "When Cashier is selected, provide authorized Handover Done authority.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2630",
+    "part": 13,
+    "step": 2630,
+    "section": "MANAGEMENT AND CASHIER EXAMPLE",
+    "requirement": "When Cashier is selected, remove Management's complete Software View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2631",
+    "part": 13,
+    "step": 2631,
+    "section": "MANAGEMENT AND CASHIER EXAMPLE",
+    "requirement": "When Cashier is selected, remove Management's inherited Office operational permissions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2632",
+    "part": 13,
+    "step": 2632,
+    "section": "MANAGEMENT AND CASHIER EXAMPLE",
+    "requirement": "When Cashier is selected, hide unrelated modules.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2633",
+    "part": 13,
+    "step": 2633,
+    "section": "MANAGEMENT AND CASHIER EXAMPLE",
+    "requirement": "Do not provide Management and Cashier permissions simultaneously.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2634",
+    "part": 13,
+    "step": 2634,
+    "section": "MANAGEMENT AND CASHIER EXAMPLE",
+    "requirement": "Preserve the same User identity under both Department sessions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2635",
+    "part": 13,
+    "step": 2635,
+    "section": "MANAGEMENT AND CASHIER EXAMPLE",
+    "requirement": "Preserve independent Department attribution for every operation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2636",
+    "part": 13,
+    "step": 2636,
+    "section": "OTHER MULTI-DEPARTMENT COMBINATIONS",
+    "requirement": "Apply the same active Department principle to all authorized Department combinations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2637",
+    "part": 13,
+    "step": 2637,
+    "section": "OTHER MULTI-DEPARTMENT COMBINATIONS",
+    "requirement": "Support Field Executive and Office assignments to the same User.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2638",
+    "part": 13,
+    "step": 2638,
+    "section": "OTHER MULTI-DEPARTMENT COMBINATIONS",
+    "requirement": "Support PRO and Office assignments to the same User.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2639",
+    "part": 13,
+    "step": 2639,
+    "section": "OTHER MULTI-DEPARTMENT COMBINATIONS",
+    "requirement": "Support Management and Office assignments to the same User.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2640",
+    "part": 13,
+    "step": 2640,
+    "section": "OTHER MULTI-DEPARTMENT COMBINATIONS",
+    "requirement": "Support Cashier and Office assignments to the same User.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2641",
+    "part": 13,
+    "step": 2641,
+    "section": "OTHER MULTI-DEPARTMENT COMBINATIONS",
+    "requirement": "Support applicable Other Department combinations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2642",
+    "part": 13,
+    "step": 2642,
+    "section": "OTHER MULTI-DEPARTMENT COMBINATIONS",
+    "requirement": "Support more than two authorized Department assignments.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2643",
+    "part": 13,
+    "step": 2643,
+    "section": "OTHER MULTI-DEPARTMENT COMBINATIONS",
+    "requirement": "Do not impose an artificial two-Department assignment limit.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2644",
+    "part": 13,
+    "step": 2644,
+    "section": "OTHER MULTI-DEPARTMENT COMBINATIONS",
+    "requirement": "Apply each Department's own authorized navigation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2645",
+    "part": 13,
+    "step": 2645,
+    "section": "OTHER MULTI-DEPARTMENT COMBINATIONS",
+    "requirement": "Apply each Department's own operational permissions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2646",
+    "part": 13,
+    "step": 2646,
+    "section": "OTHER MULTI-DEPARTMENT COMBINATIONS",
+    "requirement": "Apply each Department's own data access scope.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2647",
+    "part": 13,
+    "step": 2647,
+    "section": "OTHER MULTI-DEPARTMENT COMBINATIONS",
+    "requirement": "Preserve applicable Department-specific business restrictions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2648",
+    "part": 13,
+    "step": 2648,
+    "section": "SWITCH DEPARTMENT FUNCTIONALITY",
+    "requirement": "Provide a Switch Department option for Users with multiple authorized active Departments.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2649",
+    "part": 13,
+    "step": 2649,
+    "section": "SWITCH DEPARTMENT FUNCTIONALITY",
+    "requirement": "Place Switch Department within the applicable account controls.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2650",
+    "part": 13,
+    "step": 2650,
+    "section": "SWITCH DEPARTMENT FUNCTIONALITY",
+    "requirement": "Display the currently active Department.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2651",
+    "part": 13,
+    "step": 2651,
+    "section": "SWITCH DEPARTMENT FUNCTIONALITY",
+    "requirement": "Display the User's other authorized active Departments.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2652",
+    "part": 13,
+    "step": 2652,
+    "section": "SWITCH DEPARTMENT FUNCTIONALITY",
+    "requirement": "Allow selection of another authorized Department.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2653",
+    "part": 13,
+    "step": 2653,
+    "section": "SWITCH DEPARTMENT FUNCTIONALITY",
+    "requirement": "Allow Department Switching without requiring Logout.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2654",
+    "part": 13,
+    "step": 2654,
+    "section": "SWITCH DEPARTMENT FUNCTIONALITY",
+    "requirement": "Do not require the User to enter login credentials again during a valid authenticated session.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2655",
+    "part": 13,
+    "step": 2655,
+    "section": "SWITCH DEPARTMENT FUNCTIONALITY",
+    "requirement": "Revalidate the authenticated session before switching.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2656",
+    "part": 13,
+    "step": 2656,
+    "section": "SWITCH DEPARTMENT FUNCTIONALITY",
+    "requirement": "Revalidate the requested Department assignment.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2657",
+    "part": 13,
+    "step": 2657,
+    "section": "SWITCH DEPARTMENT FUNCTIONALITY",
+    "requirement": "Reject switching to an unauthorized Department.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2658",
+    "part": 13,
+    "step": 2658,
+    "section": "SWITCH DEPARTMENT FUNCTIONALITY",
+    "requirement": "Reject switching to an inactive Department.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2659",
+    "part": 13,
+    "step": 2659,
+    "section": "SWITCH DEPARTMENT FUNCTIONALITY",
+    "requirement": "Reject switching to an archived Department.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2660",
+    "part": 13,
+    "step": 2660,
+    "section": "SWITCH DEPARTMENT FUNCTIONALITY",
+    "requirement": "Reject switching to a revoked Department assignment.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2661",
+    "part": 13,
+    "step": 2661,
+    "section": "SWITCH DEPARTMENT FUNCTIONALITY",
+    "requirement": "Deactivate the previous operational Department when switching succeeds.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2662",
+    "part": 13,
+    "step": 2662,
+    "section": "SWITCH DEPARTMENT FUNCTIONALITY",
+    "requirement": "Activate the newly selected operational Department.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2663",
+    "part": 13,
+    "step": 2663,
+    "section": "SWITCH DEPARTMENT FUNCTIONALITY",
+    "requirement": "Refresh the applicable Main Tabs.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2664",
+    "part": 13,
+    "step": 2664,
+    "section": "SWITCH DEPARTMENT FUNCTIONALITY",
+    "requirement": "Refresh the applicable Sub Tabs.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2665",
+    "part": 13,
+    "step": 2665,
+    "section": "SWITCH DEPARTMENT FUNCTIONALITY",
+    "requirement": "Refresh applicable operational controls.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2666",
+    "part": 13,
+    "step": 2666,
+    "section": "SWITCH DEPARTMENT FUNCTIONALITY",
+    "requirement": "Refresh applicable data access scope.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2667",
+    "part": 13,
+    "step": 2667,
+    "section": "SWITCH DEPARTMENT FUNCTIONALITY",
+    "requirement": "Refresh applicable Search permissions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2668",
+    "part": 13,
+    "step": 2668,
+    "section": "SWITCH DEPARTMENT FUNCTIONALITY",
+    "requirement": "Refresh applicable Report permissions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2669",
+    "part": 13,
+    "step": 2669,
+    "section": "SWITCH DEPARTMENT FUNCTIONALITY",
+    "requirement": "Refresh applicable Profile access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2670",
+    "part": 13,
+    "step": 2670,
+    "section": "SWITCH DEPARTMENT FUNCTIONALITY",
+    "requirement": "Open an authorized screen under the newly selected Department.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2671",
+    "part": 13,
+    "step": 2671,
+    "section": "SWITCH DEPARTMENT FUNCTIONALITY",
+    "requirement": "Hide Switch Department when only one authorized active Department is available.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2672",
+    "part": 13,
+    "step": 2672,
+    "section": "PREVIOUS SCREENS AND UNSAVED WORK",
+    "requirement": "Detect applicable unsaved work before Department Switching.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2673",
+    "part": 13,
+    "step": 2673,
+    "section": "PREVIOUS SCREENS AND UNSAVED WORK",
+    "requirement": "Warn the User before abandoning unsaved work.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2674",
+    "part": 13,
+    "step": 2674,
+    "section": "PREVIOUS SCREENS AND UNSAVED WORK",
+    "requirement": "Preserve authorized existing Pending transaction functionality.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2675",
+    "part": 13,
+    "step": 2675,
+    "section": "PREVIOUS SCREENS AND UNSAVED WORK",
+    "requirement": "Do not silently discard unsaved transaction information.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2676",
+    "part": 13,
+    "step": 2676,
+    "section": "PREVIOUS SCREENS AND UNSAVED WORK",
+    "requirement": "Do not silently confirm unfinished transactions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2677",
+    "part": 13,
+    "step": 2677,
+    "section": "PREVIOUS SCREENS AND UNSAVED WORK",
+    "requirement": "Do not create duplicate Pending transactions during switching.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2678",
+    "part": 13,
+    "step": 2678,
+    "section": "PREVIOUS SCREENS AND UNSAVED WORK",
+    "requirement": "Preserve successfully saved records.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2679",
+    "part": 13,
+    "step": 2679,
+    "section": "PREVIOUS SCREENS AND UNSAVED WORK",
+    "requirement": "Preserve original transaction ownership.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2680",
+    "part": 13,
+    "step": 2680,
+    "section": "PREVIOUS SCREENS AND UNSAVED WORK",
+    "requirement": "Close or disable screens that are unauthorized under the newly selected Department.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2681",
+    "part": 13,
+    "step": 2681,
+    "section": "PREVIOUS SCREENS AND UNSAVED WORK",
+    "requirement": "Remove unauthorized operational controls from previously opened screens.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2682",
+    "part": 13,
+    "step": 2682,
+    "section": "PREVIOUS SCREENS AND UNSAVED WORK",
+    "requirement": "Prevent previously opened dialogs from retaining unauthorized operational authority.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2683",
+    "part": 13,
+    "step": 2683,
+    "section": "PREVIOUS SCREENS AND UNSAVED WORK",
+    "requirement": "Prevent old browser tabs from bypassing current session authorization.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2684",
+    "part": 13,
+    "step": 2684,
+    "section": "PREVIOUS SCREENS AND UNSAVED WORK",
+    "requirement": "Prevent browser Back navigation from restoring unauthorized operational authority.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2685",
+    "part": 13,
+    "step": 2685,
+    "section": "PREVIOUS SCREENS AND UNSAVED WORK",
+    "requirement": "Revalidate permissions before every protected operation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2686",
+    "part": 13,
+    "step": 2686,
+    "section": "PREVIOUS SCREENS AND UNSAVED WORK",
+    "requirement": "Preserve original Department attribution for existing Pending transactions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2687",
+    "part": 13,
+    "step": 2687,
+    "section": "DEPARTMENT ASSIGNMENT CHANGES",
+    "requirement": "Apply authorized Department assignment changes to the affected User Account.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2688",
+    "part": 13,
+    "step": 2688,
+    "section": "DEPARTMENT ASSIGNMENT CHANGES",
+    "requirement": "Make newly authorized active Department assignments available after appropriate session refresh.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2689",
+    "part": 13,
+    "step": 2689,
+    "section": "DEPARTMENT ASSIGNMENT CHANGES",
+    "requirement": "Remove revoked Department assignments from available Department choices.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2690",
+    "part": 13,
+    "step": 2690,
+    "section": "DEPARTMENT ASSIGNMENT CHANGES",
+    "requirement": "Prevent further unauthorized operations when an active Department assignment is revoked.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2691",
+    "part": 13,
+    "step": 2691,
+    "section": "DEPARTMENT ASSIGNMENT CHANGES",
+    "requirement": "Require selection of another authorized Department where available.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2692",
+    "part": 13,
+    "step": 2692,
+    "section": "DEPARTMENT ASSIGNMENT CHANGES",
+    "requirement": "Prevent Department-based operational access if no authorized active assignment remains.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2693",
+    "part": 13,
+    "step": 2693,
+    "section": "DEPARTMENT ASSIGNMENT CHANGES",
+    "requirement": "Preserve historical transactions associated with removed assignments.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2694",
+    "part": 13,
+    "step": 2694,
+    "section": "DEPARTMENT ASSIGNMENT CHANGES",
+    "requirement": "Preserve historical User and Profile identities.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2695",
+    "part": 13,
+    "step": 2695,
+    "section": "DEPARTMENT ASSIGNMENT CHANGES",
+    "requirement": "Preserve historical Department names and IDs where recorded.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2696",
+    "part": 13,
+    "step": 2696,
+    "section": "DEPARTMENT ASSIGNMENT CHANGES",
+    "requirement": "Do not delete historical records when a Department assignment is removed.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2697",
+    "part": 13,
+    "step": 2697,
+    "section": "DEPARTMENT ASSIGNMENT CHANGES",
+    "requirement": "Prevent Users from assigning themselves additional Departments.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2698",
+    "part": 13,
+    "step": 2698,
+    "section": "DEPARTMENT ASSIGNMENT CHANGES",
+    "requirement": "Prevent Users from increasing their own Department permissions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2699",
+    "part": 13,
+    "step": 2699,
+    "section": "OPERATOR PERMISSIONS AND PROFILE BUSINESS RULES",
+    "requirement": "Maintain a clear distinction between the operator's active Department and the transaction recipient's applicable Department.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2700",
+    "part": 13,
+    "step": 2700,
+    "section": "OPERATOR PERMISSIONS AND PROFILE BUSINESS RULES",
+    "requirement": "Determine operational authority from the authenticated User's active Department permissions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2701",
+    "part": 13,
+    "step": 2701,
+    "section": "OPERATOR PERMISSIONS AND PROFILE BUSINESS RULES",
+    "requirement": "Determine transaction recipient eligibility from the applicable Profile and Department configuration.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2702",
+    "part": 13,
+    "step": 2702,
+    "section": "OPERATOR PERMISSIONS AND PROFILE BUSINESS RULES",
+    "requirement": "Preserve original Physical Book Issue rules.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2703",
+    "part": 13,
+    "step": 2703,
+    "section": "OPERATOR PERMISSIONS AND PROFILE BUSINESS RULES",
+    "requirement": "Preserve original Period snapshots.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2704",
+    "part": 13,
+    "step": 2704,
+    "section": "OPERATOR PERMISSIONS AND PROFILE BUSINESS RULES",
+    "requirement": "Preserve original Commission and Allowance rules.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2705",
+    "part": 13,
+    "step": 2705,
+    "section": "OPERATOR PERMISSIONS AND PROFILE BUSINESS RULES",
+    "requirement": "Preserve original Category calculation context.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2706",
+    "part": 13,
+    "step": 2706,
+    "section": "OPERATOR PERMISSIONS AND PROFILE BUSINESS RULES",
+    "requirement": "Preserve original Digital Book allocation ownership.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2707",
+    "part": 13,
+    "step": 2707,
+    "section": "OPERATOR PERMISSIONS AND PROFILE BUSINESS RULES",
+    "requirement": "Preserve original Customer ownership.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2708",
+    "part": 13,
+    "step": 2708,
+    "section": "OPERATOR PERMISSIONS AND PROFILE BUSINESS RULES",
+    "requirement": "Preserve original financial transaction information.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2709",
+    "part": 13,
+    "step": 2709,
+    "section": "OPERATOR PERMISSIONS AND PROFILE BUSINESS RULES",
+    "requirement": "Do not reset Book replacement eligibility through Department Switching.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2710",
+    "part": 13,
+    "step": 2710,
+    "section": "OPERATOR PERMISSIONS AND PROFILE BUSINESS RULES",
+    "requirement": "Do not reset outstanding Book obligations through Department Switching.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2711",
+    "part": 13,
+    "step": 2711,
+    "section": "OPERATOR PERMISSIONS AND PROFILE BUSINESS RULES",
+    "requirement": "Do not transfer unauthorized stock between Department sessions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2712",
+    "part": 13,
+    "step": 2712,
+    "section": "OPERATOR PERMISSIONS AND PROFILE BUSINESS RULES",
+    "requirement": "Do not bypass Handover restrictions through Department Switching.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2713",
+    "part": 13,
+    "step": 2713,
+    "section": "USER ACTIVITY AND TRANSACTION ATTRIBUTION",
+    "requirement": "Record the actual User ID for every applicable protected operation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2714",
+    "part": 13,
+    "step": 2714,
+    "section": "USER ACTIVITY AND TRANSACTION ATTRIBUTION",
+    "requirement": "Record the actual Profile ID where applicable.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2715",
+    "part": 13,
+    "step": 2715,
+    "section": "USER ACTIVITY AND TRANSACTION ATTRIBUTION",
+    "requirement": "Record the active operational Department ID.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2716",
+    "part": 13,
+    "step": 2716,
+    "section": "USER ACTIVITY AND TRANSACTION ATTRIBUTION",
+    "requirement": "Record the applicable Department name.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2717",
+    "part": 13,
+    "step": 2717,
+    "section": "USER ACTIVITY AND TRANSACTION ATTRIBUTION",
+    "requirement": "Record the applicable permission context.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2718",
+    "part": 13,
+    "step": 2718,
+    "section": "USER ACTIVITY AND TRANSACTION ATTRIBUTION",
+    "requirement": "Record the actual operation date and time.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2719",
+    "part": 13,
+    "step": 2719,
+    "section": "USER ACTIVITY AND TRANSACTION ATTRIBUTION",
+    "requirement": "Preserve original transaction attribution after Department Switching.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2720",
+    "part": 13,
+    "step": 2720,
+    "section": "USER ACTIVITY AND TRANSACTION ATTRIBUTION",
+    "requirement": "Record Department assignment additions and removals in administrative History.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2721",
+    "part": 13,
+    "step": 2721,
+    "section": "USER ACTIVITY AND TRANSACTION ATTRIBUTION",
+    "requirement": "Record successful Department Switching in User Activity History.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2722",
+    "part": 13,
+    "step": 2722,
+    "section": "USER ACTIVITY AND TRANSACTION ATTRIBUTION",
+    "requirement": "Record the previous Department and newly selected Department.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2723",
+    "part": 13,
+    "step": 2723,
+    "section": "USER ACTIVITY AND TRANSACTION ATTRIBUTION",
+    "requirement": "Record the actual User performing the switch.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2724",
+    "part": 13,
+    "step": 2724,
+    "section": "USER ACTIVITY AND TRANSACTION ATTRIBUTION",
+    "requirement": "Preserve applicable audit records during synchronization.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2725",
+    "part": 13,
+    "step": 2725,
+    "section": "USER ACTIVITY AND TRANSACTION ATTRIBUTION",
+    "requirement": "Preserve original attribution for authorized offline and Pending operations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2726",
+    "part": 13,
+    "step": 2726,
+    "section": "USER ACTIVITY AND TRANSACTION ATTRIBUTION",
+    "requirement": "Do not expose passwords or authentication secrets in History.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2727",
+    "part": 13,
+    "step": 2727,
+    "section": "MULTI-DEPARTMENT SECURITY AND FINAL VALIDATION",
+    "requirement": "Enforce Department authorization at the actual operation level.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2728",
+    "part": 13,
+    "step": 2728,
+    "section": "MULTI-DEPARTMENT SECURITY AND FINAL VALIDATION",
+    "requirement": "Validate authenticated Department assignments before protected requests.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2729",
+    "part": 13,
+    "step": 2729,
+    "section": "MULTI-DEPARTMENT SECURITY AND FINAL VALIDATION",
+    "requirement": "Prevent modified requests from activating unauthorized Departments.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2730",
+    "part": 13,
+    "step": 2730,
+    "section": "MULTI-DEPARTMENT SECURITY AND FINAL VALIDATION",
+    "requirement": "Prevent unauthorized permission combinations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2731",
+    "part": 13,
+    "step": 2731,
+    "section": "MULTI-DEPARTMENT SECURITY AND FINAL VALIDATION",
+    "requirement": "Preserve the independent Admin role subject to exclusive Cashier Handover Done restrictions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2732",
+    "part": 13,
+    "step": 2732,
+    "section": "MULTI-DEPARTMENT SECURITY AND FINAL VALIDATION",
+    "requirement": "Verify single-Department login.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2733",
+    "part": 13,
+    "step": 2733,
+    "section": "MULTI-DEPARTMENT SECURITY AND FINAL VALIDATION",
+    "requirement": "Verify multi-Department login and Department Selection.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2734",
+    "part": 13,
+    "step": 2734,
+    "section": "MULTI-DEPARTMENT SECURITY AND FINAL VALIDATION",
+    "requirement": "Verify switching between Management and Cashier.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2735",
+    "part": 13,
+    "step": 2735,
+    "section": "MULTI-DEPARTMENT SECURITY AND FINAL VALIDATION",
+    "requirement": "Verify switching between other authorized Department combinations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2736",
+    "part": 13,
+    "step": 2736,
+    "section": "MULTI-DEPARTMENT SECURITY AND FINAL VALIDATION",
+    "requirement": "Verify immediate removal of unauthorized operational permissions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2737",
+    "part": 13,
+    "step": 2737,
+    "section": "MULTI-DEPARTMENT SECURITY AND FINAL VALIDATION",
+    "requirement": "Verify Department assignment revocation and unavailable Department handling.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2738",
+    "part": 13,
+    "step": 2738,
+    "section": "MULTI-DEPARTMENT SECURITY AND FINAL VALIDATION",
+    "requirement": "Verify historical transaction preservation and original Department attribution.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2739",
+    "part": 13,
+    "step": 2739,
+    "section": "MULTI-DEPARTMENT SECURITY AND FINAL VALIDATION",
+    "requirement": "Include all applicable Multi-Department requirements in the cumulative Master Checklist.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P13-2740",
+    "part": 13,
+    "step": 2740,
+    "section": "MULTI-DEPARTMENT SECURITY AND FINAL VALIDATION",
+    "requirement": "Mark implementation and verification results accurately without claiming unperformed server or browser tests.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  }
+]

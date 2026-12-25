@@ -1,0 +1,1982 @@
+[
+  {
+    "id": "CM-P14-2741",
+    "part": 14,
+    "step": 2741,
+    "section": "GENERAL SECURITY REQUIREMENTS",
+    "requirement": "Apply security requirements throughout the complete CM CENTRE software.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2742",
+    "part": 14,
+    "step": 2742,
+    "section": "GENERAL SECURITY REQUIREMENTS",
+    "requirement": "Review all existing authentication and authorization mechanisms.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2743",
+    "part": 14,
+    "step": 2743,
+    "section": "GENERAL SECURITY REQUIREMENTS",
+    "requirement": "Preserve existing valid security functionality.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2744",
+    "part": 14,
+    "step": 2744,
+    "section": "GENERAL SECURITY REQUIREMENTS",
+    "requirement": "Correct security conflicts introduced by the new Department requirements.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2745",
+    "part": 14,
+    "step": 2745,
+    "section": "GENERAL SECURITY REQUIREMENTS",
+    "requirement": "Maintain independent User identities.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2746",
+    "part": 14,
+    "step": 2746,
+    "section": "GENERAL SECURITY REQUIREMENTS",
+    "requirement": "Maintain independent Profile identities.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2747",
+    "part": 14,
+    "step": 2747,
+    "section": "GENERAL SECURITY REQUIREMENTS",
+    "requirement": "Maintain stable Department identities.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2748",
+    "part": 14,
+    "step": 2748,
+    "section": "GENERAL SECURITY REQUIREMENTS",
+    "requirement": "Maintain applicable Role identities.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2749",
+    "part": 14,
+    "step": 2749,
+    "section": "GENERAL SECURITY REQUIREMENTS",
+    "requirement": "Maintain applicable Permission configurations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2750",
+    "part": 14,
+    "step": 2750,
+    "section": "GENERAL SECURITY REQUIREMENTS",
+    "requirement": "Prevent unauthorized access to protected software functionality.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2751",
+    "part": 14,
+    "step": 2751,
+    "section": "AUTHENTICATION AND SESSION SECURITY",
+    "requirement": "Require valid authentication before accessing protected functionality.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2752",
+    "part": 14,
+    "step": 2752,
+    "section": "AUTHENTICATION AND SESSION SECURITY",
+    "requirement": "Validate the authenticated User Account.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2753",
+    "part": 14,
+    "step": 2753,
+    "section": "AUTHENTICATION AND SESSION SECURITY",
+    "requirement": "Validate the applicable User Account status.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2754",
+    "part": 14,
+    "step": 2754,
+    "section": "AUTHENTICATION AND SESSION SECURITY",
+    "requirement": "Validate the applicable session status.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2755",
+    "part": 14,
+    "step": 2755,
+    "section": "AUTHENTICATION AND SESSION SECURITY",
+    "requirement": "Validate the active operational Department.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2756",
+    "part": 14,
+    "step": 2756,
+    "section": "AUTHENTICATION AND SESSION SECURITY",
+    "requirement": "Validate the applicable Department assignment.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2757",
+    "part": 14,
+    "step": 2757,
+    "section": "AUTHENTICATION AND SESSION SECURITY",
+    "requirement": "Reject unauthorized session access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2758",
+    "part": 14,
+    "step": 2758,
+    "section": "AUTHENTICATION AND SESSION SECURITY",
+    "requirement": "Reject access using invalid authentication information.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2759",
+    "part": 14,
+    "step": 2759,
+    "section": "AUTHENTICATION AND SESSION SECURITY",
+    "requirement": "Prevent inactive Users from performing protected operations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2760",
+    "part": 14,
+    "step": 2760,
+    "section": "AUTHENTICATION AND SESSION SECURITY",
+    "requirement": "Prevent revoked Department assignments from retaining operational authority.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2761",
+    "part": 14,
+    "step": 2761,
+    "section": "AUTHENTICATION AND SESSION SECURITY",
+    "requirement": "Preserve secure Logout functionality.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2762",
+    "part": 14,
+    "step": 2762,
+    "section": "AUTHENTICATION AND SESSION SECURITY",
+    "requirement": "Do not expose passwords in the software interface.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2763",
+    "part": 14,
+    "step": 2763,
+    "section": "AUTHENTICATION AND SESSION SECURITY",
+    "requirement": "Do not expose passwords in History.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2764",
+    "part": 14,
+    "step": 2764,
+    "section": "AUTHENTICATION AND SESSION SECURITY",
+    "requirement": "Do not expose authentication secrets in Reports.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2765",
+    "part": 14,
+    "step": 2765,
+    "section": "AUTHENTICATION AND SESSION SECURITY",
+    "requirement": "Do not store plaintext passwords in application records or ordinary backups.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2766",
+    "part": 14,
+    "step": 2766,
+    "section": "INDEPENDENT PERMISSION CONFIGURATIONS",
+    "requirement": "Maintain Department Applicability independently.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2767",
+    "part": 14,
+    "step": 2767,
+    "section": "INDEPENDENT PERMISSION CONFIGURATIONS",
+    "requirement": "Maintain User Access Permissions independently.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2768",
+    "part": 14,
+    "step": 2768,
+    "section": "INDEPENDENT PERMISSION CONFIGURATIONS",
+    "requirement": "Maintain Department Business Rules independently.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2769",
+    "part": 14,
+    "step": 2769,
+    "section": "INDEPENDENT PERMISSION CONFIGURATIONS",
+    "requirement": "Determine record eligibility using Department Applicability.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2770",
+    "part": 14,
+    "step": 2770,
+    "section": "INDEPENDENT PERMISSION CONFIGURATIONS",
+    "requirement": "Determine operational authority using User Access Permissions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2771",
+    "part": 14,
+    "step": 2771,
+    "section": "INDEPENDENT PERMISSION CONFIGURATIONS",
+    "requirement": "Determine transaction calculations and restrictions using applicable Business Rules.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2772",
+    "part": 14,
+    "step": 2772,
+    "section": "INDEPENDENT PERMISSION CONFIGURATIONS",
+    "requirement": "Do not interpret record eligibility as operational permission.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2773",
+    "part": 14,
+    "step": 2773,
+    "section": "INDEPENDENT PERMISSION CONFIGURATIONS",
+    "requirement": "Do not interpret View Access as editing permission.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2774",
+    "part": 14,
+    "step": 2774,
+    "section": "INDEPENDENT PERMISSION CONFIGURATIONS",
+    "requirement": "Do not interpret Department membership as unrestricted access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2775",
+    "part": 14,
+    "step": 2775,
+    "section": "INDEPENDENT PERMISSION CONFIGURATIONS",
+    "requirement": "Preserve No Access configurations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2776",
+    "part": 14,
+    "step": 2776,
+    "section": "INDEPENDENT PERMISSION CONFIGURATIONS",
+    "requirement": "Preserve View Only configurations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2777",
+    "part": 14,
+    "step": 2777,
+    "section": "INDEPENDENT PERMISSION CONFIGURATIONS",
+    "requirement": "Preserve authorized Full Access configurations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2778",
+    "part": 14,
+    "step": 2778,
+    "section": "INDEPENDENT PERMISSION CONFIGURATIONS",
+    "requirement": "Preserve authorized Custom Access configurations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2779",
+    "part": 14,
+    "step": 2779,
+    "section": "INDEPENDENT PERMISSION CONFIGURATIONS",
+    "requirement": "Preserve applicable Own Profile data scope.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2780",
+    "part": 14,
+    "step": 2780,
+    "section": "INDEPENDENT PERMISSION CONFIGURATIONS",
+    "requirement": "Preserve applicable Department data scope.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2781",
+    "part": 14,
+    "step": 2781,
+    "section": "INDEPENDENT PERMISSION CONFIGURATIONS",
+    "requirement": "Preserve applicable Selected Profile data scope.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2782",
+    "part": 14,
+    "step": 2782,
+    "section": "INDEPENDENT PERMISSION CONFIGURATIONS",
+    "requirement": "Preserve applicable All Applicable Records data scope.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2783",
+    "part": 14,
+    "step": 2783,
+    "section": "INDEPENDENT PERMISSION CONFIGURATIONS",
+    "requirement": "Enforce mandatory business restrictions independently of configurable access permissions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2784",
+    "part": 14,
+    "step": 2784,
+    "section": "DEPARTMENT-SPECIFIC SECURITY",
+    "requirement": "Preserve Field Executive access restrictions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2785",
+    "part": 14,
+    "step": 2785,
+    "section": "DEPARTMENT-SPECIFIC SECURITY",
+    "requirement": "Preserve PRO access restrictions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2786",
+    "part": 14,
+    "step": 2786,
+    "section": "DEPARTMENT-SPECIFIC SECURITY",
+    "requirement": "Preserve Office access restrictions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2787",
+    "part": 14,
+    "step": 2787,
+    "section": "DEPARTMENT-SPECIFIC SECURITY",
+    "requirement": "Preserve Management's complete applicable Software View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2788",
+    "part": 14,
+    "step": 2788,
+    "section": "DEPARTMENT-SPECIFIC SECURITY",
+    "requirement": "Preserve Management's inherited Office operational permissions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2789",
+    "part": 14,
+    "step": 2789,
+    "section": "DEPARTMENT-SPECIFIC SECURITY",
+    "requirement": "Prevent Management from exercising unauthorized administrative authority.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2790",
+    "part": 14,
+    "step": 2790,
+    "section": "DEPARTMENT-SPECIFIC SECURITY",
+    "requirement": "Preserve Cashier-only Handover access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2791",
+    "part": 14,
+    "step": 2791,
+    "section": "DEPARTMENT-SPECIFIC SECURITY",
+    "requirement": "Preserve Cashier's exclusive Handover Done authority.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2792",
+    "part": 14,
+    "step": 2792,
+    "section": "DEPARTMENT-SPECIFIC SECURITY",
+    "requirement": "Prevent Admin from performing Handover Done outside an authorized active Cashier session.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2793",
+    "part": 14,
+    "step": 2793,
+    "section": "DEPARTMENT-SPECIFIC SECURITY",
+    "requirement": "Prevent Management from performing Handover Done.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2794",
+    "part": 14,
+    "step": 2794,
+    "section": "DEPARTMENT-SPECIFIC SECURITY",
+    "requirement": "Prevent unauthorized Departments from performing Handover Done.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2795",
+    "part": 14,
+    "step": 2795,
+    "section": "DEPARTMENT-SPECIFIC SECURITY",
+    "requirement": "Preserve Other Department Digital Payment exclusions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2796",
+    "part": 14,
+    "step": 2796,
+    "section": "DEPARTMENT-SPECIFIC SECURITY",
+    "requirement": "Preserve Other Department Type-wise Book replacement restrictions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2797",
+    "part": 14,
+    "step": 2797,
+    "section": "DEPARTMENT-SPECIFIC SECURITY",
+    "requirement": "Preserve independent multi-Department operational sessions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2798",
+    "part": 14,
+    "step": 2798,
+    "section": "DEPARTMENT-SPECIFIC SECURITY",
+    "requirement": "Prevent combining permissions from multiple assigned Departments.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2799",
+    "part": 14,
+    "step": 2799,
+    "section": "DEPARTMENT-SPECIFIC SECURITY",
+    "requirement": "Prevent Users from increasing their own permissions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2800",
+    "part": 14,
+    "step": 2800,
+    "section": "ACTUAL OPERATION-LEVEL AUTHORIZATION",
+    "requirement": "Enforce permissions beyond visible interface controls.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2801",
+    "part": 14,
+    "step": 2801,
+    "section": "ACTUAL OPERATION-LEVEL AUTHORIZATION",
+    "requirement": "Hide unauthorized Main Tabs.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2802",
+    "part": 14,
+    "step": 2802,
+    "section": "ACTUAL OPERATION-LEVEL AUTHORIZATION",
+    "requirement": "Hide unauthorized Sub Tabs.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2803",
+    "part": 14,
+    "step": 2803,
+    "section": "ACTUAL OPERATION-LEVEL AUTHORIZATION",
+    "requirement": "Hide unauthorized operational buttons.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2804",
+    "part": 14,
+    "step": 2804,
+    "section": "ACTUAL OPERATION-LEVEL AUTHORIZATION",
+    "requirement": "Disable unauthorized editing controls.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2805",
+    "part": 14,
+    "step": 2805,
+    "section": "ACTUAL OPERATION-LEVEL AUTHORIZATION",
+    "requirement": "Validate permissions before executing protected functions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2806",
+    "part": 14,
+    "step": 2806,
+    "section": "ACTUAL OPERATION-LEVEL AUTHORIZATION",
+    "requirement": "Validate permissions before creating protected records.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2807",
+    "part": 14,
+    "step": 2807,
+    "section": "ACTUAL OPERATION-LEVEL AUTHORIZATION",
+    "requirement": "Validate permissions before modifying protected records.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2808",
+    "part": 14,
+    "step": 2808,
+    "section": "ACTUAL OPERATION-LEVEL AUTHORIZATION",
+    "requirement": "Validate permissions before deleting protected records.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2809",
+    "part": 14,
+    "step": 2809,
+    "section": "ACTUAL OPERATION-LEVEL AUTHORIZATION",
+    "requirement": "Validate permissions before confirming financial transactions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2810",
+    "part": 14,
+    "step": 2810,
+    "section": "ACTUAL OPERATION-LEVEL AUTHORIZATION",
+    "requirement": "Validate permissions before confirming Inventory transactions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2811",
+    "part": 14,
+    "step": 2811,
+    "section": "ACTUAL OPERATION-LEVEL AUTHORIZATION",
+    "requirement": "Validate permissions before confirming Handover transactions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2812",
+    "part": 14,
+    "step": 2812,
+    "section": "ACTUAL OPERATION-LEVEL AUTHORIZATION",
+    "requirement": "Prevent direct navigation from bypassing permissions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2813",
+    "part": 14,
+    "step": 2813,
+    "section": "ACTUAL OPERATION-LEVEL AUTHORIZATION",
+    "requirement": "Prevent direct function execution from bypassing permissions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2814",
+    "part": 14,
+    "step": 2814,
+    "section": "ACTUAL OPERATION-LEVEL AUTHORIZATION",
+    "requirement": "Prevent modified requests from bypassing permissions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2815",
+    "part": 14,
+    "step": 2815,
+    "section": "ACTUAL OPERATION-LEVEL AUTHORIZATION",
+    "requirement": "Prevent outdated screens from bypassing permissions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2816",
+    "part": 14,
+    "step": 2816,
+    "section": "ACTUAL OPERATION-LEVEL AUTHORIZATION",
+    "requirement": "Prevent unauthorized operations through Search results.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2817",
+    "part": 14,
+    "step": 2817,
+    "section": "ACTUAL OPERATION-LEVEL AUTHORIZATION",
+    "requirement": "Prevent unauthorized operations through Reports.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2818",
+    "part": 14,
+    "step": 2818,
+    "section": "ACTUAL OPERATION-LEVEL AUTHORIZATION",
+    "requirement": "Prevent unauthorized operations through History.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2819",
+    "part": 14,
+    "step": 2819,
+    "section": "ACTUAL OPERATION-LEVEL AUTHORIZATION",
+    "requirement": "Apply authoritative server-side validation wherever a backend exists.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2820",
+    "part": 14,
+    "step": 2820,
+    "section": "ACTUAL OPERATION-LEVEL AUTHORIZATION",
+    "requirement": "Do not describe browser-only permission checks as secure server-side enforcement.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2821",
+    "part": 14,
+    "step": 2821,
+    "section": "DEPARTMENT AND USER CONFIGURATION HISTORY",
+    "requirement": "Record applicable Department creation events.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2822",
+    "part": 14,
+    "step": 2822,
+    "section": "DEPARTMENT AND USER CONFIGURATION HISTORY",
+    "requirement": "Record applicable Department activation events.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2823",
+    "part": 14,
+    "step": 2823,
+    "section": "DEPARTMENT AND USER CONFIGURATION HISTORY",
+    "requirement": "Record applicable Department configuration changes.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2824",
+    "part": 14,
+    "step": 2824,
+    "section": "DEPARTMENT AND USER CONFIGURATION HISTORY",
+    "requirement": "Record applicable Department name changes.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2825",
+    "part": 14,
+    "step": 2825,
+    "section": "DEPARTMENT AND USER CONFIGURATION HISTORY",
+    "requirement": "Record applicable Department archive events.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2826",
+    "part": 14,
+    "step": 2826,
+    "section": "DEPARTMENT AND USER CONFIGURATION HISTORY",
+    "requirement": "Record applicable Department reactivation events.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2827",
+    "part": 14,
+    "step": 2827,
+    "section": "DEPARTMENT AND USER CONFIGURATION HISTORY",
+    "requirement": "Record applicable authorized Department deletion events.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2828",
+    "part": 14,
+    "step": 2828,
+    "section": "DEPARTMENT AND USER CONFIGURATION HISTORY",
+    "requirement": "Record applicable User creation events.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2829",
+    "part": 14,
+    "step": 2829,
+    "section": "DEPARTMENT AND USER CONFIGURATION HISTORY",
+    "requirement": "Record applicable User activation and deactivation events.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2830",
+    "part": 14,
+    "step": 2830,
+    "section": "DEPARTMENT AND USER CONFIGURATION HISTORY",
+    "requirement": "Record applicable Department assignment additions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2831",
+    "part": 14,
+    "step": 2831,
+    "section": "DEPARTMENT AND USER CONFIGURATION HISTORY",
+    "requirement": "Record applicable Department assignment removals.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2832",
+    "part": 14,
+    "step": 2832,
+    "section": "DEPARTMENT AND USER CONFIGURATION HISTORY",
+    "requirement": "Record applicable Role changes.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2833",
+    "part": 14,
+    "step": 2833,
+    "section": "DEPARTMENT AND USER CONFIGURATION HISTORY",
+    "requirement": "Record applicable Permission changes.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2834",
+    "part": 14,
+    "step": 2834,
+    "section": "DEPARTMENT AND USER CONFIGURATION HISTORY",
+    "requirement": "Record applicable Profile Department reassignment events.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2835",
+    "part": 14,
+    "step": 2835,
+    "section": "DEPARTMENT AND USER CONFIGURATION HISTORY",
+    "requirement": "Record the actual authorized operator.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2836",
+    "part": 14,
+    "step": 2836,
+    "section": "DEPARTMENT AND USER CONFIGURATION HISTORY",
+    "requirement": "Record the actual event date and time.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2837",
+    "part": 14,
+    "step": 2837,
+    "section": "DEPARTMENT AND USER CONFIGURATION HISTORY",
+    "requirement": "Preserve applicable previous and updated configuration values.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2838",
+    "part": 14,
+    "step": 2838,
+    "section": "DEPARTMENT AND USER CONFIGURATION HISTORY",
+    "requirement": "Preserve applicable reasons for protected administrative changes.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2839",
+    "part": 14,
+    "step": 2839,
+    "section": "DEPARTMENT AND USER CONFIGURATION HISTORY",
+    "requirement": "Prevent unauthorized modification of administrative History.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2840",
+    "part": 14,
+    "step": 2840,
+    "section": "USER ACTIVITY HISTORY",
+    "requirement": "Preserve applicable Login History.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2841",
+    "part": 14,
+    "step": 2841,
+    "section": "USER ACTIVITY HISTORY",
+    "requirement": "Preserve applicable Logout History.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2842",
+    "part": 14,
+    "step": 2842,
+    "section": "USER ACTIVITY HISTORY",
+    "requirement": "Record successful Department Selection events.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2843",
+    "part": 14,
+    "step": 2843,
+    "section": "USER ACTIVITY HISTORY",
+    "requirement": "Record successful Department Switching events.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2844",
+    "part": 14,
+    "step": 2844,
+    "section": "USER ACTIVITY HISTORY",
+    "requirement": "Record the previously active Department.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2845",
+    "part": 14,
+    "step": 2845,
+    "section": "USER ACTIVITY HISTORY",
+    "requirement": "Record the newly active Department.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2846",
+    "part": 14,
+    "step": 2846,
+    "section": "USER ACTIVITY HISTORY",
+    "requirement": "Record the actual User identity.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2847",
+    "part": 14,
+    "step": 2847,
+    "section": "USER ACTIVITY HISTORY",
+    "requirement": "Record the applicable Profile identity.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2848",
+    "part": 14,
+    "step": 2848,
+    "section": "USER ACTIVITY HISTORY",
+    "requirement": "Record the applicable event date and time.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2849",
+    "part": 14,
+    "step": 2849,
+    "section": "USER ACTIVITY HISTORY",
+    "requirement": "Preserve applicable authorization failure records without exposing credentials.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2850",
+    "part": 14,
+    "step": 2850,
+    "section": "USER ACTIVITY HISTORY",
+    "requirement": "Restrict User Activity History access to authorized Users.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2851",
+    "part": 14,
+    "step": 2851,
+    "section": "USER ACTIVITY HISTORY",
+    "requirement": "Preserve User Activity History after Department reassignment.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2852",
+    "part": 14,
+    "step": 2852,
+    "section": "USER ACTIVITY HISTORY",
+    "requirement": "Preserve User Activity History after User deactivation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2853",
+    "part": 14,
+    "step": 2853,
+    "section": "USER ACTIVITY HISTORY",
+    "requirement": "Do not expose protected authentication information in audit records.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2854",
+    "part": 14,
+    "step": 2854,
+    "section": "TRANSACTION HISTORY AND ATTRIBUTION",
+    "requirement": "Preserve original transaction identities.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2855",
+    "part": 14,
+    "step": 2855,
+    "section": "TRANSACTION HISTORY AND ATTRIBUTION",
+    "requirement": "Preserve original transaction ownership.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2856",
+    "part": 14,
+    "step": 2856,
+    "section": "TRANSACTION HISTORY AND ATTRIBUTION",
+    "requirement": "Preserve the actual transaction operator.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2857",
+    "part": 14,
+    "step": 2857,
+    "section": "TRANSACTION HISTORY AND ATTRIBUTION",
+    "requirement": "Preserve the applicable Profile identity.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2858",
+    "part": 14,
+    "step": 2858,
+    "section": "TRANSACTION HISTORY AND ATTRIBUTION",
+    "requirement": "Preserve the active operational Department at transaction creation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2859",
+    "part": 14,
+    "step": 2859,
+    "section": "TRANSACTION HISTORY AND ATTRIBUTION",
+    "requirement": "Preserve the applicable transaction recipient Department.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2860",
+    "part": 14,
+    "step": 2860,
+    "section": "TRANSACTION HISTORY AND ATTRIBUTION",
+    "requirement": "Preserve applicable historical Department names and IDs.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2861",
+    "part": 14,
+    "step": 2861,
+    "section": "TRANSACTION HISTORY AND ATTRIBUTION",
+    "requirement": "Preserve applicable historical business rule versions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2862",
+    "part": 14,
+    "step": 2862,
+    "section": "TRANSACTION HISTORY AND ATTRIBUTION",
+    "requirement": "Preserve original Book Issue and Return references.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2863",
+    "part": 14,
+    "step": 2863,
+    "section": "TRANSACTION HISTORY AND ATTRIBUTION",
+    "requirement": "Preserve original Period snapshots.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2864",
+    "part": 14,
+    "step": 2864,
+    "section": "TRANSACTION HISTORY AND ATTRIBUTION",
+    "requirement": "Preserve original Commission and Allowance calculations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2865",
+    "part": 14,
+    "step": 2865,
+    "section": "TRANSACTION HISTORY AND ATTRIBUTION",
+    "requirement": "Preserve original Category calculation context.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2866",
+    "part": 14,
+    "step": 2866,
+    "section": "TRANSACTION HISTORY AND ATTRIBUTION",
+    "requirement": "Preserve original Customer ownership and collection attribution.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2867",
+    "part": 14,
+    "step": 2867,
+    "section": "TRANSACTION HISTORY AND ATTRIBUTION",
+    "requirement": "Preserve original Handover completion attribution.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2868",
+    "part": 14,
+    "step": 2868,
+    "section": "TRANSACTION HISTORY AND ATTRIBUTION",
+    "requirement": "Do not rewrite completed historical transactions during Department Switching.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2869",
+    "part": 14,
+    "step": 2869,
+    "section": "TRANSACTION HISTORY AND ATTRIBUTION",
+    "requirement": "Do not rewrite completed historical transactions during Department reassignment.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2870",
+    "part": 14,
+    "step": 2870,
+    "section": "TRANSACTION HISTORY AND ATTRIBUTION",
+    "requirement": "Preserve authorized correction History without silently overwriting original records.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2871",
+    "part": 14,
+    "step": 2871,
+    "section": "FINANCIAL AND INVENTORY DATA INTEGRITY",
+    "requirement": "Preserve all existing valid financial records.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2872",
+    "part": 14,
+    "step": 2872,
+    "section": "FINANCIAL AND INVENTORY DATA INTEGRITY",
+    "requirement": "Preserve all existing valid Inventory records.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2873",
+    "part": 14,
+    "step": 2873,
+    "section": "FINANCIAL AND INVENTORY DATA INTEGRITY",
+    "requirement": "Preserve applicable People and Profile relationships.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2874",
+    "part": 14,
+    "step": 2874,
+    "section": "FINANCIAL AND INVENTORY DATA INTEGRITY",
+    "requirement": "Preserve applicable Book Type and Serial Number relationships.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2875",
+    "part": 14,
+    "step": 2875,
+    "section": "FINANCIAL AND INVENTORY DATA INTEGRITY",
+    "requirement": "Preserve applicable Physical Book Issue and Return relationships.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2876",
+    "part": 14,
+    "step": 2876,
+    "section": "FINANCIAL AND INVENTORY DATA INTEGRITY",
+    "requirement": "Preserve applicable Digital Book and Leaf Number relationships.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2877",
+    "part": 14,
+    "step": 2877,
+    "section": "FINANCIAL AND INVENTORY DATA INTEGRITY",
+    "requirement": "Preserve applicable Box and Customer relationships.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2878",
+    "part": 14,
+    "step": 2878,
+    "section": "FINANCIAL AND INVENTORY DATA INTEGRITY",
+    "requirement": "Preserve applicable outstanding Book quantities.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2879",
+    "part": 14,
+    "step": 2879,
+    "section": "FINANCIAL AND INVENTORY DATA INTEGRITY",
+    "requirement": "Preserve applicable Type-wise replacement eligibility.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2880",
+    "part": 14,
+    "step": 2880,
+    "section": "FINANCIAL AND INVENTORY DATA INTEGRITY",
+    "requirement": "Preserve applicable Cash and Bank balances.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2881",
+    "part": 14,
+    "step": 2881,
+    "section": "FINANCIAL AND INVENTORY DATA INTEGRITY",
+    "requirement": "Preserve applicable Balance and Advance amounts.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2882",
+    "part": 14,
+    "step": 2882,
+    "section": "FINANCIAL AND INVENTORY DATA INTEGRITY",
+    "requirement": "Preserve applicable Payment and Voucher relationships.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2883",
+    "part": 14,
+    "step": 2883,
+    "section": "FINANCIAL AND INVENTORY DATA INTEGRITY",
+    "requirement": "Preserve applicable Handover relationships.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2884",
+    "part": 14,
+    "step": 2884,
+    "section": "FINANCIAL AND INVENTORY DATA INTEGRITY",
+    "requirement": "Prevent duplicate financial entries.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2885",
+    "part": 14,
+    "step": 2885,
+    "section": "FINANCIAL AND INVENTORY DATA INTEGRITY",
+    "requirement": "Prevent duplicate Inventory entries.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2886",
+    "part": 14,
+    "step": 2886,
+    "section": "FINANCIAL AND INVENTORY DATA INTEGRITY",
+    "requirement": "Prevent duplicate Customer records.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2887",
+    "part": 14,
+    "step": 2887,
+    "section": "FINANCIAL AND INVENTORY DATA INTEGRITY",
+    "requirement": "Prevent duplicate Book Return processing.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2888",
+    "part": 14,
+    "step": 2888,
+    "section": "FINANCIAL AND INVENTORY DATA INTEGRITY",
+    "requirement": "Prevent duplicate replacement credit generation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2889",
+    "part": 14,
+    "step": 2889,
+    "section": "FINANCIAL AND INVENTORY DATA INTEGRITY",
+    "requirement": "Prevent duplicate Handover completion.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2890",
+    "part": 14,
+    "step": 2890,
+    "section": "FINANCIAL AND INVENTORY DATA INTEGRITY",
+    "requirement": "Process interconnected financial and Inventory updates atomically wherever supported.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2891",
+    "part": 14,
+    "step": 2891,
+    "section": "FINANCIAL AND INVENTORY DATA INTEGRITY",
+    "requirement": "Preserve the original valid state when a protected transaction fails.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2892",
+    "part": 14,
+    "step": 2892,
+    "section": "DATA MIGRATION AND EXISTING RECORDS",
+    "requirement": "Review the actual existing data structure before implementing schema changes.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2893",
+    "part": 14,
+    "step": 2893,
+    "section": "DATA MIGRATION AND EXISTING RECORDS",
+    "requirement": "Identify affected record relationships.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2894",
+    "part": 14,
+    "step": 2894,
+    "section": "DATA MIGRATION AND EXISTING RECORDS",
+    "requirement": "Preserve existing valid records during data migration.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2895",
+    "part": 14,
+    "step": 2895,
+    "section": "DATA MIGRATION AND EXISTING RECORDS",
+    "requirement": "Preserve stable record identities during migration.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2896",
+    "part": 14,
+    "step": 2896,
+    "section": "DATA MIGRATION AND EXISTING RECORDS",
+    "requirement": "Preserve applicable historical Department assignments.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2897",
+    "part": 14,
+    "step": 2897,
+    "section": "DATA MIGRATION AND EXISTING RECORDS",
+    "requirement": "Preserve applicable historical financial information.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2898",
+    "part": 14,
+    "step": 2898,
+    "section": "DATA MIGRATION AND EXISTING RECORDS",
+    "requirement": "Preserve applicable historical Inventory information.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2899",
+    "part": 14,
+    "step": 2899,
+    "section": "DATA MIGRATION AND EXISTING RECORDS",
+    "requirement": "Do not silently delete records to resolve migration conflicts.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2900",
+    "part": 14,
+    "step": 2900,
+    "section": "DATA MIGRATION AND EXISTING RECORDS",
+    "requirement": "Do not fabricate missing historical values.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2901",
+    "part": 14,
+    "step": 2901,
+    "section": "DATA MIGRATION AND EXISTING RECORDS",
+    "requirement": "Identify unresolved migration conflicts for authorized review.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2902",
+    "part": 14,
+    "step": 2902,
+    "section": "DATA MIGRATION AND EXISTING RECORDS",
+    "requirement": "Support safe migration from existing single-Department User assignments to multiple Department assignments.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2903",
+    "part": 14,
+    "step": 2903,
+    "section": "DATA MIGRATION AND EXISTING RECORDS",
+    "requirement": "Preserve existing User and Profile identities during migration.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2904",
+    "part": 14,
+    "step": 2904,
+    "section": "DATA MIGRATION AND EXISTING RECORDS",
+    "requirement": "Preserve existing valid Department configurations unless explicitly instructed otherwise.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2905",
+    "part": 14,
+    "step": 2905,
+    "section": "DATA MIGRATION AND EXISTING RECORDS",
+    "requirement": "Create a recoverable backup before applying destructive or structural migration changes.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2906",
+    "part": 14,
+    "step": 2906,
+    "section": "BACKUP, RESTORE AND RECOVERY",
+    "requirement": "Preserve existing valid Backup functionality.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2907",
+    "part": 14,
+    "step": 2907,
+    "section": "BACKUP, RESTORE AND RECOVERY",
+    "requirement": "Preserve existing valid Restore functionality.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2908",
+    "part": 14,
+    "step": 2908,
+    "section": "BACKUP, RESTORE AND RECOVERY",
+    "requirement": "Include applicable User and Department configurations in authorized backups.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2909",
+    "part": 14,
+    "step": 2909,
+    "section": "BACKUP, RESTORE AND RECOVERY",
+    "requirement": "Include applicable Role and Permission configurations in authorized backups.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2910",
+    "part": 14,
+    "step": 2910,
+    "section": "BACKUP, RESTORE AND RECOVERY",
+    "requirement": "Include applicable financial and Inventory records.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2911",
+    "part": 14,
+    "step": 2911,
+    "section": "BACKUP, RESTORE AND RECOVERY",
+    "requirement": "Include applicable History and audit records.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2912",
+    "part": 14,
+    "step": 2912,
+    "section": "BACKUP, RESTORE AND RECOVERY",
+    "requirement": "Include applicable pending synchronization records.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2913",
+    "part": 14,
+    "step": 2913,
+    "section": "BACKUP, RESTORE AND RECOVERY",
+    "requirement": "Preserve stable record identities during restoration.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2914",
+    "part": 14,
+    "step": 2914,
+    "section": "BACKUP, RESTORE AND RECOVERY",
+    "requirement": "Validate backup compatibility before restoration.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2915",
+    "part": 14,
+    "step": 2915,
+    "section": "BACKUP, RESTORE AND RECOVERY",
+    "requirement": "Detect invalid or incomplete backup files.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2916",
+    "part": 14,
+    "step": 2916,
+    "section": "BACKUP, RESTORE AND RECOVERY",
+    "requirement": "Prevent unauthorized Backup and Restore operations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2917",
+    "part": 14,
+    "step": 2917,
+    "section": "BACKUP, RESTORE AND RECOVERY",
+    "requirement": "Protect sensitive backup contents.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2918",
+    "part": 14,
+    "step": 2918,
+    "section": "BACKUP, RESTORE AND RECOVERY",
+    "requirement": "Prevent restoration from silently creating duplicate transactions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2919",
+    "part": 14,
+    "step": 2919,
+    "section": "BACKUP, RESTORE AND RECOVERY",
+    "requirement": "Prevent restoration from bypassing current authorization requirements.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2920",
+    "part": 14,
+    "step": 2920,
+    "section": "BACKUP, RESTORE AND RECOVERY",
+    "requirement": "Preserve a recoverable state before replacing existing data.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2921",
+    "part": 14,
+    "step": 2921,
+    "section": "BACKUP, RESTORE AND RECOVERY",
+    "requirement": "Verify restored financial balances and Inventory relationships.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2922",
+    "part": 14,
+    "step": 2922,
+    "section": "BACKUP, RESTORE AND RECOVERY",
+    "requirement": "Report unsuccessful restoration accurately.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2923",
+    "part": 14,
+    "step": 2923,
+    "section": "OFFLINE FUNCTIONALITY",
+    "requirement": "Preserve existing valid offline functionality.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2924",
+    "part": 14,
+    "step": 2924,
+    "section": "OFFLINE FUNCTIONALITY",
+    "requirement": "Restrict offline operations to explicitly supported and authorized workflows.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2925",
+    "part": 14,
+    "step": 2925,
+    "section": "OFFLINE FUNCTIONALITY",
+    "requirement": "Do not allow offline operation to bypass Department restrictions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2926",
+    "part": 14,
+    "step": 2926,
+    "section": "OFFLINE FUNCTIONALITY",
+    "requirement": "Preserve the original User and active Department attribution of offline transactions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2927",
+    "part": 14,
+    "step": 2927,
+    "section": "OFFLINE FUNCTIONALITY",
+    "requirement": "Assign stable unique operation identities to pending offline transactions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2928",
+    "part": 14,
+    "step": 2928,
+    "section": "OFFLINE FUNCTIONALITY",
+    "requirement": "Preserve pending offline records in durable local storage where supported.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2929",
+    "part": 14,
+    "step": 2929,
+    "section": "OFFLINE FUNCTIONALITY",
+    "requirement": "Preserve pending offline records during ordinary Logout.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2930",
+    "part": 14,
+    "step": 2930,
+    "section": "OFFLINE FUNCTIONALITY",
+    "requirement": "Prevent another User from accessing unauthorized pending offline records.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2931",
+    "part": 14,
+    "step": 2931,
+    "section": "OFFLINE FUNCTIONALITY",
+    "requirement": "Preserve pending offline records during Department Switching.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2932",
+    "part": 14,
+    "step": 2932,
+    "section": "OFFLINE FUNCTIONALITY",
+    "requirement": "Distinguish locally saved records from server-confirmed records.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2933",
+    "part": 14,
+    "step": 2933,
+    "section": "OFFLINE FUNCTIONALITY",
+    "requirement": "Display applicable pending synchronization status.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2934",
+    "part": 14,
+    "step": 2934,
+    "section": "OFFLINE FUNCTIONALITY",
+    "requirement": "Do not represent unsynchronized records as successfully server-confirmed transactions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2935",
+    "part": 14,
+    "step": 2935,
+    "section": "OFFLINE FUNCTIONALITY",
+    "requirement": "Revalidate applicable authorization and transaction integrity before server acceptance.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2936",
+    "part": 14,
+    "step": 2936,
+    "section": "SYNCHRONIZATION AND CONFLICT HANDLING",
+    "requirement": "Preserve existing valid synchronization functionality.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2937",
+    "part": 14,
+    "step": 2937,
+    "section": "SYNCHRONIZATION AND CONFLICT HANDLING",
+    "requirement": "Synchronize pending transactions using their original unique operation identities.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2938",
+    "part": 14,
+    "step": 2938,
+    "section": "SYNCHRONIZATION AND CONFLICT HANDLING",
+    "requirement": "Preserve original User, Profile and Department attribution.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2939",
+    "part": 14,
+    "step": 2939,
+    "section": "SYNCHRONIZATION AND CONFLICT HANDLING",
+    "requirement": "Prevent duplicate processing during synchronization retries.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2940",
+    "part": 14,
+    "step": 2940,
+    "section": "SYNCHRONIZATION AND CONFLICT HANDLING",
+    "requirement": "Preserve pending records until successful server acknowledgment.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2941",
+    "part": 14,
+    "step": 2941,
+    "section": "SYNCHRONIZATION AND CONFLICT HANDLING",
+    "requirement": "Retry failed synchronization without duplicating confirmed transactions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2942",
+    "part": 14,
+    "step": 2942,
+    "section": "SYNCHRONIZATION AND CONFLICT HANDLING",
+    "requirement": "Detect applicable conflicting record versions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2943",
+    "part": 14,
+    "step": 2943,
+    "section": "SYNCHRONIZATION AND CONFLICT HANDLING",
+    "requirement": "Prevent silent overwriting of conflicting financial or Inventory records.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2944",
+    "part": 14,
+    "step": 2944,
+    "section": "SYNCHRONIZATION AND CONFLICT HANDLING",
+    "requirement": "Require authorized resolution of conflicts that cannot be safely reconciled.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2945",
+    "part": 14,
+    "step": 2945,
+    "section": "SYNCHRONIZATION AND CONFLICT HANDLING",
+    "requirement": "Preserve applicable synchronization and conflict resolution History.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2946",
+    "part": 14,
+    "step": 2946,
+    "section": "SYNCHRONIZATION AND CONFLICT HANDLING",
+    "requirement": "Prevent simultaneous operations from consuming the same available stock or replacement credit.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2947",
+    "part": 14,
+    "step": 2947,
+    "section": "SYNCHRONIZATION AND CONFLICT HANDLING",
+    "requirement": "Prevent simultaneous Handover completion from producing duplicate financial updates.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2948",
+    "part": 14,
+    "step": 2948,
+    "section": "SYNCHRONIZATION AND CONFLICT HANDLING",
+    "requirement": "Do not promise synchronization while the browser is closed unless the actual implementation supports it.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2949",
+    "part": 14,
+    "step": 2949,
+    "section": "SYNCHRONIZATION AND CONFLICT HANDLING",
+    "requirement": "Clearly identify unsupported server, offline or synchronization capabilities.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2950",
+    "part": 14,
+    "step": 2950,
+    "section": "FINAL SECURITY AND DATA SAFETY VALIDATION",
+    "requirement": "Verify authentication and session restrictions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2951",
+    "part": 14,
+    "step": 2951,
+    "section": "FINAL SECURITY AND DATA SAFETY VALIDATION",
+    "requirement": "Verify independent Department Applicability, User Access Permissions and Business Rules.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2952",
+    "part": 14,
+    "step": 2952,
+    "section": "FINAL SECURITY AND DATA SAFETY VALIDATION",
+    "requirement": "Verify protected operation-level authorization.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2953",
+    "part": 14,
+    "step": 2953,
+    "section": "FINAL SECURITY AND DATA SAFETY VALIDATION",
+    "requirement": "Verify exclusive Cashier Handover Done enforcement.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2954",
+    "part": 14,
+    "step": 2954,
+    "section": "FINAL SECURITY AND DATA SAFETY VALIDATION",
+    "requirement": "Verify historical transaction attribution and Department Switching security.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2955",
+    "part": 14,
+    "step": 2955,
+    "section": "FINAL SECURITY AND DATA SAFETY VALIDATION",
+    "requirement": "Verify financial and Inventory integrity during failed and repeated transactions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2956",
+    "part": 14,
+    "step": 2956,
+    "section": "FINAL SECURITY AND DATA SAFETY VALIDATION",
+    "requirement": "Verify data migration, Backup, Restore and Recovery using isolated test data.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2957",
+    "part": 14,
+    "step": 2957,
+    "section": "FINAL SECURITY AND DATA SAFETY VALIDATION",
+    "requirement": "Verify applicable offline operations and synchronization conflict handling.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2958",
+    "part": 14,
+    "step": 2958,
+    "section": "FINAL SECURITY AND DATA SAFETY VALIDATION",
+    "requirement": "Record unavailable backend, browser or multi-user tests as BLOCKED or PENDING with reasons.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2959",
+    "part": 14,
+    "step": 2959,
+    "section": "FINAL SECURITY AND DATA SAFETY VALIDATION",
+    "requirement": "Include every applicable security and data safety requirement in the cumulative Master Checklist.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P14-2960",
+    "part": 14,
+    "step": 2960,
+    "section": "FINAL SECURITY AND DATA SAFETY VALIDATION",
+    "requirement": "Do not declare the software fully secure, synchronized or verified without actual supporting test evidence.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  }
+]

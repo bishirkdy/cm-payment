@@ -1,0 +1,4502 @@
+[
+  {
+    "id": "CM-P15-2961",
+    "part": 15,
+    "step": 2961,
+    "section": "COMPLETE IMPLEMENTATION REQUIREMENTS",
+    "requirement": "Treat Parts 01 through 15 as one consolidated implementation specification.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-2962",
+    "part": 15,
+    "step": 2962,
+    "section": "COMPLETE IMPLEMENTATION REQUIREMENTS",
+    "requirement": "Implement all applicable requirements in the latest working version of CM CENTRE.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-2963",
+    "part": 15,
+    "step": 2963,
+    "section": "COMPLETE IMPLEMENTATION REQUIREMENTS",
+    "requirement": "Identify the actual latest working software before beginning implementation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-2964",
+    "part": 15,
+    "step": 2964,
+    "section": "COMPLETE IMPLEMENTATION REQUIREMENTS",
+    "requirement": "Review the complete existing software structure.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-2965",
+    "part": 15,
+    "step": 2965,
+    "section": "COMPLETE IMPLEMENTATION REQUIREMENTS",
+    "requirement": "Review all existing Main Tabs.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-2966",
+    "part": 15,
+    "step": 2966,
+    "section": "COMPLETE IMPLEMENTATION REQUIREMENTS",
+    "requirement": "Review all existing Sub Tabs.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-2967",
+    "part": 15,
+    "step": 2967,
+    "section": "COMPLETE IMPLEMENTATION REQUIREMENTS",
+    "requirement": "Review all existing Subheadings.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-2968",
+    "part": 15,
+    "step": 2968,
+    "section": "COMPLETE IMPLEMENTATION REQUIREMENTS",
+    "requirement": "Review all existing operational functions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-2969",
+    "part": 15,
+    "step": 2969,
+    "section": "COMPLETE IMPLEMENTATION REQUIREMENTS",
+    "requirement": "Review all existing background functions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-2970",
+    "part": 15,
+    "step": 2970,
+    "section": "COMPLETE IMPLEMENTATION REQUIREMENTS",
+    "requirement": "Review all existing data structures.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-2971",
+    "part": 15,
+    "step": 2971,
+    "section": "COMPLETE IMPLEMENTATION REQUIREMENTS",
+    "requirement": "Review all existing financial calculations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-2972",
+    "part": 15,
+    "step": 2972,
+    "section": "COMPLETE IMPLEMENTATION REQUIREMENTS",
+    "requirement": "Review all existing Inventory calculations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-2973",
+    "part": 15,
+    "step": 2973,
+    "section": "COMPLETE IMPLEMENTATION REQUIREMENTS",
+    "requirement": "Review all existing validation mechanisms.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-2974",
+    "part": 15,
+    "step": 2974,
+    "section": "COMPLETE IMPLEMENTATION REQUIREMENTS",
+    "requirement": "Review all existing module dependencies.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-2975",
+    "part": 15,
+    "step": 2975,
+    "section": "COMPLETE IMPLEMENTATION REQUIREMENTS",
+    "requirement": "Apply the latest explicit requirements where previous requirements conflict.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-2976",
+    "part": 15,
+    "step": 2976,
+    "section": "COMPLETE IMPLEMENTATION REQUIREMENTS",
+    "requirement": "Preserve unrelated existing valid functionality.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-2977",
+    "part": 15,
+    "step": 2977,
+    "section": "COMPLETE IMPLEMENTATION REQUIREMENTS",
+    "requirement": "Do not implement the requirements exclusively at the visible interface level.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-2978",
+    "part": 15,
+    "step": 2978,
+    "section": "COMPLETE IMPLEMENTATION REQUIREMENTS",
+    "requirement": "Update all affected underlying functions and data relationships.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-2979",
+    "part": 15,
+    "step": 2979,
+    "section": "COMPLETE IMPLEMENTATION REQUIREMENTS",
+    "requirement": "Do not silently omit requirements that are difficult to implement.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-2980",
+    "part": 15,
+    "step": 2980,
+    "section": "COMPLETE IMPLEMENTATION REQUIREMENTS",
+    "requirement": "Identify unresolved requirements and implementation blockers accurately.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-2981",
+    "part": 15,
+    "step": 2981,
+    "section": "CUMULATIVE MASTER CHECKLIST",
+    "requirement": "Retrieve the latest available original Master Checklist.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-2982",
+    "part": 15,
+    "step": 2982,
+    "section": "CUMULATIVE MASTER CHECKLIST",
+    "requirement": "Preserve all existing valid checklist entries.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-2983",
+    "part": 15,
+    "step": 2983,
+    "section": "CUMULATIVE MASTER CHECKLIST",
+    "requirement": "Preserve existing checklist Step IDs.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-2984",
+    "part": 15,
+    "step": 2984,
+    "section": "CUMULATIVE MASTER CHECKLIST",
+    "requirement": "Preserve existing checklist requirement references.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-2985",
+    "part": 15,
+    "step": 2985,
+    "section": "CUMULATIVE MASTER CHECKLIST",
+    "requirement": "Preserve existing checklist verification evidence.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-2986",
+    "part": 15,
+    "step": 2986,
+    "section": "CUMULATIVE MASTER CHECKLIST",
+    "requirement": "Preserve existing checklist correction history.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-2987",
+    "part": 15,
+    "step": 2987,
+    "section": "CUMULATIVE MASTER CHECKLIST",
+    "requirement": "Preserve existing checklist status information as historical evidence.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-2988",
+    "part": 15,
+    "step": 2988,
+    "section": "CUMULATIVE MASTER CHECKLIST",
+    "requirement": "Add every applicable new requirement from Parts 01 through 15.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-2989",
+    "part": 15,
+    "step": 2989,
+    "section": "CUMULATIVE MASTER CHECKLIST",
+    "requirement": "Do not replace the existing cumulative Master Checklist with a smaller unrelated checklist.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-2990",
+    "part": 15,
+    "step": 2990,
+    "section": "CUMULATIVE MASTER CHECKLIST",
+    "requirement": "Do not remove previously identified issues merely because new requirements have been added.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-2991",
+    "part": 15,
+    "step": 2991,
+    "section": "CUMULATIVE MASTER CHECKLIST",
+    "requirement": "Identify duplicate checklist entries without losing requirement coverage.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-2992",
+    "part": 15,
+    "step": 2992,
+    "section": "CUMULATIVE MASTER CHECKLIST",
+    "requirement": "Link related checklist entries where appropriate.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-2993",
+    "part": 15,
+    "step": 2993,
+    "section": "CUMULATIVE MASTER CHECKLIST",
+    "requirement": "Maintain traceability between implementation requirements and checklist entries.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-2994",
+    "part": 15,
+    "step": 2994,
+    "section": "CUMULATIVE MASTER CHECKLIST",
+    "requirement": "Maintain traceability between checklist entries and actual affected software functions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-2995",
+    "part": 15,
+    "step": 2995,
+    "section": "CUMULATIVE MASTER CHECKLIST",
+    "requirement": "Maintain traceability between checklist entries and verification evidence.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-2996",
+    "part": 15,
+    "step": 2996,
+    "section": "CUMULATIVE MASTER CHECKLIST",
+    "requirement": "Calculate the actual checklist total from the completed checklist.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-2997",
+    "part": 15,
+    "step": 2997,
+    "section": "CUMULATIVE MASTER CHECKLIST",
+    "requirement": "Do not invent checklist totals.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-2998",
+    "part": 15,
+    "step": 2998,
+    "section": "CUMULATIVE MASTER CHECKLIST",
+    "requirement": "Do not artificially increase checklist totals using unnecessary duplicate entries.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-2999",
+    "part": 15,
+    "step": 2999,
+    "section": "CUMULATIVE MASTER CHECKLIST",
+    "requirement": "If the original Master Checklist is unavailable, report that limitation before claiming cumulative coverage.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3000",
+    "part": 15,
+    "step": 3000,
+    "section": "CUMULATIVE MASTER CHECKLIST",
+    "requirement": "Do not claim complete historical checklist coverage without comparing the actual available checklist.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3001",
+    "part": 15,
+    "step": 3001,
+    "section": "COMPLETE SOFTWARE COVERAGE",
+    "requirement": "Include every actual Main Tab in the Master Checklist.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3002",
+    "part": 15,
+    "step": 3002,
+    "section": "COMPLETE SOFTWARE COVERAGE",
+    "requirement": "Include every actual Sub Tab.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3003",
+    "part": 15,
+    "step": 3003,
+    "section": "COMPLETE SOFTWARE COVERAGE",
+    "requirement": "Include every actual Subheading.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3004",
+    "part": 15,
+    "step": 3004,
+    "section": "COMPLETE SOFTWARE COVERAGE",
+    "requirement": "Include every applicable operational button.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3005",
+    "part": 15,
+    "step": 3005,
+    "section": "COMPLETE SOFTWARE COVERAGE",
+    "requirement": "Include every applicable input field.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3006",
+    "part": 15,
+    "step": 3006,
+    "section": "COMPLETE SOFTWARE COVERAGE",
+    "requirement": "Include every applicable dropdown.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3007",
+    "part": 15,
+    "step": 3007,
+    "section": "COMPLETE SOFTWARE COVERAGE",
+    "requirement": "Include every applicable checkbox.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3008",
+    "part": 15,
+    "step": 3008,
+    "section": "COMPLETE SOFTWARE COVERAGE",
+    "requirement": "Include every applicable search field.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3009",
+    "part": 15,
+    "step": 3009,
+    "section": "COMPLETE SOFTWARE COVERAGE",
+    "requirement": "Include every applicable filter.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3010",
+    "part": 15,
+    "step": 3010,
+    "section": "COMPLETE SOFTWARE COVERAGE",
+    "requirement": "Include every applicable date selection function.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3011",
+    "part": 15,
+    "step": 3011,
+    "section": "COMPLETE SOFTWARE COVERAGE",
+    "requirement": "Include every applicable keyboard navigation function.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3012",
+    "part": 15,
+    "step": 3012,
+    "section": "COMPLETE SOFTWARE COVERAGE",
+    "requirement": "Include every applicable background function.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3013",
+    "part": 15,
+    "step": 3013,
+    "section": "COMPLETE SOFTWARE COVERAGE",
+    "requirement": "Include every applicable calculation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3014",
+    "part": 15,
+    "step": 3014,
+    "section": "COMPLETE SOFTWARE COVERAGE",
+    "requirement": "Include every applicable validation rule.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3015",
+    "part": 15,
+    "step": 3015,
+    "section": "COMPLETE SOFTWARE COVERAGE",
+    "requirement": "Include every applicable data relationship.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3016",
+    "part": 15,
+    "step": 3016,
+    "section": "COMPLETE SOFTWARE COVERAGE",
+    "requirement": "Include every applicable permission restriction.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3017",
+    "part": 15,
+    "step": 3017,
+    "section": "COMPLETE SOFTWARE COVERAGE",
+    "requirement": "Include every applicable Department business rule.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3018",
+    "part": 15,
+    "step": 3018,
+    "section": "COMPLETE SOFTWARE COVERAGE",
+    "requirement": "Include every applicable History function.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3019",
+    "part": 15,
+    "step": 3019,
+    "section": "COMPLETE SOFTWARE COVERAGE",
+    "requirement": "Include every applicable Report function.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3020",
+    "part": 15,
+    "step": 3020,
+    "section": "COMPLETE SOFTWARE COVERAGE",
+    "requirement": "Include every applicable Print function.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3021",
+    "part": 15,
+    "step": 3021,
+    "section": "COMPLETE SOFTWARE COVERAGE",
+    "requirement": "Include every applicable Download function.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3022",
+    "part": 15,
+    "step": 3022,
+    "section": "COMPLETE SOFTWARE COVERAGE",
+    "requirement": "Include every applicable Share function.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3023",
+    "part": 15,
+    "step": 3023,
+    "section": "COMPLETE SOFTWARE COVERAGE",
+    "requirement": "Include every applicable offline function.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3024",
+    "part": 15,
+    "step": 3024,
+    "section": "COMPLETE SOFTWARE COVERAGE",
+    "requirement": "Include every applicable synchronization function.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3025",
+    "part": 15,
+    "step": 3025,
+    "section": "COMPLETE SOFTWARE COVERAGE",
+    "requirement": "Include every applicable Backup and Restore function.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3026",
+    "part": 15,
+    "step": 3026,
+    "section": "COMPLETE SOFTWARE COVERAGE",
+    "requirement": "Include every applicable recovery function.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3027",
+    "part": 15,
+    "step": 3027,
+    "section": "COMPLETE SOFTWARE COVERAGE",
+    "requirement": "Include actual source-code functions and dependencies relevant to the requirements.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3028",
+    "part": 15,
+    "step": 3028,
+    "section": "COMPLETE SOFTWARE COVERAGE",
+    "requirement": "Identify untested software areas instead of excluding them from the checklist.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3029",
+    "part": 15,
+    "step": 3029,
+    "section": "CHECKLIST STRUCTURE",
+    "requirement": "Assign a stable unique Step ID to every independent checklist test.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3030",
+    "part": 15,
+    "step": 3030,
+    "section": "CHECKLIST STRUCTURE",
+    "requirement": "Record the applicable requirement number.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3031",
+    "part": 15,
+    "step": 3031,
+    "section": "CHECKLIST STRUCTURE",
+    "requirement": "Record the applicable software module.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3032",
+    "part": 15,
+    "step": 3032,
+    "section": "CHECKLIST STRUCTURE",
+    "requirement": "Record the applicable Sub Tab or function.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3033",
+    "part": 15,
+    "step": 3033,
+    "section": "CHECKLIST STRUCTURE",
+    "requirement": "Record the applicable Department.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3034",
+    "part": 15,
+    "step": 3034,
+    "section": "CHECKLIST STRUCTURE",
+    "requirement": "Record the applicable User permission context.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3035",
+    "part": 15,
+    "step": 3035,
+    "section": "CHECKLIST STRUCTURE",
+    "requirement": "Record the applicable source-code reference where available.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3036",
+    "part": 15,
+    "step": 3036,
+    "section": "CHECKLIST STRUCTURE",
+    "requirement": "Record the required test procedure.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3037",
+    "part": 15,
+    "step": 3037,
+    "section": "CHECKLIST STRUCTURE",
+    "requirement": "Record the expected result.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3038",
+    "part": 15,
+    "step": 3038,
+    "section": "CHECKLIST STRUCTURE",
+    "requirement": "Record the actual observed result.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3039",
+    "part": 15,
+    "step": 3039,
+    "section": "CHECKLIST STRUCTURE",
+    "requirement": "Record the current verification status.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3040",
+    "part": 15,
+    "step": 3040,
+    "section": "CHECKLIST STRUCTURE",
+    "requirement": "Record the applicable error or failure description.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3041",
+    "part": 15,
+    "step": 3041,
+    "section": "CHECKLIST STRUCTURE",
+    "requirement": "Record the applicable correction.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3042",
+    "part": 15,
+    "step": 3042,
+    "section": "CHECKLIST STRUCTURE",
+    "requirement": "Record the applicable retest result.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3043",
+    "part": 15,
+    "step": 3043,
+    "section": "CHECKLIST STRUCTURE",
+    "requirement": "Record the applicable verification evidence.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3044",
+    "part": 15,
+    "step": 3044,
+    "section": "CHECKLIST STRUCTURE",
+    "requirement": "Record the applicable tested software version.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3045",
+    "part": 15,
+    "step": 3045,
+    "section": "CHECKLIST STRUCTURE",
+    "requirement": "Record the applicable test environment.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3046",
+    "part": 15,
+    "step": 3046,
+    "section": "CHECKLIST STRUCTURE",
+    "requirement": "Record the actual test date and time.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3047",
+    "part": 15,
+    "step": 3047,
+    "section": "CHECKLIST STRUCTURE",
+    "requirement": "Record the actual time taken for testing and correction where measured.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3048",
+    "part": 15,
+    "step": 3048,
+    "section": "CHECKLIST STRUCTURE",
+    "requirement": "Do not fabricate test evidence or time measurements.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3049",
+    "part": 15,
+    "step": 3049,
+    "section": "CHECKLIST STATUS MANAGEMENT",
+    "requirement": "Support PASS status.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3050",
+    "part": 15,
+    "step": 3050,
+    "section": "CHECKLIST STATUS MANAGEMENT",
+    "requirement": "Support FAIL status.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3051",
+    "part": 15,
+    "step": 3051,
+    "section": "CHECKLIST STATUS MANAGEMENT",
+    "requirement": "Support RECHECK status.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3052",
+    "part": 15,
+    "step": 3052,
+    "section": "CHECKLIST STATUS MANAGEMENT",
+    "requirement": "Support BLOCKED status.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3053",
+    "part": 15,
+    "step": 3053,
+    "section": "CHECKLIST STATUS MANAGEMENT",
+    "requirement": "Support PENDING status.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3054",
+    "part": 15,
+    "step": 3054,
+    "section": "CHECKLIST STATUS MANAGEMENT",
+    "requirement": "Assign PASS only after actual successful verification.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3055",
+    "part": 15,
+    "step": 3055,
+    "section": "CHECKLIST STATUS MANAGEMENT",
+    "requirement": "Assign FAIL when an executed test produces an incorrect result.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3056",
+    "part": 15,
+    "step": 3056,
+    "section": "CHECKLIST STATUS MANAGEMENT",
+    "requirement": "Assign RECHECK when a previously tested function requires verification again.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3057",
+    "part": 15,
+    "step": 3057,
+    "section": "CHECKLIST STATUS MANAGEMENT",
+    "requirement": "Assign BLOCKED when an external dependency prevents verification.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3058",
+    "part": 15,
+    "step": 3058,
+    "section": "CHECKLIST STATUS MANAGEMENT",
+    "requirement": "Assign PENDING when verification has not yet been performed.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3059",
+    "part": 15,
+    "step": 3059,
+    "section": "CHECKLIST STATUS MANAGEMENT",
+    "requirement": "Record the reason for every BLOCKED item.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3060",
+    "part": 15,
+    "step": 3060,
+    "section": "CHECKLIST STATUS MANAGEMENT",
+    "requirement": "Record the reason for every FAIL item.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3061",
+    "part": 15,
+    "step": 3061,
+    "section": "CHECKLIST STATUS MANAGEMENT",
+    "requirement": "Record the reason for every RECHECK item.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3062",
+    "part": 15,
+    "step": 3062,
+    "section": "CHECKLIST STATUS MANAGEMENT",
+    "requirement": "Do not automatically mark untested requirements as PASS.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3063",
+    "part": 15,
+    "step": 3063,
+    "section": "CHECKLIST STATUS MANAGEMENT",
+    "requirement": "Do not treat successful source-code inspection as proof of complete runtime functionality.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3064",
+    "part": 15,
+    "step": 3064,
+    "section": "CHECKLIST STATUS MANAGEMENT",
+    "requirement": "Do not treat successful syntax validation as proof of correct business calculations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3065",
+    "part": 15,
+    "step": 3065,
+    "section": "CHECKLIST STATUS MANAGEMENT",
+    "requirement": "Do not treat a visible interface as proof of actual permission enforcement.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3066",
+    "part": 15,
+    "step": 3066,
+    "section": "CHECKLIST STATUS MANAGEMENT",
+    "requirement": "Preserve previous test results as historical evidence.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3067",
+    "part": 15,
+    "step": 3067,
+    "section": "CHECKLIST STATUS MANAGEMENT",
+    "requirement": "Update the current status after actual retesting.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3068",
+    "part": 15,
+    "step": 3068,
+    "section": "CHECKLIST PROGRESS MANAGEMENT",
+    "requirement": "Display the actual total number of checklist entries.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3069",
+    "part": 15,
+    "step": 3069,
+    "section": "CHECKLIST PROGRESS MANAGEMENT",
+    "requirement": "Display the actual PASS count.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3070",
+    "part": 15,
+    "step": 3070,
+    "section": "CHECKLIST PROGRESS MANAGEMENT",
+    "requirement": "Display the actual FAIL count.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3071",
+    "part": 15,
+    "step": 3071,
+    "section": "CHECKLIST PROGRESS MANAGEMENT",
+    "requirement": "Display the actual RECHECK count.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3072",
+    "part": 15,
+    "step": 3072,
+    "section": "CHECKLIST PROGRESS MANAGEMENT",
+    "requirement": "Display the actual BLOCKED count.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3073",
+    "part": 15,
+    "step": 3073,
+    "section": "CHECKLIST PROGRESS MANAGEMENT",
+    "requirement": "Display the actual PENDING count.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3074",
+    "part": 15,
+    "step": 3074,
+    "section": "CHECKLIST PROGRESS MANAGEMENT",
+    "requirement": "Calculate completion progress from actual checklist statuses.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3075",
+    "part": 15,
+    "step": 3075,
+    "section": "CHECKLIST PROGRESS MANAGEMENT",
+    "requirement": "Distinguish testing progress from successful verification progress.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3076",
+    "part": 15,
+    "step": 3076,
+    "section": "CHECKLIST PROGRESS MANAGEMENT",
+    "requirement": "Display the number of remaining unresolved tests.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3077",
+    "part": 15,
+    "step": 3077,
+    "section": "CHECKLIST PROGRESS MANAGEMENT",
+    "requirement": "Display the number of remaining failed tests.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3078",
+    "part": 15,
+    "step": 3078,
+    "section": "CHECKLIST PROGRESS MANAGEMENT",
+    "requirement": "Provide applicable checklist status filters.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3079",
+    "part": 15,
+    "step": 3079,
+    "section": "CHECKLIST PROGRESS MANAGEMENT",
+    "requirement": "Provide an All status filter.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3080",
+    "part": 15,
+    "step": 3080,
+    "section": "CHECKLIST PROGRESS MANAGEMENT",
+    "requirement": "Provide Previous and Next checklist navigation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3081",
+    "part": 15,
+    "step": 3081,
+    "section": "CHECKLIST PROGRESS MANAGEMENT",
+    "requirement": "Preserve checklist progress between authorized sessions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3082",
+    "part": 15,
+    "step": 3082,
+    "section": "CHECKLIST PROGRESS MANAGEMENT",
+    "requirement": "Provide applicable checklist progress export functionality.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3083",
+    "part": 15,
+    "step": 3083,
+    "section": "CHECKLIST PROGRESS MANAGEMENT",
+    "requirement": "Preserve applicable JSON progress export.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3084",
+    "part": 15,
+    "step": 3084,
+    "section": "CHECKLIST PROGRESS MANAGEMENT",
+    "requirement": "Preserve checklist evidence during export and restoration.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3085",
+    "part": 15,
+    "step": 3085,
+    "section": "CHECKLIST PROGRESS MANAGEMENT",
+    "requirement": "Do not report 100 percent successful verification while unresolved tests remain.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3086",
+    "part": 15,
+    "step": 3086,
+    "section": "TEST ENVIRONMENT AND DATA SAFETY",
+    "requirement": "Create a safe test environment before executing destructive tests.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3087",
+    "part": 15,
+    "step": 3087,
+    "section": "TEST ENVIRONMENT AND DATA SAFETY",
+    "requirement": "Preserve the original working software.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3088",
+    "part": 15,
+    "step": 3088,
+    "section": "TEST ENVIRONMENT AND DATA SAFETY",
+    "requirement": "Preserve the original production data.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3089",
+    "part": 15,
+    "step": 3089,
+    "section": "TEST ENVIRONMENT AND DATA SAFETY",
+    "requirement": "Create a recoverable backup before structural changes.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3090",
+    "part": 15,
+    "step": 3090,
+    "section": "TEST ENVIRONMENT AND DATA SAFETY",
+    "requirement": "Use isolated test records for financial testing.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3091",
+    "part": 15,
+    "step": 3091,
+    "section": "TEST ENVIRONMENT AND DATA SAFETY",
+    "requirement": "Use isolated test records for Inventory testing.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3092",
+    "part": 15,
+    "step": 3092,
+    "section": "TEST ENVIRONMENT AND DATA SAFETY",
+    "requirement": "Use isolated test records for Department permission testing.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3093",
+    "part": 15,
+    "step": 3093,
+    "section": "TEST ENVIRONMENT AND DATA SAFETY",
+    "requirement": "Use isolated test records for destructive operations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3094",
+    "part": 15,
+    "step": 3094,
+    "section": "TEST ENVIRONMENT AND DATA SAFETY",
+    "requirement": "Do not create unnecessary test transactions in live production records.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3095",
+    "part": 15,
+    "step": 3095,
+    "section": "TEST ENVIRONMENT AND DATA SAFETY",
+    "requirement": "Do not delete live records merely to simplify testing.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3096",
+    "part": 15,
+    "step": 3096,
+    "section": "TEST ENVIRONMENT AND DATA SAFETY",
+    "requirement": "Do not assume that an empty software interface proves the database contains no records.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3097",
+    "part": 15,
+    "step": 3097,
+    "section": "TEST ENVIRONMENT AND DATA SAFETY",
+    "requirement": "Verify the actual available data state.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3098",
+    "part": 15,
+    "step": 3098,
+    "section": "TEST ENVIRONMENT AND DATA SAFETY",
+    "requirement": "Preserve existing valid records during testing.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3099",
+    "part": 15,
+    "step": 3099,
+    "section": "TEST ENVIRONMENT AND DATA SAFETY",
+    "requirement": "Restore the isolated test environment where necessary.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3100",
+    "part": 15,
+    "step": 3100,
+    "section": "TEST ENVIRONMENT AND DATA SAFETY",
+    "requirement": "Record the actual environment used for every relevant test.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3101",
+    "part": 15,
+    "step": 3101,
+    "section": "DEPARTMENT CONFIGURATION TESTING",
+    "requirement": "Test authorized Department creation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3102",
+    "part": 15,
+    "step": 3102,
+    "section": "DEPARTMENT CONFIGURATION TESTING",
+    "requirement": "Test Department name changes.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3103",
+    "part": 15,
+    "step": 3103,
+    "section": "DEPARTMENT CONFIGURATION TESTING",
+    "requirement": "Test Department configuration preservation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3104",
+    "part": 15,
+    "step": 3104,
+    "section": "DEPARTMENT CONFIGURATION TESTING",
+    "requirement": "Test Department activation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3105",
+    "part": 15,
+    "step": 3105,
+    "section": "DEPARTMENT CONFIGURATION TESTING",
+    "requirement": "Test Department archiving.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3106",
+    "part": 15,
+    "step": 3106,
+    "section": "DEPARTMENT CONFIGURATION TESTING",
+    "requirement": "Test Department reactivation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3107",
+    "part": 15,
+    "step": 3107,
+    "section": "DEPARTMENT CONFIGURATION TESTING",
+    "requirement": "Test Department deletion restrictions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3108",
+    "part": 15,
+    "step": 3108,
+    "section": "DEPARTMENT CONFIGURATION TESTING",
+    "requirement": "Test Department dependency validation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3109",
+    "part": 15,
+    "step": 3109,
+    "section": "DEPARTMENT CONFIGURATION TESTING",
+    "requirement": "Test Profile Department reassignment.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3110",
+    "part": 15,
+    "step": 3110,
+    "section": "DEPARTMENT CONFIGURATION TESTING",
+    "requirement": "Test historical Department information preservation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3111",
+    "part": 15,
+    "step": 3111,
+    "section": "DEPARTMENT CONFIGURATION TESTING",
+    "requirement": "Test automatic application of the Other Department default configuration.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3112",
+    "part": 15,
+    "step": 3112,
+    "section": "DEPARTMENT CONFIGURATION TESTING",
+    "requirement": "Test independent Department Applicability.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3113",
+    "part": 15,
+    "step": 3113,
+    "section": "DEPARTMENT CONFIGURATION TESTING",
+    "requirement": "Test independent User Access Permissions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3114",
+    "part": 15,
+    "step": 3114,
+    "section": "DEPARTMENT CONFIGURATION TESTING",
+    "requirement": "Test independent Department Business Rules.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3115",
+    "part": 15,
+    "step": 3115,
+    "section": "DEPARTMENT CONFIGURATION TESTING",
+    "requirement": "Test parent and child permission relationships.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3116",
+    "part": 15,
+    "step": 3116,
+    "section": "DEPARTMENT CONFIGURATION TESTING",
+    "requirement": "Test authorized Custom Access configurations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3117",
+    "part": 15,
+    "step": 3117,
+    "section": "DEPARTMENT CONFIGURATION TESTING",
+    "requirement": "Test unauthorized Department configuration changes.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3118",
+    "part": 15,
+    "step": 3118,
+    "section": "FIELD EXECUTIVE AND PRO TESTING",
+    "requirement": "Test Field Executive Profile access independently.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3119",
+    "part": 15,
+    "step": 3119,
+    "section": "FIELD EXECUTIVE AND PRO TESTING",
+    "requirement": "Test PRO Profile access independently.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3120",
+    "part": 15,
+    "step": 3120,
+    "section": "FIELD EXECUTIVE AND PRO TESTING",
+    "requirement": "Test direct access to the User's own Profile.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3121",
+    "part": 15,
+    "step": 3121,
+    "section": "FIELD EXECUTIVE AND PRO TESTING",
+    "requirement": "Test restrictions on general People and Profile access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3122",
+    "part": 15,
+    "step": 3122,
+    "section": "FIELD EXECUTIVE AND PRO TESTING",
+    "requirement": "Test applicable View Only Profile sections.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3123",
+    "part": 15,
+    "step": 3123,
+    "section": "FIELD EXECUTIVE AND PRO TESTING",
+    "requirement": "Test authorized Boxes operations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3124",
+    "part": 15,
+    "step": 3124,
+    "section": "FIELD EXECUTIVE AND PRO TESTING",
+    "requirement": "Test SLR operational restrictions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3125",
+    "part": 15,
+    "step": 3125,
+    "section": "FIELD EXECUTIVE AND PRO TESTING",
+    "requirement": "Test SLR Profile applicability.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3126",
+    "part": 15,
+    "step": 3126,
+    "section": "FIELD EXECUTIVE AND PRO TESTING",
+    "requirement": "Test special Calendar access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3127",
+    "part": 15,
+    "step": 3127,
+    "section": "FIELD EXECUTIVE AND PRO TESTING",
+    "requirement": "Test applicable Calendar warning colours.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3128",
+    "part": 15,
+    "step": 3128,
+    "section": "FIELD EXECUTIVE AND PRO TESTING",
+    "requirement": "Test applicable Calendar overdue colours.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3129",
+    "part": 15,
+    "step": 3129,
+    "section": "FIELD EXECUTIVE AND PRO TESTING",
+    "requirement": "Test the complete Physical Book Return requirement.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3130",
+    "part": 15,
+    "step": 3130,
+    "section": "FIELD EXECUTIVE AND PRO TESTING",
+    "requirement": "Test blocking normal Issue when one outstanding Book remains.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3131",
+    "part": 15,
+    "step": 3131,
+    "section": "FIELD EXECUTIVE AND PRO TESTING",
+    "requirement": "Test authorized Urgent Issue.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3132",
+    "part": 15,
+    "step": 3132,
+    "section": "FIELD EXECUTIVE AND PRO TESTING",
+    "requirement": "Test preservation of original Issue Dates.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3133",
+    "part": 15,
+    "step": 3133,
+    "section": "FIELD EXECUTIVE AND PRO TESTING",
+    "requirement": "Test Period One's 40-day deadline.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3134",
+    "part": 15,
+    "step": 3134,
+    "section": "FIELD EXECUTIVE AND PRO TESTING",
+    "requirement": "Test Period Two's 70-day deadline.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3135",
+    "part": 15,
+    "step": 3135,
+    "section": "FIELD EXECUTIVE AND PRO TESTING",
+    "requirement": "Test the exact applicable deadline boundary.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3136",
+    "part": 15,
+    "step": 3136,
+    "section": "FIELD EXECUTIVE AND PRO TESTING",
+    "requirement": "Test overdue calculation after the deadline.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3137",
+    "part": 15,
+    "step": 3137,
+    "section": "FIELD EXECUTIVE AND PRO TESTING",
+    "requirement": "Test partial Book Returns.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3138",
+    "part": 15,
+    "step": 3138,
+    "section": "FIELD EXECUTIVE AND PRO TESTING",
+    "requirement": "Test historical Period preservation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3139",
+    "part": 15,
+    "step": 3139,
+    "section": "FIELD EXECUTIVE AND PRO TESTING",
+    "requirement": "Test Field Bill applicability.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3140",
+    "part": 15,
+    "step": 3140,
+    "section": "FIELD EXECUTIVE AND PRO TESTING",
+    "requirement": "Test unauthorized Field Bill creation prevention.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3141",
+    "part": 15,
+    "step": 3141,
+    "section": "COMMISSION, ALLOWANCE AND CATEGORY TESTING",
+    "requirement": "Test Group One calculations independently.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3142",
+    "part": 15,
+    "step": 3142,
+    "section": "COMMISSION, ALLOWANCE AND CATEGORY TESTING",
+    "requirement": "Test Group Two calculations independently.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3143",
+    "part": 15,
+    "step": 3143,
+    "section": "COMMISSION, ALLOWANCE AND CATEGORY TESTING",
+    "requirement": "Test simultaneous Group One and Group Two transactions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3144",
+    "part": 15,
+    "step": 3144,
+    "section": "COMMISSION, ALLOWANCE AND CATEGORY TESTING",
+    "requirement": "Test General Commission calculations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3145",
+    "part": 15,
+    "step": 3145,
+    "section": "COMMISSION, ALLOWANCE AND CATEGORY TESTING",
+    "requirement": "Test multiple Special Commission configurations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3146",
+    "part": 15,
+    "step": 3146,
+    "section": "COMMISSION, ALLOWANCE AND CATEGORY TESTING",
+    "requirement": "Test independent Special Commission calculations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3147",
+    "part": 15,
+    "step": 3147,
+    "section": "COMMISSION, ALLOWANCE AND CATEGORY TESTING",
+    "requirement": "Test applicable Allowance calculations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3148",
+    "part": 15,
+    "step": 3148,
+    "section": "COMMISSION, ALLOWANCE AND CATEGORY TESTING",
+    "requirement": "Test overdue Allowance deductions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3149",
+    "part": 15,
+    "step": 3149,
+    "section": "COMMISSION, ALLOWANCE AND CATEGORY TESTING",
+    "requirement": "Test Debt-related Allowance deductions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3150",
+    "part": 15,
+    "step": 3150,
+    "section": "COMMISSION, ALLOWANCE AND CATEGORY TESTING",
+    "requirement": "Test prevention of duplicate Allowance deductions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3151",
+    "part": 15,
+    "step": 3151,
+    "section": "COMMISSION, ALLOWANCE AND CATEGORY TESTING",
+    "requirement": "Test authorized manual zero Allowance.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3152",
+    "part": 15,
+    "step": 3152,
+    "section": "COMMISSION, ALLOWANCE AND CATEGORY TESTING",
+    "requirement": "Test recalculation after applicable amount changes.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3153",
+    "part": 15,
+    "step": 3153,
+    "section": "COMMISSION, ALLOWANCE AND CATEGORY TESTING",
+    "requirement": "Test timely partial Return accumulation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3154",
+    "part": 15,
+    "step": 3154,
+    "section": "COMMISSION, ALLOWANCE AND CATEGORY TESTING",
+    "requirement": "Test Category promotion using cumulative eligible amounts.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3155",
+    "part": 15,
+    "step": 3155,
+    "section": "COMMISSION, ALLOWANCE AND CATEGORY TESTING",
+    "requirement": "Test configured Category thresholds.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3156",
+    "part": 15,
+    "step": 3156,
+    "section": "COMMISSION, ALLOWANCE AND CATEGORY TESTING",
+    "requirement": "Test C1 through C5 classifications.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3157",
+    "part": 15,
+    "step": 3157,
+    "section": "COMMISSION, ALLOWANCE AND CATEGORY TESTING",
+    "requirement": "Test UN classification.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3158",
+    "part": 15,
+    "step": 3158,
+    "section": "COMMISSION, ALLOWANCE AND CATEGORY TESTING",
+    "requirement": "Test C1X through C5X classifications.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3159",
+    "part": 15,
+    "step": 3159,
+    "section": "COMMISSION, ALLOWANCE AND CATEGORY TESTING",
+    "requirement": "Test UNX classification.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3160",
+    "part": 15,
+    "step": 3160,
+    "section": "COMMISSION, ALLOWANCE AND CATEGORY TESTING",
+    "requirement": "Test old overdue Books remaining after Urgent Issue.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3161",
+    "part": 15,
+    "step": 3161,
+    "section": "COMMISSION, ALLOWANCE AND CATEGORY TESTING",
+    "requirement": "Test historical Category updates without rewriting completed financial transactions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3162",
+    "part": 15,
+    "step": 3162,
+    "section": "COMMISSION, ALLOWANCE AND CATEGORY TESTING",
+    "requirement": "Test applicable Bill Summary calculations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3163",
+    "part": 15,
+    "step": 3163,
+    "section": "COMMISSION, ALLOWANCE AND CATEGORY TESTING",
+    "requirement": "Test Cash Receipt calculations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3164",
+    "part": 15,
+    "step": 3164,
+    "section": "COMMISSION, ALLOWANCE AND CATEGORY TESTING",
+    "requirement": "Test authorized Cash Receipt overrides.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3165",
+    "part": 15,
+    "step": 3165,
+    "section": "COMMISSION, ALLOWANCE AND CATEGORY TESTING",
+    "requirement": "Test Cash Receipt recalculation after applicable amount changes.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3166",
+    "part": 15,
+    "step": 3166,
+    "section": "COMMISSION, ALLOWANCE AND CATEGORY TESTING",
+    "requirement": "Test applicable Balance and Advance calculations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3167",
+    "part": 15,
+    "step": 3167,
+    "section": "COMMISSION, ALLOWANCE AND CATEGORY TESTING",
+    "requirement": "Test applicable Permission Letter restrictions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3168",
+    "part": 15,
+    "step": 3168,
+    "section": "COMMISSION, ALLOWANCE AND CATEGORY TESTING",
+    "requirement": "Test applicable Pending Bill completion-date recalculation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3169",
+    "part": 15,
+    "step": 3169,
+    "section": "BOXES AND CUSTOMER TESTING",
+    "requirement": "Test administrative Box Issue.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3170",
+    "part": 15,
+    "step": 3170,
+    "section": "BOXES AND CUSTOMER TESTING",
+    "requirement": "Test administrative Box Return.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3171",
+    "part": 15,
+    "step": 3171,
+    "section": "BOXES AND CUSTOMER TESTING",
+    "requirement": "Test authorized Customer Box Issue.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3172",
+    "part": 15,
+    "step": 3172,
+    "section": "BOXES AND CUSTOMER TESTING",
+    "requirement": "Test authorized Customer Box Return.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3173",
+    "part": 15,
+    "step": 3173,
+    "section": "BOXES AND CUSTOMER TESTING",
+    "requirement": "Test authorized Box Order operations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3174",
+    "part": 15,
+    "step": 3174,
+    "section": "BOXES AND CUSTOMER TESTING",
+    "requirement": "Test authorized Add Collection operations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3175",
+    "part": 15,
+    "step": 3175,
+    "section": "BOXES AND CUSTOMER TESTING",
+    "requirement": "Test own-stock availability validation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3176",
+    "part": 15,
+    "step": 3176,
+    "section": "BOXES AND CUSTOMER TESTING",
+    "requirement": "Test unauthorized use of another Profile's stock.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3177",
+    "part": 15,
+    "step": 3177,
+    "section": "BOXES AND CUSTOMER TESTING",
+    "requirement": "Test cross-profile Customer search.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3178",
+    "part": 15,
+    "step": 3178,
+    "section": "BOXES AND CUSTOMER TESTING",
+    "requirement": "Test cross-profile Customer Box Issue.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3179",
+    "part": 15,
+    "step": 3179,
+    "section": "BOXES AND CUSTOMER TESTING",
+    "requirement": "Test cross-profile Customer Box Return.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3180",
+    "part": 15,
+    "step": 3180,
+    "section": "BOXES AND CUSTOMER TESTING",
+    "requirement": "Test cross-profile Collection.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3181",
+    "part": 15,
+    "step": 3181,
+    "section": "BOXES AND CUSTOMER TESTING",
+    "requirement": "Test original Customer ownership preservation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3182",
+    "part": 15,
+    "step": 3182,
+    "section": "BOXES AND CUSTOMER TESTING",
+    "requirement": "Test actual operator attribution.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3183",
+    "part": 15,
+    "step": 3183,
+    "section": "BOXES AND CUSTOMER TESTING",
+    "requirement": "Test Collected by Others records.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3184",
+    "part": 15,
+    "step": 3184,
+    "section": "BOXES AND CUSTOMER TESTING",
+    "requirement": "Test Collection Tracking.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3185",
+    "part": 15,
+    "step": 3185,
+    "section": "BOXES AND CUSTOMER TESTING",
+    "requirement": "Test inter-profile Box Return.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3186",
+    "part": 15,
+    "step": 3186,
+    "section": "BOXES AND CUSTOMER TESTING",
+    "requirement": "Test applicable stock movement.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3187",
+    "part": 15,
+    "step": 3187,
+    "section": "BOXES AND CUSTOMER TESTING",
+    "requirement": "Test Customer Box Account information.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3188",
+    "part": 15,
+    "step": 3188,
+    "section": "BOXES AND CUSTOMER TESTING",
+    "requirement": "Test Customer Address information.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3189",
+    "part": 15,
+    "step": 3189,
+    "section": "BOXES AND CUSTOMER TESTING",
+    "requirement": "Test applicable Customer filters.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3190",
+    "part": 15,
+    "step": 3190,
+    "section": "BOXES AND CUSTOMER TESTING",
+    "requirement": "Test duplicate Customer prevention.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3191",
+    "part": 15,
+    "step": 3191,
+    "section": "BOXES AND CUSTOMER TESTING",
+    "requirement": "Test applicable Lost and Damaged Box handling.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3192",
+    "part": 15,
+    "step": 3192,
+    "section": "BOXES AND CUSTOMER TESTING",
+    "requirement": "Test applicable Box Status and Box Condition information.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3193",
+    "part": 15,
+    "step": 3193,
+    "section": "BOXES AND CUSTOMER TESTING",
+    "requirement": "Test Box History preservation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3194",
+    "part": 15,
+    "step": 3194,
+    "section": "BOXES AND CUSTOMER TESTING",
+    "requirement": "Test Box Report consistency.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3195",
+    "part": 15,
+    "step": 3195,
+    "section": "BOXES AND CUSTOMER TESTING",
+    "requirement": "Test independence from Physical Book complete-return restrictions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3196",
+    "part": 15,
+    "step": 3196,
+    "section": "BOXES AND CUSTOMER TESTING",
+    "requirement": "Test independence from Type-wise Physical Book replacement restrictions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3197",
+    "part": 15,
+    "step": 3197,
+    "section": "OFFICE DEPARTMENT TESTING",
+    "requirement": "Test Office Profile navigation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3198",
+    "part": 15,
+    "step": 3198,
+    "section": "OFFICE DEPARTMENT TESTING",
+    "requirement": "Test Office Personal Information View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3199",
+    "part": 15,
+    "step": 3199,
+    "section": "OFFICE DEPARTMENT TESTING",
+    "requirement": "Test Office Work Information restrictions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3200",
+    "part": 15,
+    "step": 3200,
+    "section": "OFFICE DEPARTMENT TESTING",
+    "requirement": "Test Office Boxes operational permissions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3201",
+    "part": 15,
+    "step": 3201,
+    "section": "OFFICE DEPARTMENT TESTING",
+    "requirement": "Test Office Collection View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3202",
+    "part": 15,
+    "step": 3202,
+    "section": "OFFICE DEPARTMENT TESTING",
+    "requirement": "Test Office Bank View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3203",
+    "part": 15,
+    "step": 3203,
+    "section": "OFFICE DEPARTMENT TESTING",
+    "requirement": "Test hidden Field-specific Profile sections.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3204",
+    "part": 15,
+    "step": 3204,
+    "section": "OFFICE DEPARTMENT TESTING",
+    "requirement": "Test Office Physical Book Issue eligibility.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3205",
+    "part": 15,
+    "step": 3205,
+    "section": "OFFICE DEPARTMENT TESTING",
+    "requirement": "Test Office Urgent Issue exclusion.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3206",
+    "part": 15,
+    "step": 3206,
+    "section": "OFFICE DEPARTMENT TESTING",
+    "requirement": "Test Office Non-Field Bill applicability.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3207",
+    "part": 15,
+    "step": 3207,
+    "section": "OFFICE DEPARTMENT TESTING",
+    "requirement": "Test Office Digital Payment access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3208",
+    "part": 15,
+    "step": 3208,
+    "section": "OFFICE DEPARTMENT TESTING",
+    "requirement": "Test Office receipt creation using authorized allocated stock.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3209",
+    "part": 15,
+    "step": 3209,
+    "section": "OFFICE DEPARTMENT TESTING",
+    "requirement": "Test unauthorized receipt stock usage prevention.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3210",
+    "part": 15,
+    "step": 3210,
+    "section": "OFFICE DEPARTMENT TESTING",
+    "requirement": "Test Office Digital Payment Customer access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3211",
+    "part": 15,
+    "step": 3211,
+    "section": "OFFICE DEPARTMENT TESTING",
+    "requirement": "Test Office Digital Payment Collection View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3212",
+    "part": 15,
+    "step": 3212,
+    "section": "OFFICE DEPARTMENT TESTING",
+    "requirement": "Test configured Purpose selection.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3213",
+    "part": 15,
+    "step": 3213,
+    "section": "OFFICE DEPARTMENT TESTING",
+    "requirement": "Test applicable Purpose notes in receipt sharing.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3214",
+    "part": 15,
+    "step": 3214,
+    "section": "OFFICE DEPARTMENT TESTING",
+    "requirement": "Test hidden Purpose management.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3215",
+    "part": 15,
+    "step": 3215,
+    "section": "OFFICE DEPARTMENT TESTING",
+    "requirement": "Test Office Handover View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3216",
+    "part": 15,
+    "step": 3216,
+    "section": "OFFICE DEPARTMENT TESTING",
+    "requirement": "Test Office Handover Done restriction.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3217",
+    "part": 15,
+    "step": 3217,
+    "section": "OFFICE DEPARTMENT TESTING",
+    "requirement": "Test Office Book and Location Search permissions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3218",
+    "part": 15,
+    "step": 3218,
+    "section": "MANAGEMENT DEPARTMENT TESTING",
+    "requirement": "Test Management's complete applicable Software View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3219",
+    "part": 15,
+    "step": 3219,
+    "section": "MANAGEMENT DEPARTMENT TESTING",
+    "requirement": "Test Management's cross-Department Profile viewing.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3220",
+    "part": 15,
+    "step": 3220,
+    "section": "MANAGEMENT DEPARTMENT TESTING",
+    "requirement": "Test Management's inherited Office operational permissions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3221",
+    "part": 15,
+    "step": 3221,
+    "section": "MANAGEMENT DEPARTMENT TESTING",
+    "requirement": "Test Management's authorized Boxes operations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3222",
+    "part": 15,
+    "step": 3222,
+    "section": "MANAGEMENT DEPARTMENT TESTING",
+    "requirement": "Test Management's authorized Digital Payment operations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3223",
+    "part": 15,
+    "step": 3223,
+    "section": "MANAGEMENT DEPARTMENT TESTING",
+    "requirement": "Test Management's Purpose configuration View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3224",
+    "part": 15,
+    "step": 3224,
+    "section": "MANAGEMENT DEPARTMENT TESTING",
+    "requirement": "Test Management's applicable Reports access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3225",
+    "part": 15,
+    "step": 3225,
+    "section": "MANAGEMENT DEPARTMENT TESTING",
+    "requirement": "Test Management's applicable administrative History access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3226",
+    "part": 15,
+    "step": 3226,
+    "section": "MANAGEMENT DEPARTMENT TESTING",
+    "requirement": "Test prevention of unauthorized administrative modifications.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3227",
+    "part": 15,
+    "step": 3227,
+    "section": "MANAGEMENT DEPARTMENT TESTING",
+    "requirement": "Test prevention of unauthorized Profile modifications.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3228",
+    "part": 15,
+    "step": 3228,
+    "section": "MANAGEMENT DEPARTMENT TESTING",
+    "requirement": "Test prevention of unauthorized financial modifications.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3229",
+    "part": 15,
+    "step": 3229,
+    "section": "MANAGEMENT DEPARTMENT TESTING",
+    "requirement": "Test prevention of unauthorized Inventory modifications.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3230",
+    "part": 15,
+    "step": 3230,
+    "section": "MANAGEMENT DEPARTMENT TESTING",
+    "requirement": "Test Management's Handover View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3231",
+    "part": 15,
+    "step": 3231,
+    "section": "MANAGEMENT DEPARTMENT TESTING",
+    "requirement": "Test Management's Handover Done restriction.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3232",
+    "part": 15,
+    "step": 3232,
+    "section": "MANAGEMENT DEPARTMENT TESTING",
+    "requirement": "Test prevention of Management self-permission changes.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3233",
+    "part": 15,
+    "step": 3233,
+    "section": "CASHIER DEPARTMENT TESTING",
+    "requirement": "Test Cashier-only navigation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3234",
+    "part": 15,
+    "step": 3234,
+    "section": "CASHIER DEPARTMENT TESTING",
+    "requirement": "Test Digital Payment Handover access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3235",
+    "part": 15,
+    "step": 3235,
+    "section": "CASHIER DEPARTMENT TESTING",
+    "requirement": "Test Admin Handover access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3236",
+    "part": 15,
+    "step": 3236,
+    "section": "CASHIER DEPARTMENT TESTING",
+    "requirement": "Test applicable Handover Profile search.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3237",
+    "part": 15,
+    "step": 3237,
+    "section": "CASHIER DEPARTMENT TESTING",
+    "requirement": "Test authorized Digital Payment Handover Done.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3238",
+    "part": 15,
+    "step": 3238,
+    "section": "CASHIER DEPARTMENT TESTING",
+    "requirement": "Test authorized Admin Handover Done.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3239",
+    "part": 15,
+    "step": 3239,
+    "section": "CASHIER DEPARTMENT TESTING",
+    "requirement": "Test applicable Cash and Bank balance updates.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3240",
+    "part": 15,
+    "step": 3240,
+    "section": "CASHIER DEPARTMENT TESTING",
+    "requirement": "Test applicable Cashbook updates.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3241",
+    "part": 15,
+    "step": 3241,
+    "section": "CASHIER DEPARTMENT TESTING",
+    "requirement": "Test Handover History.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3242",
+    "part": 15,
+    "step": 3242,
+    "section": "CASHIER DEPARTMENT TESTING",
+    "requirement": "Test actual Cashier attribution.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3243",
+    "part": 15,
+    "step": 3243,
+    "section": "CASHIER DEPARTMENT TESTING",
+    "requirement": "Test prevention of duplicate Handover completion.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3244",
+    "part": 15,
+    "step": 3244,
+    "section": "CASHIER DEPARTMENT TESTING",
+    "requirement": "Test simultaneous Handover completion attempts.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3245",
+    "part": 15,
+    "step": 3245,
+    "section": "CASHIER DEPARTMENT TESTING",
+    "requirement": "Test failed Handover financial updates.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3246",
+    "part": 15,
+    "step": 3246,
+    "section": "CASHIER DEPARTMENT TESTING",
+    "requirement": "Test Admin Handover Done restriction.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3247",
+    "part": 15,
+    "step": 3247,
+    "section": "CASHIER DEPARTMENT TESTING",
+    "requirement": "Test Management Handover Done restriction.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3248",
+    "part": 15,
+    "step": 3248,
+    "section": "CASHIER DEPARTMENT TESTING",
+    "requirement": "Test Handover Done restrictions for all other unauthorized Departments.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3249",
+    "part": 15,
+    "step": 3249,
+    "section": "CASHIER DEPARTMENT TESTING",
+    "requirement": "Test Cashier-only Physical Book Issue exclusions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3250",
+    "part": 15,
+    "step": 3250,
+    "section": "CASHIER DEPARTMENT TESTING",
+    "requirement": "Test Cashier-only Digital Book Issue exclusions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3251",
+    "part": 15,
+    "step": 3251,
+    "section": "CASHIER DEPARTMENT TESTING",
+    "requirement": "Test Cashier-only Box Issue exclusions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3252",
+    "part": 15,
+    "step": 3252,
+    "section": "CASHIER DEPARTMENT TESTING",
+    "requirement": "Test prevention of Cashier access to unrelated modules.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3253",
+    "part": 15,
+    "step": 3253,
+    "section": "OTHER DEPARTMENT TESTING",
+    "requirement": "Test automatic Other Department default configuration.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3254",
+    "part": 15,
+    "step": 3254,
+    "section": "OTHER DEPARTMENT TESTING",
+    "requirement": "Test Office-equivalent authorized Profile access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3255",
+    "part": 15,
+    "step": 3255,
+    "section": "OTHER DEPARTMENT TESTING",
+    "requirement": "Test Office-equivalent authorized Boxes operations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3256",
+    "part": 15,
+    "step": 3256,
+    "section": "OTHER DEPARTMENT TESTING",
+    "requirement": "Test Digital Payment exclusion.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3257",
+    "part": 15,
+    "step": 3257,
+    "section": "OTHER DEPARTMENT TESTING",
+    "requirement": "Test Non-Field Bill applicability.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3258",
+    "part": 15,
+    "step": 3258,
+    "section": "OTHER DEPARTMENT TESTING",
+    "requirement": "Test initial Physical Book Issue.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3259",
+    "part": 15,
+    "step": 3259,
+    "section": "OTHER DEPARTMENT TESTING",
+    "requirement": "Test independent initial Issue quantities for different Book Types.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3260",
+    "part": 15,
+    "step": 3260,
+    "section": "OTHER DEPARTMENT TESTING",
+    "requirement": "Test partial Book Return.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3261",
+    "part": 15,
+    "step": 3261,
+    "section": "OTHER DEPARTMENT TESTING",
+    "requirement": "Test Type-wise replacement eligibility.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3262",
+    "part": 15,
+    "step": 3262,
+    "section": "OTHER DEPARTMENT TESTING",
+    "requirement": "Test independent MB and CB replacement balances.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3263",
+    "part": 15,
+    "step": 3263,
+    "section": "OTHER DEPARTMENT TESTING",
+    "requirement": "Test prevention of cross-Type replacement credit usage.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3264",
+    "part": 15,
+    "step": 3264,
+    "section": "OTHER DEPARTMENT TESTING",
+    "requirement": "Test prevention of cross-Profile replacement credit usage.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3265",
+    "part": 15,
+    "step": 3265,
+    "section": "OTHER DEPARTMENT TESTING",
+    "requirement": "Test preservation of unused replacement credit.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3266",
+    "part": 15,
+    "step": 3266,
+    "section": "OTHER DEPARTMENT TESTING",
+    "requirement": "Test initial Issue of a genuinely new Book Type.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3267",
+    "part": 15,
+    "step": 3267,
+    "section": "OTHER DEPARTMENT TESTING",
+    "requirement": "Test Book Type renaming without resetting eligibility.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3268",
+    "part": 15,
+    "step": 3268,
+    "section": "OTHER DEPARTMENT TESTING",
+    "requirement": "Test duplicate Book Type creation restrictions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3269",
+    "part": 15,
+    "step": 3269,
+    "section": "OTHER DEPARTMENT TESTING",
+    "requirement": "Test duplicate Return prevention.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3270",
+    "part": 15,
+    "step": 3270,
+    "section": "OTHER DEPARTMENT TESTING",
+    "requirement": "Test duplicate replacement credit prevention.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3271",
+    "part": 15,
+    "step": 3271,
+    "section": "OTHER DEPARTMENT TESTING",
+    "requirement": "Test failed Issue and Return transactions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3272",
+    "part": 15,
+    "step": 3272,
+    "section": "OTHER DEPARTMENT TESTING",
+    "requirement": "Test concurrent replacement Issue attempts.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3273",
+    "part": 15,
+    "step": 3273,
+    "section": "OTHER DEPARTMENT TESTING",
+    "requirement": "Test preservation of separate Office and Management Book rules.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3274",
+    "part": 15,
+    "step": 3274,
+    "section": "TRANSACTIONS AND OTHER MODULE TESTING",
+    "requirement": "Test Field Bill Profile selection.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3275",
+    "part": 15,
+    "step": 3275,
+    "section": "TRANSACTIONS AND OTHER MODULE TESTING",
+    "requirement": "Test Non-Field Bill Profile selection.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3276",
+    "part": 15,
+    "step": 3276,
+    "section": "TRANSACTIONS AND OTHER MODULE TESTING",
+    "requirement": "Test applicable Payments Receive Profile selection.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3277",
+    "part": 15,
+    "step": 3277,
+    "section": "TRANSACTIONS AND OTHER MODULE TESTING",
+    "requirement": "Test People-based Vouchers.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3278",
+    "part": 15,
+    "step": 3278,
+    "section": "TRANSACTIONS AND OTHER MODULE TESTING",
+    "requirement": "Test Profile-based Vouchers.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3279",
+    "part": 15,
+    "step": 3279,
+    "section": "TRANSACTIONS AND OTHER MODULE TESTING",
+    "requirement": "Test SLR applicability.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3280",
+    "part": 15,
+    "step": 3280,
+    "section": "TRANSACTIONS AND OTHER MODULE TESTING",
+    "requirement": "Test Management Category applicability.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3281",
+    "part": 15,
+    "step": 3281,
+    "section": "TRANSACTIONS AND OTHER MODULE TESTING",
+    "requirement": "Test restricted Field Transfer applicability.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3282",
+    "part": 15,
+    "step": 3282,
+    "section": "TRANSACTIONS AND OTHER MODULE TESTING",
+    "requirement": "Test Physical Book Search.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3283",
+    "part": 15,
+    "step": 3283,
+    "section": "TRANSACTIONS AND OTHER MODULE TESTING",
+    "requirement": "Test Digital Book Search.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3284",
+    "part": 15,
+    "step": 3284,
+    "section": "TRANSACTIONS AND OTHER MODULE TESTING",
+    "requirement": "Test Leaf Number Search.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3285",
+    "part": 15,
+    "step": 3285,
+    "section": "TRANSACTIONS AND OTHER MODULE TESTING",
+    "requirement": "Test Location Search.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3286",
+    "part": 15,
+    "step": 3286,
+    "section": "TRANSACTIONS AND OTHER MODULE TESTING",
+    "requirement": "Test Department-wise Search restrictions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3287",
+    "part": 15,
+    "step": 3287,
+    "section": "TRANSACTIONS AND OTHER MODULE TESTING",
+    "requirement": "Test applicable Profile suggestions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3288",
+    "part": 15,
+    "step": 3288,
+    "section": "TRANSACTIONS AND OTHER MODULE TESTING",
+    "requirement": "Test applicable Cashbook calculations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3289",
+    "part": 15,
+    "step": 3289,
+    "section": "TRANSACTIONS AND OTHER MODULE TESTING",
+    "requirement": "Test applicable Report calculations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3290",
+    "part": 15,
+    "step": 3290,
+    "section": "TRANSACTIONS AND OTHER MODULE TESTING",
+    "requirement": "Test applicable History consistency.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3291",
+    "part": 15,
+    "step": 3291,
+    "section": "TRANSACTIONS AND OTHER MODULE TESTING",
+    "requirement": "Test preservation of historical records after Department reassignment.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3292",
+    "part": 15,
+    "step": 3292,
+    "section": "KEYBOARD NAVIGATION TESTING",
+    "requirement": "Test Inventory → Books → Proceed independently.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3293",
+    "part": 15,
+    "step": 3293,
+    "section": "KEYBOARD NAVIGATION TESTING",
+    "requirement": "Test Parcel Generate independently.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3294",
+    "part": 15,
+    "step": 3294,
+    "section": "KEYBOARD NAVIGATION TESTING",
+    "requirement": "Test Name to Amount per Book focus movement.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3295",
+    "part": 15,
+    "step": 3295,
+    "section": "KEYBOARD NAVIGATION TESTING",
+    "requirement": "Test Amount per Book to Book Serial focus movement.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3296",
+    "part": 15,
+    "step": 3296,
+    "section": "KEYBOARD NAVIGATION TESTING",
+    "requirement": "Test live Book Serial suggestions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3297",
+    "part": 15,
+    "step": 3297,
+    "section": "KEYBOARD NAVIGATION TESTING",
+    "requirement": "Test Book Serial Up and Down Arrow navigation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3298",
+    "part": 15,
+    "step": 3298,
+    "section": "KEYBOARD NAVIGATION TESTING",
+    "requirement": "Test existing Book Serial selection using Enter.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3299",
+    "part": 15,
+    "step": 3299,
+    "section": "KEYBOARD NAVIGATION TESTING",
+    "requirement": "Test new Book Serial creation using the keyboard.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3300",
+    "part": 15,
+    "step": 3300,
+    "section": "KEYBOARD NAVIGATION TESTING",
+    "requirement": "Test automatic focus after Book Serial selection and creation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3301",
+    "part": 15,
+    "step": 3301,
+    "section": "KEYBOARD NAVIGATION TESTING",
+    "requirement": "Test live Book Type suggestions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3302",
+    "part": 15,
+    "step": 3302,
+    "section": "KEYBOARD NAVIGATION TESTING",
+    "requirement": "Test Book Type Up and Down Arrow navigation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3303",
+    "part": 15,
+    "step": 3303,
+    "section": "KEYBOARD NAVIGATION TESTING",
+    "requirement": "Test existing Book Type selection using Enter.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3304",
+    "part": 15,
+    "step": 3304,
+    "section": "KEYBOARD NAVIGATION TESTING",
+    "requirement": "Test new Book Type creation using the keyboard.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3305",
+    "part": 15,
+    "step": 3305,
+    "section": "KEYBOARD NAVIGATION TESTING",
+    "requirement": "Test automatic focus after Book Type selection and creation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3306",
+    "part": 15,
+    "step": 3306,
+    "section": "KEYBOARD NAVIGATION TESTING",
+    "requirement": "Test remaining input field navigation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3307",
+    "part": 15,
+    "step": 3307,
+    "section": "KEYBOARD NAVIGATION TESTING",
+    "requirement": "Test invalid input focus retention.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3308",
+    "part": 15,
+    "step": 3308,
+    "section": "KEYBOARD NAVIGATION TESTING",
+    "requirement": "Test duplicate submission prevention.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3309",
+    "part": 15,
+    "step": 3309,
+    "section": "KEYBOARD NAVIGATION TESTING",
+    "requirement": "Test normal mouse navigation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3310",
+    "part": 15,
+    "step": 3310,
+    "section": "KEYBOARD NAVIGATION TESTING",
+    "requirement": "Test normal touch navigation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3311",
+    "part": 15,
+    "step": 3311,
+    "section": "MULTI-DEPARTMENT USER TESTING",
+    "requirement": "Test single-Department User creation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3312",
+    "part": 15,
+    "step": 3312,
+    "section": "MULTI-DEPARTMENT USER TESTING",
+    "requirement": "Test multiple Department assignments.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3313",
+    "part": 15,
+    "step": 3313,
+    "section": "MULTI-DEPARTMENT USER TESTING",
+    "requirement": "Test Department assignment addition.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3314",
+    "part": 15,
+    "step": 3314,
+    "section": "MULTI-DEPARTMENT USER TESTING",
+    "requirement": "Test Department assignment removal.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3315",
+    "part": 15,
+    "step": 3315,
+    "section": "MULTI-DEPARTMENT USER TESTING",
+    "requirement": "Test single-Department automatic login selection.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3316",
+    "part": 15,
+    "step": 3316,
+    "section": "MULTI-DEPARTMENT USER TESTING",
+    "requirement": "Test multiple-Department Selection after login.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3317",
+    "part": 15,
+    "step": 3317,
+    "section": "MULTI-DEPARTMENT USER TESTING",
+    "requirement": "Test exclusion of inactive Departments.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3318",
+    "part": 15,
+    "step": 3318,
+    "section": "MULTI-DEPARTMENT USER TESTING",
+    "requirement": "Test exclusion of archived Departments.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3319",
+    "part": 15,
+    "step": 3319,
+    "section": "MULTI-DEPARTMENT USER TESTING",
+    "requirement": "Test exclusion of revoked assignments.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3320",
+    "part": 15,
+    "step": 3320,
+    "section": "MULTI-DEPARTMENT USER TESTING",
+    "requirement": "Test unavailable Department handling.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3321",
+    "part": 15,
+    "step": 3321,
+    "section": "MULTI-DEPARTMENT USER TESTING",
+    "requirement": "Test Management and Cashier assignments to one User.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3322",
+    "part": 15,
+    "step": 3322,
+    "section": "MULTI-DEPARTMENT USER TESTING",
+    "requirement": "Test switching from Management to Cashier.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3323",
+    "part": 15,
+    "step": 3323,
+    "section": "MULTI-DEPARTMENT USER TESTING",
+    "requirement": "Test switching from Cashier to Management.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3324",
+    "part": 15,
+    "step": 3324,
+    "section": "MULTI-DEPARTMENT USER TESTING",
+    "requirement": "Test switching between other authorized Department combinations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3325",
+    "part": 15,
+    "step": 3325,
+    "section": "MULTI-DEPARTMENT USER TESTING",
+    "requirement": "Test prevention of combined Department permissions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3326",
+    "part": 15,
+    "step": 3326,
+    "section": "MULTI-DEPARTMENT USER TESTING",
+    "requirement": "Test preservation of the same User identity.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3327",
+    "part": 15,
+    "step": 3327,
+    "section": "MULTI-DEPARTMENT USER TESTING",
+    "requirement": "Test prevention of duplicate Profile records.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3328",
+    "part": 15,
+    "step": 3328,
+    "section": "MULTI-DEPARTMENT USER TESTING",
+    "requirement": "Test unsaved work warnings.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3329",
+    "part": 15,
+    "step": 3329,
+    "section": "MULTI-DEPARTMENT USER TESTING",
+    "requirement": "Test preservation of Pending transactions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3330",
+    "part": 15,
+    "step": 3330,
+    "section": "MULTI-DEPARTMENT USER TESTING",
+    "requirement": "Test previously opened unauthorized screens.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3331",
+    "part": 15,
+    "step": 3331,
+    "section": "MULTI-DEPARTMENT USER TESTING",
+    "requirement": "Test permission revocation during an active session.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3332",
+    "part": 15,
+    "step": 3332,
+    "section": "MULTI-DEPARTMENT USER TESTING",
+    "requirement": "Test original transaction Department attribution.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3333",
+    "part": 15,
+    "step": 3333,
+    "section": "MULTI-DEPARTMENT USER TESTING",
+    "requirement": "Test Department Switching History.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3334",
+    "part": 15,
+    "step": 3334,
+    "section": "SECURITY, OFFLINE AND RECOVERY TESTING",
+    "requirement": "Test authentication restrictions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3335",
+    "part": 15,
+    "step": 3335,
+    "section": "SECURITY, OFFLINE AND RECOVERY TESTING",
+    "requirement": "Test session authorization.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3336",
+    "part": 15,
+    "step": 3336,
+    "section": "SECURITY, OFFLINE AND RECOVERY TESTING",
+    "requirement": "Test direct navigation restrictions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3337",
+    "part": 15,
+    "step": 3337,
+    "section": "SECURITY, OFFLINE AND RECOVERY TESTING",
+    "requirement": "Test unauthorized function execution.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3338",
+    "part": 15,
+    "step": 3338,
+    "section": "SECURITY, OFFLINE AND RECOVERY TESTING",
+    "requirement": "Test modified request authorization.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3339",
+    "part": 15,
+    "step": 3339,
+    "section": "SECURITY, OFFLINE AND RECOVERY TESTING",
+    "requirement": "Test applicable server-side permission enforcement.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3340",
+    "part": 15,
+    "step": 3340,
+    "section": "SECURITY, OFFLINE AND RECOVERY TESTING",
+    "requirement": "Test protected credential handling.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3341",
+    "part": 15,
+    "step": 3341,
+    "section": "SECURITY, OFFLINE AND RECOVERY TESTING",
+    "requirement": "Test administrative History integrity.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3342",
+    "part": 15,
+    "step": 3342,
+    "section": "SECURITY, OFFLINE AND RECOVERY TESTING",
+    "requirement": "Test financial transaction atomicity.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3343",
+    "part": 15,
+    "step": 3343,
+    "section": "SECURITY, OFFLINE AND RECOVERY TESTING",
+    "requirement": "Test Inventory transaction atomicity.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3344",
+    "part": 15,
+    "step": 3344,
+    "section": "SECURITY, OFFLINE AND RECOVERY TESTING",
+    "requirement": "Test duplicate operation prevention.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3345",
+    "part": 15,
+    "step": 3345,
+    "section": "SECURITY, OFFLINE AND RECOVERY TESTING",
+    "requirement": "Test existing data migration.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3346",
+    "part": 15,
+    "step": 3346,
+    "section": "SECURITY, OFFLINE AND RECOVERY TESTING",
+    "requirement": "Test Backup generation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3347",
+    "part": 15,
+    "step": 3347,
+    "section": "SECURITY, OFFLINE AND RECOVERY TESTING",
+    "requirement": "Test Backup validation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3348",
+    "part": 15,
+    "step": 3348,
+    "section": "SECURITY, OFFLINE AND RECOVERY TESTING",
+    "requirement": "Test successful Restore.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3349",
+    "part": 15,
+    "step": 3349,
+    "section": "SECURITY, OFFLINE AND RECOVERY TESTING",
+    "requirement": "Test invalid Backup rejection.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3350",
+    "part": 15,
+    "step": 3350,
+    "section": "SECURITY, OFFLINE AND RECOVERY TESTING",
+    "requirement": "Test failed Restore recovery.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3351",
+    "part": 15,
+    "step": 3351,
+    "section": "SECURITY, OFFLINE AND RECOVERY TESTING",
+    "requirement": "Test applicable offline transaction creation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3352",
+    "part": 15,
+    "step": 3352,
+    "section": "SECURITY, OFFLINE AND RECOVERY TESTING",
+    "requirement": "Test pending offline record preservation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3353",
+    "part": 15,
+    "step": 3353,
+    "section": "SECURITY, OFFLINE AND RECOVERY TESTING",
+    "requirement": "Test offline Logout behaviour.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3354",
+    "part": 15,
+    "step": 3354,
+    "section": "SECURITY, OFFLINE AND RECOVERY TESTING",
+    "requirement": "Test offline Department Switching.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3355",
+    "part": 15,
+    "step": 3355,
+    "section": "SECURITY, OFFLINE AND RECOVERY TESTING",
+    "requirement": "Test synchronization after reconnection.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3356",
+    "part": 15,
+    "step": 3356,
+    "section": "SECURITY, OFFLINE AND RECOVERY TESTING",
+    "requirement": "Test synchronization retry behaviour.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3357",
+    "part": 15,
+    "step": 3357,
+    "section": "SECURITY, OFFLINE AND RECOVERY TESTING",
+    "requirement": "Test duplicate synchronization prevention.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3358",
+    "part": 15,
+    "step": 3358,
+    "section": "SECURITY, OFFLINE AND RECOVERY TESTING",
+    "requirement": "Test conflicting record versions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3359",
+    "part": 15,
+    "step": 3359,
+    "section": "SECURITY, OFFLINE AND RECOVERY TESTING",
+    "requirement": "Test authorized conflict resolution.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3360",
+    "part": 15,
+    "step": 3360,
+    "section": "SECURITY, OFFLINE AND RECOVERY TESTING",
+    "requirement": "Test preservation of original offline transaction attribution.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3361",
+    "part": 15,
+    "step": 3361,
+    "section": "SECURITY, OFFLINE AND RECOVERY TESTING",
+    "requirement": "Test applicable multi-user concurrency.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3362",
+    "part": 15,
+    "step": 3362,
+    "section": "SECURITY, OFFLINE AND RECOVERY TESTING",
+    "requirement": "Record unavailable server and multi-user tests accurately.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3363",
+    "part": 15,
+    "step": 3363,
+    "section": "BROWSER AND DEVICE TESTING",
+    "requirement": "Test the actual working software in Chrome.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3364",
+    "part": 15,
+    "step": 3364,
+    "section": "BROWSER AND DEVICE TESTING",
+    "requirement": "Test the actual working software in Microsoft Edge.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3365",
+    "part": 15,
+    "step": 3365,
+    "section": "BROWSER AND DEVICE TESTING",
+    "requirement": "Test applicable mobile browser functionality.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3366",
+    "part": 15,
+    "step": 3366,
+    "section": "BROWSER AND DEVICE TESTING",
+    "requirement": "Test desktop layout.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3367",
+    "part": 15,
+    "step": 3367,
+    "section": "BROWSER AND DEVICE TESTING",
+    "requirement": "Test mobile responsive layout.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3368",
+    "part": 15,
+    "step": 3368,
+    "section": "BROWSER AND DEVICE TESTING",
+    "requirement": "Test navigation consistency.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3369",
+    "part": 15,
+    "step": 3369,
+    "section": "BROWSER AND DEVICE TESTING",
+    "requirement": "Test input field behaviour.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3370",
+    "part": 15,
+    "step": 3370,
+    "section": "BROWSER AND DEVICE TESTING",
+    "requirement": "Test applicable keyboard controls.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3371",
+    "part": 15,
+    "step": 3371,
+    "section": "BROWSER AND DEVICE TESTING",
+    "requirement": "Test applicable touch controls.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3372",
+    "part": 15,
+    "step": 3372,
+    "section": "BROWSER AND DEVICE TESTING",
+    "requirement": "Test applicable PDF generation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3373",
+    "part": 15,
+    "step": 3373,
+    "section": "BROWSER AND DEVICE TESTING",
+    "requirement": "Test actual Download functionality.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3374",
+    "part": 15,
+    "step": 3374,
+    "section": "BROWSER AND DEVICE TESTING",
+    "requirement": "Test actual Print functionality.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3375",
+    "part": 15,
+    "step": 3375,
+    "section": "BROWSER AND DEVICE TESTING",
+    "requirement": "Test supported Share functionality.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3376",
+    "part": 15,
+    "step": 3376,
+    "section": "BROWSER AND DEVICE TESTING",
+    "requirement": "Test applicable sharing fallback behaviour.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3377",
+    "part": 15,
+    "step": 3377,
+    "section": "BROWSER AND DEVICE TESTING",
+    "requirement": "Test software loading performance.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3378",
+    "part": 15,
+    "step": 3378,
+    "section": "BROWSER AND DEVICE TESTING",
+    "requirement": "Test applicable large record lists.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3379",
+    "part": 15,
+    "step": 3379,
+    "section": "BROWSER AND DEVICE TESTING",
+    "requirement": "Test applicable search responsiveness.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3380",
+    "part": 15,
+    "step": 3380,
+    "section": "BROWSER AND DEVICE TESTING",
+    "requirement": "Record the actual browser and device used.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3381",
+    "part": 15,
+    "step": 3381,
+    "section": "BROWSER AND DEVICE TESTING",
+    "requirement": "Mark unavailable browser or device tests as BLOCKED or PENDING.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3382",
+    "part": 15,
+    "step": 3382,
+    "section": "BROWSER AND DEVICE TESTING",
+    "requirement": "Do not claim browser verification that has not actually been performed.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3383",
+    "part": 15,
+    "step": 3383,
+    "section": "REGRESSION TESTING AND ISSUE CORRECTION",
+    "requirement": "Recheck previously passed functions affected by new implementation changes.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3384",
+    "part": 15,
+    "step": 3384,
+    "section": "REGRESSION TESTING AND ISSUE CORRECTION",
+    "requirement": "Identify dependent functions after every significant correction.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3385",
+    "part": 15,
+    "step": 3385,
+    "section": "REGRESSION TESTING AND ISSUE CORRECTION",
+    "requirement": "Mark affected previously passed tests as RECHECK where necessary.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3386",
+    "part": 15,
+    "step": 3386,
+    "section": "REGRESSION TESTING AND ISSUE CORRECTION",
+    "requirement": "Investigate every confirmed FAIL item.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3387",
+    "part": 15,
+    "step": 3387,
+    "section": "REGRESSION TESTING AND ISSUE CORRECTION",
+    "requirement": "Identify the actual cause of each failure.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3388",
+    "part": 15,
+    "step": 3388,
+    "section": "REGRESSION TESTING AND ISSUE CORRECTION",
+    "requirement": "Correct the underlying cause rather than only hiding the visible symptom.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3389",
+    "part": 15,
+    "step": 3389,
+    "section": "REGRESSION TESTING AND ISSUE CORRECTION",
+    "requirement": "Preserve unrelated valid functionality during corrections.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3390",
+    "part": 15,
+    "step": 3390,
+    "section": "REGRESSION TESTING AND ISSUE CORRECTION",
+    "requirement": "Retest the corrected function.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3391",
+    "part": 15,
+    "step": 3391,
+    "section": "REGRESSION TESTING AND ISSUE CORRECTION",
+    "requirement": "Retest affected dependent functions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3392",
+    "part": 15,
+    "step": 3392,
+    "section": "REGRESSION TESTING AND ISSUE CORRECTION",
+    "requirement": "Retest affected financial calculations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3393",
+    "part": 15,
+    "step": 3393,
+    "section": "REGRESSION TESTING AND ISSUE CORRECTION",
+    "requirement": "Retest affected Inventory calculations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3394",
+    "part": 15,
+    "step": 3394,
+    "section": "REGRESSION TESTING AND ISSUE CORRECTION",
+    "requirement": "Retest affected permissions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3395",
+    "part": 15,
+    "step": 3395,
+    "section": "REGRESSION TESTING AND ISSUE CORRECTION",
+    "requirement": "Retest affected History and Reports.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3396",
+    "part": 15,
+    "step": 3396,
+    "section": "REGRESSION TESTING AND ISSUE CORRECTION",
+    "requirement": "Record the actual correction.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3397",
+    "part": 15,
+    "step": 3397,
+    "section": "REGRESSION TESTING AND ISSUE CORRECTION",
+    "requirement": "Record the actual retest result.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3398",
+    "part": 15,
+    "step": 3398,
+    "section": "REGRESSION TESTING AND ISSUE CORRECTION",
+    "requirement": "Update checklist status only after supporting verification.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3399",
+    "part": 15,
+    "step": 3399,
+    "section": "REGRESSION TESTING AND ISSUE CORRECTION",
+    "requirement": "Continue independent available tests when another test is BLOCKED.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3400",
+    "part": 15,
+    "step": 3400,
+    "section": "REGRESSION TESTING AND ISSUE CORRECTION",
+    "requirement": "Revisit BLOCKED tests when their required dependencies become available.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3401",
+    "part": 15,
+    "step": 3401,
+    "section": "REGRESSION TESTING AND ISSUE CORRECTION",
+    "requirement": "Do not repeatedly report the same uncorrected issue as newly resolved.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3402",
+    "part": 15,
+    "step": 3402,
+    "section": "REGRESSION TESTING AND ISSUE CORRECTION",
+    "requirement": "Preserve the complete issue correction history.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3403",
+    "part": 15,
+    "step": 3403,
+    "section": "FINAL SOFTWARE VALIDATION",
+    "requirement": "Validate the actual final source code.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3404",
+    "part": 15,
+    "step": 3404,
+    "section": "FINAL SOFTWARE VALIDATION",
+    "requirement": "Perform applicable syntax validation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3405",
+    "part": 15,
+    "step": 3405,
+    "section": "FINAL SOFTWARE VALIDATION",
+    "requirement": "Perform applicable runtime validation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3406",
+    "part": 15,
+    "step": 3406,
+    "section": "FINAL SOFTWARE VALIDATION",
+    "requirement": "Identify applicable browser console errors.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3407",
+    "part": 15,
+    "step": 3407,
+    "section": "FINAL SOFTWARE VALIDATION",
+    "requirement": "Identify applicable missing function references.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3408",
+    "part": 15,
+    "step": 3408,
+    "section": "FINAL SOFTWARE VALIDATION",
+    "requirement": "Identify applicable broken navigation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3409",
+    "part": 15,
+    "step": 3409,
+    "section": "FINAL SOFTWARE VALIDATION",
+    "requirement": "Identify applicable invalid data relationships.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3410",
+    "part": 15,
+    "step": 3410,
+    "section": "FINAL SOFTWARE VALIDATION",
+    "requirement": "Identify applicable calculation inconsistencies.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3411",
+    "part": 15,
+    "step": 3411,
+    "section": "FINAL SOFTWARE VALIDATION",
+    "requirement": "Identify applicable authorization inconsistencies.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3412",
+    "part": 15,
+    "step": 3412,
+    "section": "FINAL SOFTWARE VALIDATION",
+    "requirement": "Identify applicable unresolved implementation requirements.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3413",
+    "part": 15,
+    "step": 3413,
+    "section": "FINAL SOFTWARE VALIDATION",
+    "requirement": "Compare the final implementation against all 15 prompt parts.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3414",
+    "part": 15,
+    "step": 3414,
+    "section": "FINAL SOFTWARE VALIDATION",
+    "requirement": "Compare the final implementation against the available original Master Checklist.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3415",
+    "part": 15,
+    "step": 3415,
+    "section": "FINAL SOFTWARE VALIDATION",
+    "requirement": "Verify that all applicable new requirements have corresponding checklist entries.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3416",
+    "part": 15,
+    "step": 3416,
+    "section": "FINAL SOFTWARE VALIDATION",
+    "requirement": "Verify that unrelated valid functionality remains preserved.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3417",
+    "part": 15,
+    "step": 3417,
+    "section": "FINAL SOFTWARE VALIDATION",
+    "requirement": "Record every remaining unresolved issue.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3418",
+    "part": 15,
+    "step": 3418,
+    "section": "FINAL SOFTWARE VALIDATION",
+    "requirement": "Record every remaining verification limitation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3419",
+    "part": 15,
+    "step": 3419,
+    "section": "FINAL SOFTWARE VALIDATION",
+    "requirement": "Do not declare the software fully completed while mandatory implementation requirements remain unresolved.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3420",
+    "part": 15,
+    "step": 3420,
+    "section": "FINAL SOFTWARE VALIDATION",
+    "requirement": "Do not declare production readiness without appropriate supporting verification.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3421",
+    "part": 15,
+    "step": 3421,
+    "section": "FINAL SOFTWARE DELIVERY",
+    "requirement": "Deliver the actual latest corrected working software file.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3422",
+    "part": 15,
+    "step": 3422,
+    "section": "FINAL SOFTWARE DELIVERY",
+    "requirement": "Preserve the original working software as a recoverable backup.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3423",
+    "part": 15,
+    "step": 3423,
+    "section": "FINAL SOFTWARE DELIVERY",
+    "requirement": "Provide the final HTML file where the application architecture supports standalone HTML delivery.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3424",
+    "part": 15,
+    "step": 3424,
+    "section": "FINAL SOFTWARE DELIVERY",
+    "requirement": "Provide the applicable complete ZIP package.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3425",
+    "part": 15,
+    "step": 3425,
+    "section": "FINAL SOFTWARE DELIVERY",
+    "requirement": "Include all required application dependencies in the delivery package.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3426",
+    "part": 15,
+    "step": 3426,
+    "section": "FINAL SOFTWARE DELIVERY",
+    "requirement": "Include applicable backend files when required by the actual application architecture.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3427",
+    "part": 15,
+    "step": 3427,
+    "section": "FINAL SOFTWARE DELIVERY",
+    "requirement": "Include applicable database migration files.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3428",
+    "part": 15,
+    "step": 3428,
+    "section": "FINAL SOFTWARE DELIVERY",
+    "requirement": "Include the updated cumulative Master Checklist.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3429",
+    "part": 15,
+    "step": 3429,
+    "section": "FINAL SOFTWARE DELIVERY",
+    "requirement": "Include the applicable checklist progress JSON file.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3430",
+    "part": 15,
+    "step": 3430,
+    "section": "FINAL SOFTWARE DELIVERY",
+    "requirement": "Include the complete consolidated implementation prompt.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3431",
+    "part": 15,
+    "step": 3431,
+    "section": "FINAL SOFTWARE DELIVERY",
+    "requirement": "Include applicable installation and execution instructions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3432",
+    "part": 15,
+    "step": 3432,
+    "section": "FINAL SOFTWARE DELIVERY",
+    "requirement": "Include applicable Backup and Restore instructions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3433",
+    "part": 15,
+    "step": 3433,
+    "section": "FINAL SOFTWARE DELIVERY",
+    "requirement": "Include the actual software version information.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3434",
+    "part": 15,
+    "step": 3434,
+    "section": "FINAL SOFTWARE DELIVERY",
+    "requirement": "Include the actual completed implementation summary.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3435",
+    "part": 15,
+    "step": 3435,
+    "section": "FINAL SOFTWARE DELIVERY",
+    "requirement": "Include the actual verified test summary.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3436",
+    "part": 15,
+    "step": 3436,
+    "section": "FINAL SOFTWARE DELIVERY",
+    "requirement": "Include the actual unresolved issue list.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3437",
+    "part": 15,
+    "step": 3437,
+    "section": "FINAL SOFTWARE DELIVERY",
+    "requirement": "Include applicable known limitations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3438",
+    "part": 15,
+    "step": 3438,
+    "section": "FINAL SOFTWARE DELIVERY",
+    "requirement": "Verify that every delivered file exists.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3439",
+    "part": 15,
+    "step": 3439,
+    "section": "FINAL SOFTWARE DELIVERY",
+    "requirement": "Verify that the ZIP package opens successfully.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3440",
+    "part": 15,
+    "step": 3440,
+    "section": "FINAL SOFTWARE DELIVERY",
+    "requirement": "Verify that required package contents are present.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3441",
+    "part": 15,
+    "step": 3441,
+    "section": "FINAL SOFTWARE DELIVERY",
+    "requirement": "Verify applicable HTML file opening functionality.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3442",
+    "part": 15,
+    "step": 3442,
+    "section": "FINAL SOFTWARE DELIVERY",
+    "requirement": "Do not provide fabricated file names or nonexistent download links.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3443",
+    "part": 15,
+    "step": 3443,
+    "section": "FINAL SOFTWARE DELIVERY",
+    "requirement": "Do not claim successful file delivery before creating and verifying the actual files.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3444",
+    "part": 15,
+    "step": 3444,
+    "section": "FINAL ACCEPTANCE REPORT",
+    "requirement": "Report the actual number of implementation requirements reviewed.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3445",
+    "part": 15,
+    "step": 3445,
+    "section": "FINAL ACCEPTANCE REPORT",
+    "requirement": "Report the actual number of implementation requirements completed.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3446",
+    "part": 15,
+    "step": 3446,
+    "section": "FINAL ACCEPTANCE REPORT",
+    "requirement": "Report the actual number of unresolved implementation requirements.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3447",
+    "part": 15,
+    "step": 3447,
+    "section": "FINAL ACCEPTANCE REPORT",
+    "requirement": "Report the actual cumulative Master Checklist total.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3448",
+    "part": 15,
+    "step": 3448,
+    "section": "FINAL ACCEPTANCE REPORT",
+    "requirement": "Report the actual PASS count.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3449",
+    "part": 15,
+    "step": 3449,
+    "section": "FINAL ACCEPTANCE REPORT",
+    "requirement": "Report the actual FAIL count.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3450",
+    "part": 15,
+    "step": 3450,
+    "section": "FINAL ACCEPTANCE REPORT",
+    "requirement": "Report the actual RECHECK count.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3451",
+    "part": 15,
+    "step": 3451,
+    "section": "FINAL ACCEPTANCE REPORT",
+    "requirement": "Report the actual BLOCKED count.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3452",
+    "part": 15,
+    "step": 3452,
+    "section": "FINAL ACCEPTANCE REPORT",
+    "requirement": "Report the actual PENDING count.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3453",
+    "part": 15,
+    "step": 3453,
+    "section": "FINAL ACCEPTANCE REPORT",
+    "requirement": "Report the actual successful verification percentage.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3454",
+    "part": 15,
+    "step": 3454,
+    "section": "FINAL ACCEPTANCE REPORT",
+    "requirement": "Identify all unavailable testing environments.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3455",
+    "part": 15,
+    "step": 3455,
+    "section": "FINAL ACCEPTANCE REPORT",
+    "requirement": "Identify all unresolved server-side security requirements.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3456",
+    "part": 15,
+    "step": 3456,
+    "section": "FINAL ACCEPTANCE REPORT",
+    "requirement": "Identify all unresolved data migration or synchronization requirements.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3457",
+    "part": 15,
+    "step": 3457,
+    "section": "FINAL ACCEPTANCE REPORT",
+    "requirement": "Clearly distinguish implemented functionality from verified functionality.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3458",
+    "part": 15,
+    "step": 3458,
+    "section": "FINAL ACCEPTANCE REPORT",
+    "requirement": "Clearly distinguish software completion from testing completion.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3459",
+    "part": 15,
+    "step": 3459,
+    "section": "FINAL ACCEPTANCE REPORT",
+    "requirement": "Obtain final acceptance only after the applicable requirements and verification results have been presented accurately.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P15-3460",
+    "part": 15,
+    "step": 3460,
+    "section": "FINAL ACCEPTANCE REPORT",
+    "requirement": "Preserve the complete implementation specification, final software, cumulative checklist and verification evidence for future maintenance.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  }
+]

@@ -1,0 +1,26 @@
+{
+  "mainTabs": [
+    "SLR Advance",
+    "Digital Receipts",
+    "Overview",
+    "Profile",
+    "People",
+    "Book",
+    "Box",
+    "Bill",
+    "Payments",
+    "Voucher",
+    "Day Book",
+    "Cash Book",
+    "Handover",
+    "Category",
+    "Status",
+    "Reports",
+    "Resources",
+    "Search",
+    "Transfer",
+    "Special Note"
+  ],
+  "verificationStatus": "NOT_RUN",
+  "source": "CM_Centre_R48_Export_Corrections.html"
+}

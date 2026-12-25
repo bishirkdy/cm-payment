@@ -1,0 +1,257 @@
+CM CENTRE — CONSOLIDATED MASTER IMPLEMENTATION PROMPT
+
+PART 04/15 — COMMISSION, ALLOWANCE, OVERDUE, DEBT DEDUCTION AND CATEGORY RULES
+
+GENERAL APPLICABILITY
+
+426. Apply the specified Field Bill financial rules to Field Executive and PRO profiles.
+427. Apply identical applicable financial rules to both Departments.
+428. Preserve authorized Admin control over Field Bill processing.
+429. Do not grant Field Executive or PRO users administrative Bill editing authority.
+430. Preserve existing valid financial calculations and configurations.
+431. Calculate financial values using the applicable historical Issue records.
+432. Maintain independent Group One and Group Two calculations.
+
+GENERAL COMMISSION
+
+433. Maintain General Commission under Profile → Salary Information.
+434. Preserve General Commission One.
+435. Preserve General Commission Two.
+436. Enable General Commission One when only Period One is configured.
+437. Enable General Commission Two when only Period Two is configured.
+438. Enable both General Commissions when both Periods are configured.
+439. Maintain independent Commission percentages for both Groups.
+440. Apply General Commission One to applicable Group One collections.
+441. Apply General Commission Two to applicable Group Two collections.
+442. Do not apply Group One Commission to Group Two collections.
+443. Do not apply Group Two Commission to Group One collections.
+444. Preserve previously recorded Commission values.
+445. Do not retrospectively modify completed Bills when Commission settings change.
+
+SPECIAL COMMISSION
+
+446. Maintain Special Commission under Profile → Salary Information.
+447. Associate each Special Commission with its applicable Group.
+448. Assign Group One automatically when only Period One is configured.
+449. Assign Group Two automatically when only Period Two is configured.
+450. Allow Group selection when both Periods are configured.
+451. Support multiple Special Commissions within each Group.
+452. Allow identical Special Commission names with different percentages where valid.
+453. Maintain independent Special Commission records.
+454. Preserve Special Commission configuration history.
+455. Display applicable Special Commission sections within the Field Bill.
+456. Display Special Commission sections below the General Commission table.
+457. Display multiple applicable Special Commission sections independently.
+458. Preserve entered Special Commission values during valid Bill recalculations.
+459. Include applicable Special Commission amounts in the Bill financial summary.
+460. Prevent duplicate Special Commission calculations.
+461. Preserve historical Special Commission values after configuration changes.
+
+COMMISSION AND ALLOWANCE TABLE
+
+462. Preserve the Commission and Allowance table within Field Bill.
+463. Display General One and General Two independently.
+464. Display applicable allocated Commission percentages.
+465. Display the applicable Collection amount for each Group.
+466. Display the calculated Commission amount for each Group.
+467. Display the Net Amount after Commission.
+468. Display the applicable Allowance percentage.
+469. Display the calculated Allowance amount.
+470. Display the Net Amount after Allowance.
+471. Recalculate applicable values when authorized inputs change.
+472. Recalculate both Groups independently.
+473. Do not mix Group One and Group Two Collection amounts.
+474. Do not mix Group One and Group Two Commission amounts.
+475. Do not mix Group One and Group Two Allowance amounts.
+476. Preserve the existing valid calculation formulas unless explicitly corrected by this Master Prompt.
+
+OVERDUE ALLOWANCE CALCULATION
+
+477. Calculate overdue status using the original Book Issue Date.
+478. Use the Group saved in the original Issue record.
+479. Use the historical Period applicable to that Issue.
+480. Apply the Period One deadline of 40 days.
+481. Apply the Period Two deadline of 70 days.
+482. Include the final deadline day within the timely return period.
+483. Treat returns after the applicable deadline as overdue.
+484. Identify the eligible Collection amount associated with each overdue book.
+485. Apply overdue Allowance deduction to the applicable overdue Book amount.
+486. Do not automatically deduct Allowance from timely returned books belonging to the same Issue.
+487. Calculate timely and overdue Book amounts separately.
+488. Calculate Group One overdue Allowance independently.
+489. Calculate Group Two overdue Allowance independently.
+490. Include outstanding overdue books from previous Urgent Issues in the applicable overdue evaluation.
+491. Do not reset previous overdue conditions after Urgent Issue.
+492. Evaluate overdue books that remain outstanding beyond their original deadline.
+493. Apply existing applicable outstanding-book Allowance rules.
+494. Preserve the distinction between overdue returned amounts and overdue outstanding books.
+495. Do not invent Collection amounts for outstanding books.
+496. Display the applicable reason for every overdue Allowance deduction.
+497. Display Overdue status in red.
+498. Recalculate overdue status when the authorized Bill Date changes.
+499. Recalculate all affected Allowance amounts after the date change.
+500. Maintain consistent overdue information across Bills, History, Calendar and Reports.
+
+MANUAL ALLOWANCE ZERO OPTION
+
+501. Provide an authorized option to manually set Allowance to zero.
+502. Make this option available during applicable Field Bill processing.
+503. Do not restrict this option exclusively to overdue Bills.
+504. Allow authorized manual zeroing of Group One Allowance.
+505. Allow authorized manual zeroing of Group Two Allowance.
+506. Maintain independent manual Allowance adjustments for each Group.
+507. Recalculate all affected Bill totals immediately.
+508. Record the actual operator responsible for the adjustment.
+509. Record the adjustment date and time.
+510. Record the applicable adjustment reason.
+511. Preserve the original calculated Allowance information in the applicable history.
+512. Do not grant Field Executive or PRO users authority to perform manual Allowance adjustments.
+513. Prevent duplicate deductions following a manual Allowance adjustment.
+
+DEBT-RELATED ALLOWANCE DEDUCTION
+
+514. Preserve existing valid Debt-related Allowance deduction rules.
+515. Identify new unpaid Debt created through the applicable Bill.
+516. Apply the applicable Debt-related Allowance deduction when new unpaid Debt exists.
+517. Evaluate Group One independently.
+518. Evaluate Group Two independently.
+519. If both Groups are present and the new Debt rule applies, deduct the applicable Allowance for both Groups.
+520. Apply the existing Debt-related deduction rule when Cash Receipt is zero.
+521. Preserve applicable treatment of previous outstanding balances.
+522. Do not automatically treat every previous outstanding balance as newly created Debt.
+523. Preserve the existing Book Issue eligibility rule where the current Bill is cleared despite a previous outstanding balance.
+524. Prevent duplicate Allowance deductions for the same eligible amount.
+525. Prevent overlapping overdue and Debt deductions from exceeding the applicable Allowance.
+526. Display the applicable deduction reason.
+527. Display overdue-related and Debt-related deductions clearly.
+528. Recalculate affected values when the Bill amounts change.
+529. Preserve completed historical Debt and Allowance records.
+
+CATEGORY CALCULATION
+
+530. Apply the specified Management Category business rules to Field Executive and PRO profiles.
+531. Preserve the existing configured Category thresholds.
+532. Preserve Categories C1, C2, C3, C4 and C5.
+533. Preserve Category UN.
+534. Preserve Categories C1X, C2X, C3X, C4X and C5X.
+535. Preserve Category UNX.
+536. Determine the base Category using the applicable configured thresholds.
+537. Calculate Category eligibility independently for each applicable Group.
+538. Calculate Category eligibility using the original Book Issue records.
+539. Use the historical Period and applicable deadline.
+540. Include eligible timely Collection amounts.
+541. Exclude late Collection amounts from base Category promotion.
+542. Do not introduce new Category thresholds based solely on illustrative examples.
+
+CUMULATIVE TIMELY COLLECTION
+
+543. Support partial Book Returns across multiple Bills.
+544. Accumulate eligible timely Collection amounts belonging to the same applicable Issue.
+545. Include timely partial Returns completed before the deadline.
+546. Include timely partial Returns completed on the final deadline day.
+547. Recalculate the applicable Category when additional timely Collection amounts are received.
+548. Allow Category promotion when the cumulative eligible amount reaches a higher configured threshold.
+549. Do not require all timely collections to be included in a single Bill.
+550. Do not combine unrelated Issue records incorrectly.
+551. Do not combine Group One and Group Two Collection amounts.
+552. Update the applicable Category without rewriting completed Bill financial records.
+
+PERIOD ONE CATEGORY EXAMPLE
+
+553. Consider an Issue containing ten books under Period One.
+554. Assume nine books are returned on day 39 with an eligible Collection of ₹50,000.
+555. Assume the remaining book is returned on day 40 with an eligible Collection of ₹2,000.
+556. Calculate the cumulative eligible timely Collection as ₹52,000.
+557. If the actual configured thresholds classify ₹50,000 as C2 and ₹52,000 as C1, update the applicable Category from C2 to C1.
+558. Preserve the original financial values of the first Bill.
+559. Preserve the original financial values of the second Bill.
+560. Update only the applicable Category information and related Category history.
+561. Apply the same cumulative principle to Period Two using its 70-day deadline.
+562. Treat these amounts and Category thresholds as illustrative examples only.
+
+OVERDUE CATEGORY AND X CLASSIFICATION
+
+563. Preserve the eligible base Category when applying an overdue X classification.
+564. Convert C1 to C1X when the applicable X condition is satisfied.
+565. Convert C2 to C2X when the applicable X condition is satisfied.
+566. Convert C3 to C3X when the applicable X condition is satisfied.
+567. Convert C4 to C4X when the applicable X condition is satisfied.
+568. Convert C5 to C5X when the applicable X condition is satisfied.
+569. Convert UN to UNX when the applicable X condition is satisfied.
+570. Apply the applicable X classification when overdue Allowance deduction is required.
+571. Include applicable overdue outstanding books from previous Urgent Issues.
+572. Include applicable current Issue books remaining outstanding beyond the deadline.
+573. Preserve the original base Category.
+574. Do not promote the base Category using late Collection amounts.
+575. Do not reset overdue Category consequences through Urgent Book Issue.
+576. Apply Group One Category consequences independently.
+577. Apply Group Two Category consequences independently.
+578. Preserve existing applicable Category and Allowance deduction relationships.
+579. Record the reason for the applicable X classification.
+580. Preserve historical Category changes.
+
+BILL FINANCIAL SUMMARY
+
+581. Preserve the following Bill summary order:
+
+- Net Amount
+- Bank Amount
+- Advance Due
+- Balance Due
+- Cash Receipt
+- Advance Paid
+- Balance Paid
+
+582. Calculate Net Amount using all applicable financial components.
+583. Preserve applicable Bank Amount calculations.
+584. Preserve applicable Advance Due calculations.
+585. Preserve applicable Balance Due calculations.
+586. Calculate the expected Cash Receipt automatically.
+587. Allow authorized manual Cash Receipt override.
+588. Recalculate the expected Cash Receipt when a related financial amount changes.
+589. Discard the previous manual override when such recalculation is required.
+590. Update In-Hand Cash according to the actual Cash Receipt.
+591. If Cash Receipt is zero, In-Hand Cash for that transaction shall be zero.
+592. Preserve applicable Advance Paid calculations.
+593. Display the applicable Debt component within Balance Paid.
+594. Display the applicable Group One deducted Allowance component.
+595. Display the applicable Group Two deducted Allowance component.
+596. Prevent duplicate inclusion of deducted Allowance.
+597. Preserve the existing valid financial summary relationships.
+598. Update all affected totals consistently before Bill confirmation.
+
+PERMISSION LETTER AND OUTSTANDING DEBT
+
+599. Preserve the existing Permission Letter workflow.
+600. Allow authorized attachment of a Permission Letter through the applicable History Pin option.
+601. Associate the Permission Letter with the relevant Profile and Debt record.
+602. Preserve the attached Permission Letter in applicable History.
+603. Allow the authorized Done confirmation for the Permission Letter workflow.
+604. Apply the existing Book Issue permission exception after successful attachment and confirmation.
+605. Do not confuse Permission Letter Done with Cashier-only Handover Done.
+606. Do not allow a Permission Letter to bypass unrelated Book Issue restrictions.
+607. Include applicable Permission Letters in Reports.
+608. Preserve Permission Letter history.
+
+FINANCIAL HISTORY AND REPORT CONSISTENCY
+
+609. Preserve original Bill financial values after completion.
+610. Preserve historical Commission values.
+611. Preserve historical Allowance values.
+612. Preserve historical Debt values.
+613. Preserve historical Group assignments.
+614. Preserve historical Period assignments.
+615. Preserve applicable Category history.
+616. Maintain consistent financial values across Bills and History.
+617. Maintain consistent financial values across Reports.
+618. Maintain consistent financial values across Cashbook and applicable ledgers.
+619. Maintain consistent overdue information across all affected modules.
+620. Prevent duplicate financial entries.
+621. Prevent failed or cancelled transactions from modifying confirmed financial balances.
+622. Process related financial updates consistently and atomically wherever supported.
+623. Preserve all applicable audit information.
+624. Include every applicable financial calculation and validation in the cumulative Master Checklist.
+
+END OF PART 04/15
+
+Next: PART 05/15 — Common Boxes, Customers, Box Issue, Return and Collection Rules.

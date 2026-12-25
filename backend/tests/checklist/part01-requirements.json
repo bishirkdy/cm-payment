@@ -1,0 +1,947 @@
+[
+  {
+    "id": "CM-P01-001",
+    "part": 1,
+    "step": 1,
+    "section": "GENERAL IMPLEMENTATION",
+    "requirement": "Implement all 15 Parts of this Master Prompt in the latest working version of CM Centre.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P01-002",
+    "part": 1,
+    "step": 2,
+    "section": "GENERAL IMPLEMENTATION",
+    "requirement": "Treat all 15 Parts as one continuous implementation requirement.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P01-003",
+    "part": 1,
+    "step": 3,
+    "section": "GENERAL IMPLEMENTATION",
+    "requirement": "Review the complete existing software before implementing changes.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P01-004",
+    "part": 1,
+    "step": 4,
+    "section": "GENERAL IMPLEMENTATION",
+    "requirement": "Preserve all existing valid records and transactions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P01-005",
+    "part": 1,
+    "step": 5,
+    "section": "GENERAL IMPLEMENTATION",
+    "requirement": "Preserve all unrelated existing functionality.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P01-006",
+    "part": 1,
+    "step": 6,
+    "section": "GENERAL IMPLEMENTATION",
+    "requirement": "Preserve existing configurations and historical records.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P01-007",
+    "part": 1,
+    "step": 7,
+    "section": "GENERAL IMPLEMENTATION",
+    "requirement": "Replace previous requirements wherever they conflict with this Master Prompt.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P01-008",
+    "part": 1,
+    "step": 8,
+    "section": "GENERAL IMPLEMENTATION",
+    "requirement": "Implement changes at both interface and functional levels.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P01-009",
+    "part": 1,
+    "step": 9,
+    "section": "GENERAL IMPLEMENTATION",
+    "requirement": "Update all affected functions and calculations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P01-010",
+    "part": 1,
+    "step": 10,
+    "section": "GENERAL IMPLEMENTATION",
+    "requirement": "Update all affected validations and data structures.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P01-011",
+    "part": 1,
+    "step": 11,
+    "section": "GENERAL IMPLEMENTATION",
+    "requirement": "Update all affected dependencies and integrations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P01-012",
+    "part": 1,
+    "step": 12,
+    "section": "GENERAL IMPLEMENTATION",
+    "requirement": "Update all affected histories and reports.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P01-013",
+    "part": 1,
+    "step": 13,
+    "section": "GENERAL IMPLEMENTATION",
+    "requirement": "Do not introduce duplicate modules or functions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P01-014",
+    "part": 1,
+    "step": 14,
+    "section": "GENERAL IMPLEMENTATION",
+    "requirement": "Reuse existing valid functionality wherever possible.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P01-015",
+    "part": 1,
+    "step": 15,
+    "section": "GENERAL IMPLEMENTATION",
+    "requirement": "Maintain a consistent professional interface.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P01-016",
+    "part": 1,
+    "step": 16,
+    "section": "GENERAL IMPLEMENTATION",
+    "requirement": "Preserve desktop and mobile compatibility.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P01-017",
+    "part": 1,
+    "step": 17,
+    "section": "DEPARTMENT CONFIGURATION",
+    "requirement": "Support the following five specifically configured Department categories:\n- Field Executive\n- PRO\n- Office\n- Management\n- Cashier",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P01-018",
+    "part": 1,
+    "step": 18,
+    "section": "DEPARTMENT CONFIGURATION",
+    "requirement": "Support all other Departments created by Admin.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P01-019",
+    "part": 1,
+    "step": 19,
+    "section": "DEPARTMENT CONFIGURATION",
+    "requirement": "Preserve Admin as an independent system role.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P01-020",
+    "part": 1,
+    "step": 20,
+    "section": "DEPARTMENT CONFIGURATION",
+    "requirement": "Do not automatically create Departments.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P01-021",
+    "part": 1,
+    "step": 21,
+    "section": "DEPARTMENT CONFIGURATION",
+    "requirement": "Allow Admin to create and configure Departments.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P01-022",
+    "part": 1,
+    "step": 22,
+    "section": "DEPARTMENT CONFIGURATION",
+    "requirement": "Use stable Department IDs.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P01-023",
+    "part": 1,
+    "step": 23,
+    "section": "DEPARTMENT CONFIGURATION",
+    "requirement": "Do not determine permissions exclusively through Department display names.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P01-024",
+    "part": 1,
+    "step": 24,
+    "section": "DEPARTMENT CONFIGURATION",
+    "requirement": "Allow Department names to be changed without losing assigned rules.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P01-025",
+    "part": 1,
+    "step": 25,
+    "section": "DEPARTMENT CONFIGURATION",
+    "requirement": "Assign the appropriate permission and business rule configuration to each Department.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P01-026",
+    "part": 1,
+    "step": 26,
+    "section": "DEPARTMENT CONFIGURATION",
+    "requirement": "Preserve historical Department information.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P01-027",
+    "part": 1,
+    "step": 27,
+    "section": "DEPARTMENT CONFIGURATION",
+    "requirement": "Apply the specified default configuration to Other Departments.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P01-028",
+    "part": 1,
+    "step": 28,
+    "section": "DEPARTMENT CONFIGURATION",
+    "requirement": "Do not apply the Other Department default configuration to the five specifically configured Department categories.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P01-029",
+    "part": 1,
+    "step": 29,
+    "section": "THREE INDEPENDENT CONFIGURATIONS",
+    "requirement": "Maintain Department Applicability as an independent configuration.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P01-030",
+    "part": 1,
+    "step": 30,
+    "section": "THREE INDEPENDENT CONFIGURATIONS",
+    "requirement": "Maintain User Access Permissions as an independent configuration.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P01-031",
+    "part": 1,
+    "step": 31,
+    "section": "THREE INDEPENDENT CONFIGURATIONS",
+    "requirement": "Maintain Department Business Rules as an independent configuration.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P01-032",
+    "part": 1,
+    "step": 32,
+    "section": "THREE INDEPENDENT CONFIGURATIONS",
+    "requirement": "Department Applicability shall determine whose records are eligible for a function.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P01-033",
+    "part": 1,
+    "step": 33,
+    "section": "THREE INDEPENDENT CONFIGURATIONS",
+    "requirement": "User Access Permissions shall determine who can operate a function.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P01-034",
+    "part": 1,
+    "step": 34,
+    "section": "THREE INDEPENDENT CONFIGURATIONS",
+    "requirement": "Business Rules shall determine how an applicable operation is processed.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P01-035",
+    "part": 1,
+    "step": 35,
+    "section": "THREE INDEPENDENT CONFIGURATIONS",
+    "requirement": "Do not confuse Department Applicability with User Access Permissions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P01-036",
+    "part": 1,
+    "step": 36,
+    "section": "THREE INDEPENDENT CONFIGURATIONS",
+    "requirement": "Do not grant operational authority merely because a function applies to a Department.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P01-037",
+    "part": 1,
+    "step": 37,
+    "section": "THREE INDEPENDENT CONFIGURATIONS",
+    "requirement": "Do not make a business rule applicable merely because a User can view its records.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P01-038",
+    "part": 1,
+    "step": 38,
+    "section": "THREE INDEPENDENT CONFIGURATIONS",
+    "requirement": "Allow authorized Users to operate applicable records of other Departments only where explicitly permitted.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P01-039",
+    "part": 1,
+    "step": 39,
+    "section": "ACCESS PERMISSION STRUCTURE",
+    "requirement": "Support No Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P01-040",
+    "part": 1,
+    "step": 40,
+    "section": "ACCESS PERMISSION STRUCTURE",
+    "requirement": "Support View Only.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P01-041",
+    "part": 1,
+    "step": 41,
+    "section": "ACCESS PERMISSION STRUCTURE",
+    "requirement": "Support Full Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P01-042",
+    "part": 1,
+    "step": 42,
+    "section": "ACCESS PERMISSION STRUCTURE",
+    "requirement": "Support Custom Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P01-043",
+    "part": 1,
+    "step": 43,
+    "section": "ACCESS PERMISSION STRUCTURE",
+    "requirement": "Apply permissions to Main Tabs.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P01-044",
+    "part": 1,
+    "step": 44,
+    "section": "ACCESS PERMISSION STRUCTURE",
+    "requirement": "Apply permissions to Sub Tabs.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P01-045",
+    "part": 1,
+    "step": 45,
+    "section": "ACCESS PERMISSION STRUCTURE",
+    "requirement": "Apply permissions to Subdivisions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P01-046",
+    "part": 1,
+    "step": 46,
+    "section": "ACCESS PERMISSION STRUCTURE",
+    "requirement": "Apply permissions to Subheadings.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P01-047",
+    "part": 1,
+    "step": 47,
+    "section": "ACCESS PERMISSION STRUCTURE",
+    "requirement": "Apply permissions to individual functions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P01-048",
+    "part": 1,
+    "step": 48,
+    "section": "ACCESS PERMISSION STRUCTURE",
+    "requirement": "Maintain the actual software navigation hierarchy.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P01-049",
+    "part": 1,
+    "step": 49,
+    "section": "ACCESS PERMISSION STRUCTURE",
+    "requirement": "Do not invent permission entries for nonexistent functions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P01-050",
+    "part": 1,
+    "step": 50,
+    "section": "ACCESS PERMISSION STRUCTURE",
+    "requirement": "View Only shall permit authorized viewing without unauthorized modification.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P01-051",
+    "part": 1,
+    "step": 51,
+    "section": "ACCESS PERMISSION STRUCTURE",
+    "requirement": "Full Access shall remain subject to applicable business rules and mandatory restrictions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P01-052",
+    "part": 1,
+    "step": 52,
+    "section": "ACCESS PERMISSION STRUCTURE",
+    "requirement": "Custom Access shall permit individual function-level configuration.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P01-053",
+    "part": 1,
+    "step": 53,
+    "section": "ACCESS PERMISSION STRUCTURE",
+    "requirement": "Enforce applicable record-level access scopes.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P01-054",
+    "part": 1,
+    "step": 54,
+    "section": "ACCESS PERMISSION STRUCTURE",
+    "requirement": "Support Own Profile access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P01-055",
+    "part": 1,
+    "step": 55,
+    "section": "ACCESS PERMISSION STRUCTURE",
+    "requirement": "Support Own Department access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P01-056",
+    "part": 1,
+    "step": 56,
+    "section": "ACCESS PERMISSION STRUCTURE",
+    "requirement": "Support Selected Departments access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P01-057",
+    "part": 1,
+    "step": 57,
+    "section": "ACCESS PERMISSION STRUCTURE",
+    "requirement": "Support All Applicable Records access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P01-058",
+    "part": 1,
+    "step": 58,
+    "section": "ACCESS PERMISSION STRUCTURE",
+    "requirement": "Prevent unauthorized access outside the assigned scope.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P01-059",
+    "part": 1,
+    "step": 59,
+    "section": "ACCESS PERMISSION STRUCTURE",
+    "requirement": "Hide unauthorized navigation items.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P01-060",
+    "part": 1,
+    "step": 60,
+    "section": "ACCESS PERMISSION STRUCTURE",
+    "requirement": "Prevent unauthorized operations at the functional level.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P01-061",
+    "part": 1,
+    "step": 61,
+    "section": "DEPARTMENT ACCESS SUMMARY",
+    "requirement": "Field Executive shall receive the specifically defined Field Executive access configuration.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P01-062",
+    "part": 1,
+    "step": 62,
+    "section": "DEPARTMENT ACCESS SUMMARY",
+    "requirement": "PRO shall receive the same access configuration and applicable business rules as Field Executive.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P01-063",
+    "part": 1,
+    "step": 63,
+    "section": "DEPARTMENT ACCESS SUMMARY",
+    "requirement": "Office shall receive the specifically defined Office access configuration.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P01-064",
+    "part": 1,
+    "step": 64,
+    "section": "DEPARTMENT ACCESS SUMMARY",
+    "requirement": "Management shall receive complete Software View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P01-065",
+    "part": 1,
+    "step": 65,
+    "section": "DEPARTMENT ACCESS SUMMARY",
+    "requirement": "Management shall also receive all Office Department operational permissions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P01-066",
+    "part": 1,
+    "step": 66,
+    "section": "DEPARTMENT ACCESS SUMMARY",
+    "requirement": "Management View Access shall not automatically grant additional operational authority.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P01-067",
+    "part": 1,
+    "step": 67,
+    "section": "DEPARTMENT ACCESS SUMMARY",
+    "requirement": "Cashier shall receive Handover access only.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P01-068",
+    "part": 1,
+    "step": 68,
+    "section": "DEPARTMENT ACCESS SUMMARY",
+    "requirement": "Cashier shall have access to Digital Payment Handover and Admin Handover.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P01-069",
+    "part": 1,
+    "step": 69,
+    "section": "DEPARTMENT ACCESS SUMMARY",
+    "requirement": "Cashier shall have exclusive Handover Done authority.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P01-070",
+    "part": 1,
+    "step": 70,
+    "section": "DEPARTMENT ACCESS SUMMARY",
+    "requirement": "Admin shall not have Handover Done authority.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P01-071",
+    "part": 1,
+    "step": 71,
+    "section": "DEPARTMENT ACCESS SUMMARY",
+    "requirement": "Other Departments shall inherit Office access, excluding Digital Payment.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P01-072",
+    "part": 1,
+    "step": 72,
+    "section": "DEPARTMENT ACCESS SUMMARY",
+    "requirement": "Other Departments shall follow their separately specified Type-wise Physical Book replacement rules.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P01-073",
+    "part": 1,
+    "step": 73,
+    "section": "DEPARTMENT ACCESS SUMMARY",
+    "requirement": "Preserve all Department-specific exceptions defined in subsequent Parts.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P01-074",
+    "part": 1,
+    "step": 74,
+    "section": "ADMIN AUTHORITY",
+    "requirement": "Preserve Admin's existing administrative authority.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P01-075",
+    "part": 1,
+    "step": 75,
+    "section": "ADMIN AUTHORITY",
+    "requirement": "Admin shall manage Department configurations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P01-076",
+    "part": 1,
+    "step": 76,
+    "section": "ADMIN AUTHORITY",
+    "requirement": "Admin shall manage User permissions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P01-077",
+    "part": 1,
+    "step": 77,
+    "section": "ADMIN AUTHORITY",
+    "requirement": "Admin shall manage applicable administrative transactions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P01-078",
+    "part": 1,
+    "step": 78,
+    "section": "ADMIN AUTHORITY",
+    "requirement": "Admin authority shall remain subject to mandatory business rules.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P01-079",
+    "part": 1,
+    "step": 79,
+    "section": "ADMIN AUTHORITY",
+    "requirement": "Admin shall not bypass Department Applicability restrictions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P01-080",
+    "part": 1,
+    "step": 80,
+    "section": "ADMIN AUTHORITY",
+    "requirement": "Admin shall not bypass the exclusive Cashier Handover Done restriction.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P01-081",
+    "part": 1,
+    "step": 81,
+    "section": "ADMIN AUTHORITY",
+    "requirement": "Preserve Admin's authority over authorized Book Issue and Return operations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P01-082",
+    "part": 1,
+    "step": 82,
+    "section": "ADMIN AUTHORITY",
+    "requirement": "Preserve Admin's authority over authorized Profile-level configurations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P01-083",
+    "part": 1,
+    "step": 83,
+    "section": "ADMIN AUTHORITY",
+    "requirement": "Record administrative permission changes in Administrative History.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P01-084",
+    "part": 1,
+    "step": 84,
+    "section": "MULTI-DEPARTMENT FOUNDATION",
+    "requirement": "Allow one User Account to be assigned multiple Departments.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P01-085",
+    "part": 1,
+    "step": 85,
+    "section": "MULTI-DEPARTMENT FOUNDATION",
+    "requirement": "Preserve one User ID for each individual.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P01-086",
+    "part": 1,
+    "step": 86,
+    "section": "MULTI-DEPARTMENT FOUNDATION",
+    "requirement": "Preserve one Profile ID for each individual.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P01-087",
+    "part": 1,
+    "step": 87,
+    "section": "MULTI-DEPARTMENT FOUNDATION",
+    "requirement": "Allow only one active operational Department at a time.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P01-088",
+    "part": 1,
+    "step": 88,
+    "section": "MULTI-DEPARTMENT FOUNDATION",
+    "requirement": "Apply only the selected Department's operational permissions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P01-089",
+    "part": 1,
+    "step": 89,
+    "section": "MULTI-DEPARTMENT FOUNDATION",
+    "requirement": "Never automatically combine permissions from multiple Departments.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P01-090",
+    "part": 1,
+    "step": 90,
+    "section": "MULTI-DEPARTMENT FOUNDATION",
+    "requirement": "Preserve Profile-specific business rules independently of the User's active operational Department.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P01-091",
+    "part": 1,
+    "step": 91,
+    "section": "MULTI-DEPARTMENT FOUNDATION",
+    "requirement": "Do not allow Department Switching to bypass mandatory restrictions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P01-092",
+    "part": 1,
+    "step": 92,
+    "section": "MULTI-DEPARTMENT FOUNDATION",
+    "requirement": "Implement the detailed Multi-Department requirements specified in Part 13.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P01-093",
+    "part": 1,
+    "step": 93,
+    "section": "IMPLEMENTATION CONSISTENCY",
+    "requirement": "Apply permissions consistently throughout the software.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P01-094",
+    "part": 1,
+    "step": 94,
+    "section": "IMPLEMENTATION CONSISTENCY",
+    "requirement": "Apply Department Applicability consistently to Profile selection.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P01-095",
+    "part": 1,
+    "step": 95,
+    "section": "IMPLEMENTATION CONSISTENCY",
+    "requirement": "Apply Department Applicability consistently to search results.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P01-096",
+    "part": 1,
+    "step": 96,
+    "section": "IMPLEMENTATION CONSISTENCY",
+    "requirement": "Apply Department Applicability consistently to filters and dropdowns.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P01-097",
+    "part": 1,
+    "step": 97,
+    "section": "IMPLEMENTATION CONSISTENCY",
+    "requirement": "Apply Department Applicability consistently to applicable Reports.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P01-098",
+    "part": 1,
+    "step": 98,
+    "section": "IMPLEMENTATION CONSISTENCY",
+    "requirement": "Use actual configured Department names in relevant interfaces.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P01-099",
+    "part": 1,
+    "step": 99,
+    "section": "IMPLEMENTATION CONSISTENCY",
+    "requirement": "Preserve valid historical records when Department configurations change.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P01-100",
+    "part": 1,
+    "step": 100,
+    "section": "IMPLEMENTATION CONSISTENCY",
+    "requirement": "Prevent unauthorized access through alternative navigation or direct function execution.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P01-101",
+    "part": 1,
+    "step": 101,
+    "section": "IMPLEMENTATION CONSISTENCY",
+    "requirement": "Preserve existing data safety and recovery functionality.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P01-102",
+    "part": 1,
+    "step": 102,
+    "section": "IMPLEMENTATION CONSISTENCY",
+    "requirement": "Include all new requirements in the cumulative Master Checklist.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P01-103",
+    "part": 1,
+    "step": 103,
+    "section": "IMPLEMENTATION CONSISTENCY",
+    "requirement": "Preserve all previous Checklist Steps and IDs.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P01-104",
+    "part": 1,
+    "step": 104,
+    "section": "IMPLEMENTATION CONSISTENCY",
+    "requirement": "Mark tests as PASS only after actual successful verification.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P01-105",
+    "part": 1,
+    "step": 105,
+    "section": "IMPLEMENTATION CONSISTENCY",
+    "requirement": "Implement all remaining Parts before declaring the consolidated implementation complete.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  }
+]

@@ -1,0 +1,258 @@
+PART 12/15 — Inventory Books, Proceed and Parcel Generate: Keyboard Navigation and Automatic Focus.
+
+CM CENTRE — CONSOLIDATED MASTER IMPLEMENTATION PROMPT
+
+PART 12/15 — INVENTORY BOOKS, PROCEED AND PARCEL GENERATE: KEYBOARD NAVIGATION AND AUTOMATIC FOCUS
+
+GENERAL IMPLEMENTATION
+
+2318. Correct keyboard navigation within Inventory → Books.
+2319. Apply the corrections to the Proceed screen.
+2320. Apply the corrections to the Parcel Generate screen.
+2321. Review the actual existing input fields in both screens.
+2322. Preserve the existing valid interface design.
+2323. Preserve the existing applicable field order except for the explicitly required navigation corrections.
+2324. Preserve existing calculations.
+2325. Preserve existing validation rules.
+2326. Preserve existing Book generation functionality.
+2327. Preserve existing Parcel generation functionality.
+2328. Preserve existing administrative permissions.
+
+NAME FIELD NAVIGATION
+
+2329. Allow the User to enter the Name using the keyboard.
+2330. When Enter is pressed in the valid Name field, move focus immediately to Amount per Book.
+2331. Activate the Amount per Book input automatically.
+2332. Allow immediate typing into Amount per Book.
+2333. Do not require an additional mouse click.
+2334. Do not require an additional Enter press.
+2335. Do not accidentally submit the complete form when Enter is pressed in the Name field.
+
+AMOUNT PER BOOK NAVIGATION
+
+2336. Allow the User to enter Amount per Book using the keyboard.
+2337. Preserve existing Amount per Book calculations.
+2338. Preserve applicable numeric input validations.
+2339. When Enter is pressed after a valid Amount per Book entry, move focus immediately to Book Serial.
+2340. Activate the Book Serial input automatically.
+2341. Allow immediate typing into Book Serial.
+2342. Do not require an additional mouse click.
+2343. Do not require an additional Enter press.
+2344. Prevent premature form submission.
+
+BOOK SERIAL SEARCH AND SUGGESTIONS
+
+2345. Provide live Book Serial suggestions while typing.
+2346. Search existing applicable Book Serial records.
+2347. Display matching Book Serial suggestions.
+2348. Preserve the existing Book Serial selection functionality.
+2349. Allow navigation through suggestions using the Down Arrow key.
+2350. Allow navigation through suggestions using the Up Arrow key.
+2351. Clearly highlight the currently selected suggestion.
+2352. Keep the highlighted suggestion visible while navigating.
+2353. Allow selection of the highlighted Book Serial using Enter.
+2354. Apply the selected Book Serial to the input field.
+2355. Preserve the selected Book Serial's actual record identity.
+2356. Close the suggestion list after successful selection.
+2357. Move focus immediately to the next applicable input field.
+2358. Do not require a second Enter press to move to the next field.
+2359. Do not require a mouse click after selecting Book Serial.
+2360. Preserve mouse and touch selection functionality.
+
+NEW BOOK SERIAL CREATION
+
+2361. Identify when the entered Book Serial does not exist.
+2362. Display the applicable Create New Book Serial option.
+2363. Allow selection of the creation option using keyboard navigation.
+2364. Allow Enter to activate the authorized creation workflow.
+2365. Preserve existing Book Serial creation validations.
+2366. Prevent unauthorized Book Serial creation.
+2367. Prevent duplicate Book Serial configuration records.
+2368. Allow completion of the valid creation workflow using the keyboard.
+2369. Select the newly created Book Serial automatically after successful creation.
+2370. Populate the applicable Book Serial input.
+2371. Preserve the newly created Book Serial's unique identity.
+2372. Close the creation interface after successful confirmation.
+2373. Move focus immediately to the next applicable input field.
+2374. Do not require the User to search for the newly created Book Serial again.
+2375. Do not require an additional Enter press after successful creation.
+2376. Preserve the new Book Serial record for subsequent authorized use.
+2377. Do not advance focus if creation fails.
+2378. Display the applicable validation error when creation fails.
+
+BOOK TYPE SEARCH AND SUGGESTIONS
+
+2379. Provide live Book Type suggestions while typing.
+2380. Search existing applicable Book Type records.
+2381. Display matching Book Type suggestions.
+2382. Preserve existing Book Type selection functionality.
+2383. Allow navigation through Book Type suggestions using the Down Arrow key.
+2384. Allow navigation through Book Type suggestions using the Up Arrow key.
+2385. Clearly highlight the currently selected Book Type suggestion.
+2386. Keep the highlighted suggestion visible while navigating.
+2387. Allow selection of the highlighted Book Type using Enter.
+2388. Apply the selected Book Type to the input field.
+2389. Preserve the selected Book Type's actual record identity.
+2390. Close the suggestion list after successful selection.
+2391. Move focus immediately to the next applicable input field.
+2392. Do not require a second Enter press to move to the next field.
+2393. Do not require a mouse click after selecting Book Type.
+2394. Preserve mouse and touch selection functionality.
+
+NEW BOOK TYPE CREATION
+
+2395. Identify when the entered Book Type does not exist.
+2396. Display the applicable Create New Book Type option.
+2397. Allow selection of the creation option using keyboard navigation.
+2398. Allow Enter to activate the authorized creation workflow.
+2399. Preserve existing Book Type creation validations.
+2400. Prevent unauthorized Book Type creation.
+2401. Prevent duplicate Book Type configuration records.
+2402. Allow completion of the valid creation workflow using the keyboard.
+2403. Select the newly created Book Type automatically after successful creation.
+2404. Populate the applicable Book Type input.
+2405. Preserve the newly created Book Type's unique identity.
+2406. Close the creation interface after successful confirmation.
+2407. Move focus immediately to the next applicable input field.
+2408. Do not require the User to search for the newly created Book Type again.
+2409. Do not require an additional Enter press after successful creation.
+2410. Preserve the new Book Type record for subsequent authorized use.
+2411. Do not advance focus if creation fails.
+2412. Display the applicable validation error when creation fails.
+2413. Preserve stable Book Type identities used by Type-wise replacement calculations.
+2414. Do not allow duplicate Book Type creation to bypass Book Issue restrictions.
+
+REMAINING INPUT FIELD NAVIGATION
+
+2415. Preserve the actual existing sequence of remaining input fields.
+2416. Move focus to the next applicable field when Enter is pressed after a valid entry.
+2417. Activate the next input automatically.
+2418. Allow immediate keyboard entry.
+2419. Skip fields that are hidden or disabled under the applicable configuration.
+2420. Do not focus unauthorized input fields.
+2421. Preserve normal Tab navigation.
+2422. Preserve normal Shift + Tab navigation.
+2423. Preserve existing applicable dropdown keyboard controls.
+2424. Preserve normal mouse navigation.
+2425. Preserve normal touch navigation.
+2426. Do not introduce unnecessary additional keyboard steps.
+
+REQUIRED KEYBOARD FLOW
+
+2427. Implement the following initial keyboard sequence: Name → Amount per Book → Book Serial.
+2428. Continue from Book Serial according to the existing applicable field order.
+2429. Apply keyboard selection and automatic focus movement wherever Book Type appears in that sequence.
+2430. Allow the User to complete the applicable data entry without repeatedly using the mouse.
+2431. Require only one Enter press to confirm a highlighted existing suggestion and advance.
+2432. After successful new Serial or Type creation, advance automatically to the next applicable field.
+2433. Preserve entered values while moving between fields.
+2434. Preserve entered values while opening and closing suggestion lists.
+2435. Preserve entered values while creating a new Serial or Type.
+2436. Do not clear unrelated valid inputs during focus movement.
+
+VALIDATION AND ERROR HANDLING
+
+2437. Validate the current input before advancing where required.
+2438. Keep focus on the invalid input when validation fails.
+2439. Display the applicable validation message.
+2440. Allow immediate correction of the invalid value.
+2441. Do not advance to the next field when mandatory validation fails.
+2442. Do not accidentally confirm the complete form while a suggestion list is active.
+2443. Do not accidentally confirm the complete form while a creation dialog is active.
+2444. Prevent duplicate record creation caused by repeated Enter presses.
+2445. Prevent duplicate form submission.
+2446. Prevent duplicate Book generation.
+2447. Prevent duplicate Parcel generation.
+2448. Preserve existing confirmation requirements.
+2449. Preserve existing cancellation functionality.
+2450. Preserve valid entered information after a recoverable validation error.
+
+PROCEED SCREEN IMPLEMENTATION
+
+2451. Implement all applicable keyboard corrections within Inventory → Books → Proceed.
+2452. Verify Name to Amount per Book navigation.
+2453. Verify Amount per Book to Book Serial navigation.
+2454. Verify Book Serial live suggestions.
+2455. Verify Book Serial Up and Down Arrow navigation.
+2456. Verify existing Book Serial selection using Enter.
+2457. Verify new Book Serial creation using the keyboard.
+2458. Verify automatic focus after Book Serial selection.
+2459. Verify automatic focus after Book Serial creation.
+2460. Verify Book Type live suggestions.
+2461. Verify Book Type Up and Down Arrow navigation.
+2462. Verify existing Book Type selection using Enter.
+2463. Verify new Book Type creation using the keyboard.
+2464. Verify automatic focus after Book Type selection.
+2465. Verify automatic focus after Book Type creation.
+2466. Verify navigation through all remaining applicable fields.
+2467. Verify existing Proceed calculations.
+2468. Verify existing Proceed validation rules.
+2469. Verify successful authorized Proceed completion.
+2470. Verify duplicate submission prevention.
+
+PARCEL GENERATE SCREEN IMPLEMENTATION
+
+2471. Implement all applicable keyboard corrections within Parcel Generate.
+2472. Verify Name to Amount per Book navigation.
+2473. Verify Amount per Book to Book Serial navigation.
+2474. Verify Book Serial live suggestions.
+2475. Verify Book Serial Up and Down Arrow navigation.
+2476. Verify existing Book Serial selection using Enter.
+2477. Verify new Book Serial creation using the keyboard.
+2478. Verify automatic focus after Book Serial selection.
+2479. Verify automatic focus after Book Serial creation.
+2480. Verify Book Type live suggestions.
+2481. Verify Book Type Up and Down Arrow navigation.
+2482. Verify existing Book Type selection using Enter.
+2483. Verify new Book Type creation using the keyboard.
+2484. Verify automatic focus after Book Type selection.
+2485. Verify automatic focus after Book Type creation.
+2486. Verify navigation through all remaining applicable fields.
+2487. Verify existing Parcel calculations.
+2488. Verify existing Parcel validation rules.
+2489. Verify successful authorized Parcel generation.
+2490. Verify duplicate Parcel generation prevention.
+
+DESKTOP AND MOBILE COMPATIBILITY
+
+2491. Preserve desktop keyboard compatibility.
+2492. Preserve mobile touch compatibility.
+2493. Preserve applicable mobile keyboard behaviour.
+2494. Preserve mouse-based selection.
+2495. Preserve touch-based suggestion selection.
+2496. Keep suggestion lists usable on different screen sizes.
+2497. Preserve clear input focus indication.
+2498. Prevent focus from moving behind an active dialog.
+2499. Prevent unexpected page scrolling during suggestion navigation.
+2500. Preserve the existing responsive interface.
+2501. Test the Proceed screen independently in Chrome.
+2502. Test the Proceed screen independently in Edge.
+2503. Test the Parcel Generate screen independently in Chrome.
+2504. Test the Parcel Generate screen independently in Edge.
+2505. Test applicable mobile browser interactions.
+2506. Record unsupported or unavailable browser tests accurately.
+
+DATA SAFETY AND FINAL VERIFICATION
+
+2507. Preserve all existing valid Book Serial records.
+2508. Preserve all existing valid Book Type records.
+2509. Preserve existing Book Type relationships.
+2510. Preserve existing Book Serial relationships.
+2511. Preserve existing Inventory records.
+2512. Preserve existing Parcel records.
+2513. Preserve applicable Book Issue and Return relationships.
+2514. Preserve applicable Type-wise replacement eligibility.
+2515. Preserve existing valid financial calculations.
+2516. Preserve existing administrative permissions.
+2517. Preserve applicable offline functionality.
+2518. Preserve applicable synchronization functionality.
+2519. Preserve applicable Backup and Restore functionality.
+2520. Include independent keyboard navigation tests for both screens in the cumulative Master Checklist.
+2521. Include independent tests for existing suggestion selection.
+2522. Include independent tests for new Serial and Type creation.
+2523. Include independent tests for automatic focus movement.
+2524. Include independent tests for invalid input handling.
+2525. Include independent tests for duplicate submission prevention.
+2526. Mark these tests as PASS only after actual successful verification.
+
+END OF PART 12/15

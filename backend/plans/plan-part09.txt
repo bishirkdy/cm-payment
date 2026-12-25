@@ -1,0 +1,260 @@
+PART 09/15 — Cashier Department: Handover-Only Access and Exclusive Done Authority.
+
+
+CM CENTRE — CONSOLIDATED MASTER IMPLEMENTATION PROMPT
+
+PART 09/15 — CASHIER DEPARTMENT: HANDOVER-ONLY ACCESS AND EXCLUSIVE DONE AUTHORITY
+
+CASHIER DEPARTMENT CONFIGURATION
+
+1555. Maintain Cashier as an independent Department configuration.
+1556. Provide Handover-only access to Cashier users.
+1557. Apply Cashier permissions when Cashier is the active operational Department.
+1558. Do not automatically inherit Office Department permissions.
+1559. Do not automatically inherit Management Department permissions.
+1560. Do not automatically inherit Field Executive or PRO permissions.
+1561. Do not automatically inherit Other Department permissions.
+
+AUTHORIZED HANDOVER SECTIONS
+
+1562. Provide access to Transactions → Digital Payment → Handover.
+1563. Provide access to Admin → Handover.
+1564. Preserve both existing Handover sections.
+1565. Maintain the distinction between Digital Payment Handover and Admin Handover.
+1566. Do not merge the two Handover workflows incorrectly.
+1567. Preserve the existing applicable Handover interface.
+1568. Display only the navigation necessary to access these two Handover sections.
+1569. Preserve essential account controls.
+1570. Provide Logout.
+1571. Provide Switch Department when multiple authorized Departments are assigned.
+
+CASHIER PROFILE SEARCH
+
+1572. Provide Profile search within Digital Payment Handover.
+1573. Provide Profile search within Admin Handover.
+1574. Allow Cashier to search all applicable Profiles.
+1575. Do not restrict Cashier Handover search to the Cashier's own Profile.
+1576. Display matching Profile suggestions while typing.
+1577. Allow selection of the correct applicable Profile.
+1578. Preserve the existing Profile-based Handover design.
+1579. Display the selected Profile's applicable Handover information.
+1580. Display only information necessary for authorized Handover operations.
+1581. Do not grant general access to the selected Profile's private information.
+1582. Do not grant unrestricted Contacts access through Handover search.
+1583. Preserve applicable Handover filters.
+1584. Preserve applicable Profile selection validations.
+
+DIGITAL PAYMENT HANDOVER
+
+1585. Provide Digital Payment Handover View Access to Cashier.
+1586. Display the selected Profile's applicable Digital Payment Handover records.
+1587. Display applicable Cash amounts.
+1588. Display applicable Bank amounts.
+1589. Display applicable pending Handover amounts.
+1590. Display applicable Handover status.
+1591. Display applicable transaction references.
+1592. Preserve applicable Digital Payment Handover History.
+1593. Provide the authorized Done operation.
+1594. Allow Cashier to complete applicable Digital Payment Handover transactions.
+1595. Validate the selected Profile before completion.
+1596. Validate the applicable Handover record.
+1597. Validate the applicable financial amounts.
+1598. Validate the current Handover status.
+1599. Prevent completion of an already completed Handover.
+1600. Preserve the existing valid Digital Payment Handover completion workflow.
+
+ADMIN HANDOVER
+
+1601. Provide Admin Handover View Access to Cashier.
+1602. Display the selected Profile's applicable Admin Handover records.
+1603. Display applicable Cash amounts.
+1604. Display applicable Bank amounts.
+1605. Display applicable pending Handover amounts.
+1606. Display applicable Handover status.
+1607. Display applicable transaction references.
+1608. Preserve applicable Admin Handover History.
+1609. Provide the authorized Done operation.
+1610. Allow Cashier to complete applicable Admin Handover transactions.
+1611. Validate the selected Profile before completion.
+1612. Validate the applicable Handover record.
+1613. Validate the applicable financial amounts.
+1614. Validate the current Handover status.
+1615. Prevent completion of an already completed Handover.
+1616. Preserve the existing valid Admin Handover completion workflow.
+
+EXCLUSIVE CASHIER DONE AUTHORITY
+
+1617. Grant Handover Done authority exclusively to authorized Cashier users.
+1618. Apply this restriction to Digital Payment Handover.
+1619. Apply this restriction to Admin Handover.
+1620. Require Cashier to be the currently active operational Department.
+1621. Require a valid authenticated User Account.
+1622. Require an active authorized Cashier Department assignment.
+1623. Do not grant Handover Done authority to Admin.
+1624. Do not grant Handover Done authority to Management.
+1625. Do not grant Handover Done authority to Office.
+1626. Do not grant Handover Done authority to Field Executive.
+1627. Do not grant Handover Done authority to PRO.
+1628. Do not grant Handover Done authority to Other Departments.
+1629. Do not override Cashier exclusivity through Full Access permissions.
+1630. Do not override Cashier exclusivity through administrative privileges.
+1631. Do not override Cashier exclusivity through Custom Access permissions.
+1632. Hide actionable Handover Done controls from unauthorized users.
+1633. Prevent unauthorized Handover completion at the actual operation level.
+1634. Reject unauthorized Handover completion requests.
+1635. Do not rely exclusively on button visibility for enforcement.
+1636. Restrict this exclusive Done rule specifically to Handover completion.
+1637. Preserve unrelated authorized Done functions elsewhere in the software.
+
+ADMIN AND MANAGEMENT HANDOVER VIEW ACCESS
+
+1638. Preserve Admin View Access to Digital Payment Handover.
+1639. Preserve Admin View Access to Admin Handover.
+1640. Allow Admin to view applicable Handover records.
+1641. Allow Admin to search applicable Profiles.
+1642. Allow Admin to view applicable Handover History.
+1643. Do not provide Admin with an actionable Handover Done button.
+1644. Preserve Management View Access to both Handover sections.
+1645. Allow Management to view all applicable Profile Handover records.
+1646. Do not provide Management with an actionable Handover Done button.
+1647. Preserve Office's own Digital Payment Handover View Access.
+1648. Do not provide Office with an actionable Handover Done button.
+1649. Preserve existing authorized Handover viewing permissions without expanding completion authority.
+
+HANDOVER COMPLETION AND FINANCIAL UPDATES
+
+1650. Process Handover completion only after successful authorization and validation.
+1651. Record the actual Handover completion date and time.
+1652. Record the actual Cashier User.
+1653. Record the actual Cashier Profile where applicable.
+1654. Record the active Cashier Department.
+1655. Record the Profile whose Handover is being completed.
+1656. Record the applicable Handover reference.
+1657. Record the applicable Cash amount.
+1658. Record the applicable Bank amount.
+1659. Record the applicable total amount.
+1660. Preserve the original transaction owner.
+1661. Preserve the original Payment and Collection operator information.
+1662. Update the applicable Handover status to Done after successful completion.
+1663. Update the applicable Cash balance according to the existing valid workflow.
+1664. Update the applicable Bank balance according to the existing valid workflow.
+1665. Reset only the applicable successfully handed-over balances.
+1666. Do not reset unrelated pending balances.
+1667. Do not reset unrelated Profile balances.
+1668. Update applicable Cashbook records.
+1669. Update applicable Digital Payment records.
+1670. Update applicable Inventory-related financial records.
+1671. Update applicable Reports.
+1672. Preserve original Payment and Collection transaction records.
+1673. Preserve the completed Handover record.
+1674. Preserve the complete Handover History.
+1675. Prevent duplicate Cashbook entries.
+1676. Prevent duplicate financial transfers.
+1677. Prevent duplicate balance deductions.
+1678. Prevent duplicate Handover completion.
+
+HANDOVER TRANSACTION INTEGRITY
+
+1679. Process related Handover financial updates atomically wherever supported.
+1680. Do not mark Handover as Done if the required financial updates fail.
+1681. Preserve the original pending status when completion fails.
+1682. Preserve original financial balances when completion fails.
+1683. Display a clear error when Handover completion fails.
+1684. Prevent repeated button presses from creating duplicate completion records.
+1685. Prevent simultaneous completion of the same Handover by multiple Cashiers.
+1686. Validate the latest Handover status before confirming completion.
+1687. Preserve unique Handover transaction identities.
+1688. Prevent duplicate completion during synchronization retries.
+1689. Preserve the original Cashier attribution during synchronization.
+1690. Maintain consistent Handover information across all applicable modules.
+
+CASHIER-ONLY ACCESS RESTRICTIONS
+
+1691. Do not provide Cashier with general Contacts access.
+1692. Do not provide Cashier with general People access.
+1693. Do not provide Cashier with general Profile access.
+1694. Do not provide Cashier with administrative Inventory access.
+1695. Do not provide Cashier with Physical Book operations.
+1696. Do not provide Cashier with Digital Book operations.
+1697. Do not provide Cashier with Boxes operations.
+1698. Do not provide Cashier with general Customer operations.
+1699. Do not provide Cashier with unrelated Collection operations.
+1700. Do not provide Cashier with Field Bill operations.
+1701. Do not provide Cashier with Non-Field Bill operations.
+1702. Do not provide Cashier with Pending Bill operations.
+1703. Do not provide Cashier with Digital Payment receipt creation.
+1704. Do not provide Cashier with Digital Payment Purpose management.
+1705. Do not provide Cashier with separate administrative Payments access.
+1706. Do not provide Cashier with Vouchers access.
+1707. Do not provide Cashier with SLR access.
+1708. Do not provide Cashier with Category operations.
+1709. Do not provide Cashier with Transfer operations.
+1710. Do not provide Cashier with general Cashbook access.
+1711. Do not provide Cashier with unrelated Reports access.
+1712. Do not provide Cashier with unrelated Search access.
+1713. Do not provide Cashier with User Management access.
+1714. Do not provide Cashier with Department Management access.
+1715. Do not provide Cashier with Role or Permission Management access.
+1716. Hide all unrelated Main Tabs and Sub Tabs.
+1717. Preserve only the two authorized Handover workflows and essential account controls.
+
+CASHIER PROFILE BOOK AND BOX ELIGIBILITY
+
+1718. Exclude Cashier-only profiles from normal Physical Book Issue.
+1719. Exclude Cashier-only profiles from Urgent Book Issue.
+1720. Exclude Cashier-only profiles from new Physical Book Return allocations and unrelated Book workflows.
+1721. Exclude Cashier-only profiles from Digital Book Issue.
+1722. Exclude Cashier-only profiles from new Digital Book receipt stock allocation.
+1723. Exclude Cashier-only profiles from new Box Issue.
+1724. Exclude Cashier-only profiles from new Customer Box operations.
+1725. Exclude Cashier-only profiles from unrelated Customer Collection operations.
+1726. Do not delete existing historical records when a Profile becomes Cashier-only.
+1727. Preserve outstanding historical stock and financial obligations.
+1728. Allow authorized administrative reconciliation of existing outstanding records under their applicable historical rules.
+1729. Do not create new unauthorized Book or Box allocations through historical reconciliation.
+1730. Distinguish Cashier-only profiles from Profiles having additional eligible Department assignments.
+1731. Preserve valid Book and Box eligibility associated with other authorized Department assignments.
+1732. Do not permit Cashier operational sessions to exercise those other Department permissions.
+
+MULTI-DEPARTMENT CASHIER USERS
+
+1733. Allow a Cashier User to have additional authorized Department assignments.
+1734. Require the User to select the applicable active Department.
+1735. Apply Cashier-only permissions when Cashier is selected.
+1736. Do not combine Cashier permissions with Office permissions.
+1737. Do not combine Cashier permissions with Management permissions.
+1738. Do not combine Cashier permissions with other assigned Department permissions.
+1739. Remove Handover Done authority immediately when switching away from Cashier.
+1740. Restore authorized Handover Done authority when switching to Cashier.
+1741. Validate the active Department before every Handover completion.
+1742. Reject Handover completion from an outdated Cashier screen after Department Switching.
+1743. Record completed Handover transactions under the Cashier Department.
+1744. Preserve Cashier attribution even if the same User subsequently switches to Management.
+1745. Apply the detailed Multi-Department requirements specified in Part 13.
+
+CASHIER SECURITY AND AUDIT HISTORY
+
+1746. Prevent unauthorized access through direct navigation.
+1747. Prevent unauthorized access through alternative function entry points.
+1748. Prevent unauthorized operations through previously opened screens.
+1749. Prevent unauthorized Handover completion through modified requests.
+1750. Prevent Cashier users from modifying their own permissions.
+1751. Prevent Cashier users from assigning themselves additional Departments.
+1752. Preserve complete Handover completion audit records.
+1753. Preserve the original Handover amount and reference.
+1754. Preserve the actual completing Cashier's identity.
+1755. Preserve the applicable Department identity.
+1756. Preserve the original completion date and time.
+1757. Preserve Handover History during Backup and Restore.
+1758. Preserve Handover History during synchronization.
+1759. Preserve applicable Handover financial integrity during recovery.
+1760. Include every applicable Cashier access restriction in the cumulative Master Checklist.
+1761. Include independent tests for both Handover Done operations.
+1762. Include independent tests confirming that Admin cannot perform Handover Done.
+1763. Include independent tests confirming that Management cannot perform Handover Done.
+1764. Include independent tests confirming that unauthorized Departments cannot perform Handover Done.
+1765. Include independent tests confirming that Cashier cannot access unrelated modules.
+1766. Include independent tests for duplicate completion prevention.
+1767. Include independent tests for Department Switching and Handover authorization.
+
+END OF PART 09/15

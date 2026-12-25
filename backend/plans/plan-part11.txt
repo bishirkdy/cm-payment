@@ -1,0 +1,331 @@
+PART 11/15 — TRANSACTIONS, PAYMENTS, VOUCHERS, SEARCH AND TRANSFER: DEPARTMENT-WISE RESTRICTIONS
+
+GENERAL MODULE APPLICABILITY
+
+2038. Apply Department-wise restrictions consistently throughout all applicable modules.
+2039. Maintain independent Department Applicability configurations.
+2040. Maintain independent User Access Permission configurations.
+2041. Maintain independent Department Business Rule configurations.
+2042. Determine Profile eligibility using the applicable configured Department rules.
+2043. Determine operational authority using the authenticated User's permissions.
+2044. Apply the currently active operational Department's permissions.
+2045. Do not grant operational authority merely because a Profile is eligible for a transaction.
+2046. Preserve authorized Admin operations.
+2047. Preserve Management's complete applicable View Access.
+2048. Preserve Cashier's exclusive Handover Done authority.
+
+TRANSACTIONS — CREATE BILL
+
+2049. Preserve Transactions → Create Bill.
+2050. Preserve the Field Bill option.
+2051. Preserve the Non-Field Bill option.
+2052. Maintain separate Field and Non-Field Bill applicability.
+2053. Apply the correct Department restrictions to each Bill option.
+2054. Preserve existing valid Bill entry fields.
+2055. Preserve existing applicable Bill calculations.
+2056. Preserve existing applicable Bill validations.
+2057. Preserve existing applicable Bill History.
+2058. Preserve existing applicable Pending Bill functionality.
+
+FIELD BILL APPLICABILITY
+
+2059. Restrict Field Bill Profile eligibility to Field Executive and PRO.
+2060. Include eligible Field Executive profiles.
+2061. Include eligible PRO profiles.
+2062. Exclude Office profiles from new Field Bill eligibility.
+2063. Exclude Management profiles from new Field Bill eligibility unless an additional applicable Field Department assignment exists.
+2064. Exclude Cashier-only profiles from new Field Bill eligibility.
+2065. Exclude Other Department profiles from new Field Bill eligibility.
+2066. Allow authorized Admin users to create applicable Field Bills.
+2067. Do not grant Field Executive users administrative Field Bill creation authority.
+2068. Do not grant PRO users administrative Field Bill creation authority.
+2069. Provide Management with applicable Field Bill View Access.
+2070. Do not grant Management administrative Field Bill creation authority.
+2071. Apply the Physical Book rules specified in Part 03.
+2072. Apply the Commission and Allowance rules specified in Part 04.
+2073. Apply the applicable Period One and Period Two deadlines.
+2074. Apply independent Group One and Group Two calculations.
+2075. Apply applicable overdue calculations.
+2076. Apply applicable Debt-related Allowance deductions.
+2077. Apply applicable Category calculations.
+2078. Preserve the original Book Issue and Period snapshots.
+2079. Preserve completed Field Bill financial records.
+2080. Preserve historical Field Bills after Department changes.
+
+NON-FIELD BILL APPLICABILITY
+
+2081. Provide Non-Field Bill eligibility to applicable Office profiles.
+2082. Provide Non-Field Bill eligibility to applicable Management profiles.
+2083. Provide Non-Field Bill eligibility to applicable Other Department profiles.
+2084. Exclude Cashier-only profiles from new unrelated Non-Field Bill operations.
+2085. Do not process Field Executive or PRO Field transactions through Non-Field Bill.
+2086. Preserve applicable multi-Department Profile eligibility.
+2087. Determine the applicable business rules for the selected transaction.
+2088. Allow authorized Admin users to create applicable Non-Field Bills.
+2089. Preserve existing valid Non-Field Bill calculations.
+2090. Preserve existing applicable Physical Book Return processing.
+2091. Apply the existing valid Office Book rules to applicable Office transactions.
+2092. Apply the existing valid Management Book rules to applicable Management transactions.
+2093. Apply Type-wise replacement rules to applicable Other Department transactions.
+2094. Do not automatically apply Field Commission rules to Non-Field Bills.
+2095. Do not automatically apply Field Allowance rules to Non-Field Bills.
+2096. Do not automatically apply Field Period deadlines to Non-Field Bills.
+2097. Do not automatically apply Field Category rules to Non-Field Bills.
+2098. Do not grant Office users administrative Non-Field Bill creation authority.
+2099. Do not grant Management users administrative Non-Field Bill creation authority.
+2100. Do not grant Other Department users administrative Non-Field Bill creation authority.
+2101. Preserve applicable historical Non-Field Bills.
+
+PENDING BILL AND HISTORICAL TRANSACTIONS
+
+2102. Preserve the existing Pending Bill workflow.
+2103. Preserve the original selected Profile.
+2104. Preserve the applicable transaction Department.
+2105. Preserve the original Book Issue references.
+2106. Preserve entered financial information.
+2107. Preserve the original transaction operator information.
+2108. Allow only authorized retrieval and completion of Pending Bills.
+2109. Revalidate current operational permissions before completion.
+2110. Apply the applicable historical business rules to existing Book Issue records.
+2111. Do not silently change a Pending Bill's applicable business rules through Department Switching.
+2112. Apply the existing completion-date rule to applicable Pending Bills.
+2113. Recalculate affected overdue and financial values before confirmation.
+2114. Prevent duplicate Bill completion.
+2115. Prevent duplicate Book Return processing.
+2116. Preserve historical Bills when a Profile changes Department.
+2117. Do not remove valid historical records from authorized History views.
+2118. Preserve authorized administrative reconciliation of historical obligations.
+
+TRANSACTIONS — DIGITAL PAYMENT
+
+2119. Provide authorized Digital Payment operational access to Office.
+2120. Provide inherited Office Digital Payment operational access to Management.
+2121. Restrict Digital Payment receipt creation to authorized allocated receipt stock.
+2122. Preserve Office and Management Customer access as specified in Part 07.
+2123. Preserve Office and Management Collection View Access.
+2124. Exclude Other Departments from Digital Payment access.
+2125. Exclude Field Executive and PRO from unauthorized Digital Payment operations.
+2126. Restrict Cashier Digital Payment access to Handover.
+2127. Preserve authorized administrative Digital Payment operations.
+2128. Preserve exclusive Cashier Handover Done authority.
+2129. Do not confuse Digital Payment with the separate Payments module.
+
+PAYMENTS — RECEIVE
+
+2130. Preserve the separate Payments module.
+2131. Preserve the Profile-based Receive workflow.
+2132. Restrict the specified Receive Profile eligibility to Field Executive and PRO.
+2133. Include eligible Field Executive profiles.
+2134. Include eligible PRO profiles.
+2135. Exclude Office-only profiles.
+2136. Exclude Management-only profiles.
+2137. Exclude Cashier-only profiles.
+2138. Exclude Other Department-only profiles.
+2139. Preserve applicable eligibility through additional authorized Field Department assignments.
+2140. Allow authorized Admin users to perform applicable Receive operations.
+2141. Preserve existing valid Receive calculations.
+2142. Preserve applicable Balance and Advance handling.
+2143. Preserve applicable Agreement and Ledger relationships.
+2144. Preserve applicable Payment dates.
+2145. Preserve applicable Payment History.
+2146. Preserve existing applicable receipt generation.
+2147. Preserve applicable PDF-only receipt export requirements.
+2148. Prevent duplicate Receive transactions.
+2149. Prevent unauthorized financial modifications.
+2150. Provide Management with applicable Payments View Access.
+2151. Do not grant Management administrative Receive authority.
+2152. Do not grant Field Executive or PRO users administrative Receive authority.
+2153. Do not grant Office users access to the separate administrative Payments module.
+2154. Do not grant Other Department users access to the separate administrative Payments module.
+2155. Do not grant Cashier access to unrelated Payments operations.
+
+VOUCHERS — PEOPLE AND PROFILE
+
+2156. Preserve the existing Vouchers module.
+2157. Preserve People-based Voucher operations.
+2158. Preserve Profile-based Voucher operations.
+2159. Preserve the distinction between People and Profile records.
+2160. Do not restrict all Voucher Profile selection exclusively to Field Executive and PRO.
+2161. Preserve legitimate authorized Voucher eligibility across applicable Departments.
+2162. Preserve applicable Office Profile Voucher eligibility.
+2163. Preserve applicable Management Profile Voucher eligibility.
+2164. Preserve applicable Other Department Profile Voucher eligibility.
+2165. Preserve legitimate historical Voucher records involving Cashier profiles.
+2166. Do not grant Cashier unrelated Voucher operational access.
+2167. Allow authorized Admin users to create applicable Vouchers.
+2168. Preserve existing applicable Voucher Types.
+2169. Preserve existing applicable Voucher calculations.
+2170. Preserve existing applicable Voucher validation rules.
+2171. Preserve existing applicable Voucher History.
+2172. Preserve applicable Cashbook integration.
+2173. Preserve applicable People and Profile financial relationships.
+2174. Preserve authorized Voucher Print functionality.
+2175. Preserve authorized Voucher Download functionality.
+2176. Preserve authorized Voucher Share functionality.
+2177. Provide Management with applicable Voucher View Access.
+2178. Do not grant Management unauthorized Voucher creation authority.
+2179. Do not grant Office users administrative Voucher operational access.
+2180. Do not grant Field Executive or PRO users administrative Voucher operational access.
+2181. Do not grant Other Department users administrative Voucher operational access.
+2182. Prevent unauthorized Voucher editing.
+2183. Prevent unauthorized Voucher deletion.
+2184. Prevent duplicate Voucher financial entries.
+
+SLR APPLICABILITY
+
+2185. Restrict the specified SLR Profile applicability to Field Executive and PRO.
+2186. Preserve the actual existing SLR-related modules.
+2187. Preserve applicable SLR Advance functionality.
+2188. Preserve applicable SLR Attendance functionality.
+2189. Preserve applicable SLR Cash Payment functionality.
+2190. Allow authorized Admin users to perform applicable SLR operations.
+2191. Hide SLR operational tabs from Field Executive and PRO users.
+2192. Exclude Office-only profiles from new SLR eligibility.
+2193. Exclude Management-only profiles from new SLR eligibility.
+2194. Exclude Cashier-only profiles from new SLR eligibility.
+2195. Exclude Other Department-only profiles from new SLR eligibility.
+2196. Preserve applicable Management SLR View Access.
+2197. Do not grant Management unauthorized SLR operational authority.
+2198. Preserve historical SLR records after Department changes.
+2199. Do not create duplicate SLR modules.
+
+MANAGEMENT CATEGORY APPLICABILITY
+
+2200. Restrict the specified Field Category calculations to Field Executive and PRO profiles.
+2201. Preserve applicable Group One Category calculations.
+2202. Preserve applicable Group Two Category calculations.
+2203. Preserve configured Category thresholds.
+2204. Preserve C1 through C5 and UN Categories.
+2205. Preserve C1X through C5X and UNX Categories.
+2206. Apply the detailed Category rules specified in Part 04.
+2207. Preserve authorized Admin Category operations.
+2208. Provide Management with applicable Category View Access.
+2209. Do not grant Management unauthorized Category modification authority.
+2210. Do not grant Field Executive or PRO users administrative Category modification authority.
+2211. Do not automatically apply Field Category calculations to Office.
+2212. Do not automatically apply Field Category calculations to Management.
+2213. Do not automatically apply Field Category calculations to Cashier.
+2214. Do not automatically apply Field Category calculations to Other Departments.
+2215. Preserve historical Category records after Department changes.
+
+TRANSFER APPLICABILITY
+
+2216. Preserve the existing restricted Field Transfer functionality.
+2217. Apply the specified Field Transfer eligibility to Field Executive and PRO profiles.
+2218. Restrict applicable Profile selection accordingly.
+2219. Allow authorized Admin users to perform applicable Transfer operations.
+2220. Preserve existing valid Transfer calculations and validations.
+2221. Preserve existing applicable Transfer History.
+2222. Provide Management with applicable Transfer View Access.
+2223. Do not grant Management unauthorized Transfer operational authority.
+2224. Do not grant Field Executive or PRO users administrative Transfer operational authority.
+2225. Do not grant Office users restricted Field Transfer operational authority.
+2226. Do not grant Cashier restricted Field Transfer operational authority.
+2227. Do not grant Other Department users restricted Field Transfer operational authority.
+2228. Preserve unrelated authorized stock and Customer movement operations.
+2229. Do not confuse Field Transfer restrictions with inter-profile Box Return operations.
+2230. Do not confuse Field Transfer restrictions with administrative Department reassignment.
+2231. Preserve historical Transfer records after Department changes.
+
+SEARCH — PHYSICAL BOOKS AND DIGITAL BOOKS
+
+2232. Preserve existing Physical Book Search.
+2233. Preserve existing Digital Book Search.
+2234. Preserve existing Leaf Number Search.
+2235. Provide authorized Admin Search access.
+2236. Provide complete applicable Management Search access.
+2237. Provide the specified Office Search permissions.
+2238. Provide the specified Other Department Search permissions.
+2239. Allow applicable Office and Other Department Book searches across all Departments.
+2240. Preserve existing applicable search fields.
+2241. Support applicable Book Number searches.
+2242. Support applicable Book Serial Number searches.
+2243. Support applicable Digital Book Number searches.
+2244. Support applicable Leaf Number searches.
+2245. Display authorized matching results.
+2246. Preserve applicable Book Type information.
+2247. Preserve applicable Book Status information.
+2248. Preserve applicable current holder information within authorized search scope.
+2249. Preserve applicable Issue and Return information within authorized search scope.
+2250. Do not grant administrative Book Issue authority through Search.
+2251. Do not grant administrative Book Return authority through Search.
+2252. Do not grant Digital Payment operational authority through Digital Book Search.
+2253. Do not grant unrestricted private Profile access through Search.
+2254. Restrict Cashier search functionality to necessary Handover Profile search.
+
+LOCATION SEARCH
+
+2255. Preserve the existing Location Search functionality.
+2256. Provide authorized Admin Location Search across all Departments.
+2257. Provide applicable Management Location Search across all Departments.
+2258. Provide applicable Office Location Search across all Departments.
+2259. Provide applicable Other Department Location Search across all Departments.
+2260. Preserve applicable Location search fields.
+2261. Preserve applicable Location database relationships.
+2262. Preserve applicable Work Location information.
+2263. Preserve applicable search filters.
+2264. Display authorized matching Location results.
+2265. Do not restrict Location Search incorrectly to the operator's own Department.
+2266. Do not grant unauthorized Location creation through Search.
+2267. Do not grant unauthorized Location editing through Search.
+2268. Do not grant unauthorized Work Location reassignment through Search.
+2269. Do not grant unrestricted access to protected Profile information.
+2270. Preserve authorized administrative Location management.
+
+DEPARTMENT-WISE PROFILE SELECTION
+
+2271. Apply Department Applicability to every affected Profile selection field.
+2272. Apply Department Applicability to search suggestions.
+2273. Apply Department Applicability to dropdown options.
+2274. Apply Department Applicability to applicable selection filters.
+2275. Display actual configured Department names.
+2276. Use a generic Search Profile label where multiple Departments are applicable.
+2277. Use the actual applicable Department name where only one Department is applicable and the existing interface requires a Department-specific label.
+2278. Do not display ineligible Profiles as valid transaction recipients.
+2279. Do not create duplicate Profile entries for multi-Department users.
+2280. Identify the applicable Department context for multi-Department Profile transactions.
+2281. Validate Profile eligibility again before transaction confirmation.
+2282. Preserve applicable historical Profile selection references.
+2283. Preserve authorized historical record viewing independently of new transaction eligibility.
+
+CROSS-MODULE CONSISTENCY
+
+2284. Apply the same Department restrictions across all authorized entry points.
+2285. Prevent alternative navigation from bypassing Department restrictions.
+2286. Prevent Search results from bypassing operational permissions.
+2287. Prevent Reports from bypassing operational permissions.
+2288. Prevent History views from bypassing operational permissions.
+2289. Prevent direct function execution from bypassing operational permissions.
+2290. Prevent outdated screens from retaining revoked permissions.
+2291. Preserve original transaction ownership.
+2292. Preserve actual User and Profile attribution.
+2293. Preserve active operational Department attribution.
+2294. Preserve applicable historical business rule versions.
+2295. Preserve completed financial records after Department changes.
+2296. Prevent duplicate financial transactions.
+2297. Prevent duplicate inventory transactions.
+2298. Preserve applicable offline transaction integrity.
+2299. Preserve applicable synchronization integrity.
+2300. Preserve applicable Backup and Restore functionality.
+
+MODULE-WISE FINAL VALIDATION
+
+2301. Verify Field Bill eligibility independently.
+2302. Verify Non-Field Bill eligibility independently.
+2303. Verify Digital Payment operational permissions independently.
+2304. Verify Payments Receive eligibility independently.
+2305. Verify People-based Voucher operations independently.
+2306. Verify Profile-based Voucher operations independently.
+2307. Verify SLR applicability independently.
+2308. Verify Category applicability independently.
+2309. Verify Transfer applicability independently.
+2310. Verify Physical Book Search permissions independently.
+2311. Verify Digital Book Search permissions independently.
+2312. Verify Leaf Number Search permissions independently.
+2313. Verify Location Search permissions independently.
+2314. Verify historical record preservation after Department changes.
+2315. Verify multi-Department Profile selection without duplicate records.
+2316. Verify that View Access does not grant unauthorized operational authority.
+2317. Include every applicable module restriction in the cumulative Master Checklist.
+
+END OF PART 11/15

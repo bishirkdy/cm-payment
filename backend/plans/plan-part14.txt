@@ -1,0 +1,269 @@
+PART 14/15 — Security, Permissions, History, Data Safety, Offline Functionality and Synchronization.
+
+CM CENTRE — CONSOLIDATED MASTER IMPLEMENTATION PROMPT
+
+PART 14/15 — SECURITY, PERMISSIONS, HISTORY, DATA SAFETY, OFFLINE FUNCTIONALITY AND SYNCHRONIZATION
+
+GENERAL SECURITY REQUIREMENTS
+
+2741. Apply security requirements throughout the complete CM CENTRE software.
+2742. Review all existing authentication and authorization mechanisms.
+2743. Preserve existing valid security functionality.
+2744. Correct security conflicts introduced by the new Department requirements.
+2745. Maintain independent User identities.
+2746. Maintain independent Profile identities.
+2747. Maintain stable Department identities.
+2748. Maintain applicable Role identities.
+2749. Maintain applicable Permission configurations.
+2750. Prevent unauthorized access to protected software functionality.
+
+AUTHENTICATION AND SESSION SECURITY
+
+2751. Require valid authentication before accessing protected functionality.
+2752. Validate the authenticated User Account.
+2753. Validate the applicable User Account status.
+2754. Validate the applicable session status.
+2755. Validate the active operational Department.
+2756. Validate the applicable Department assignment.
+2757. Reject unauthorized session access.
+2758. Reject access using invalid authentication information.
+2759. Prevent inactive Users from performing protected operations.
+2760. Prevent revoked Department assignments from retaining operational authority.
+2761. Preserve secure Logout functionality.
+2762. Do not expose passwords in the software interface.
+2763. Do not expose passwords in History.
+2764. Do not expose authentication secrets in Reports.
+2765. Do not store plaintext passwords in application records or ordinary backups.
+
+INDEPENDENT PERMISSION CONFIGURATIONS
+
+2766. Maintain Department Applicability independently.
+2767. Maintain User Access Permissions independently.
+2768. Maintain Department Business Rules independently.
+2769. Determine record eligibility using Department Applicability.
+2770. Determine operational authority using User Access Permissions.
+2771. Determine transaction calculations and restrictions using applicable Business Rules.
+2772. Do not interpret record eligibility as operational permission.
+2773. Do not interpret View Access as editing permission.
+2774. Do not interpret Department membership as unrestricted access.
+2775. Preserve No Access configurations.
+2776. Preserve View Only configurations.
+2777. Preserve authorized Full Access configurations.
+2778. Preserve authorized Custom Access configurations.
+2779. Preserve applicable Own Profile data scope.
+2780. Preserve applicable Department data scope.
+2781. Preserve applicable Selected Profile data scope.
+2782. Preserve applicable All Applicable Records data scope.
+2783. Enforce mandatory business restrictions independently of configurable access permissions.
+
+DEPARTMENT-SPECIFIC SECURITY
+
+2784. Preserve Field Executive access restrictions.
+2785. Preserve PRO access restrictions.
+2786. Preserve Office access restrictions.
+2787. Preserve Management's complete applicable Software View Access.
+2788. Preserve Management's inherited Office operational permissions.
+2789. Prevent Management from exercising unauthorized administrative authority.
+2790. Preserve Cashier-only Handover access.
+2791. Preserve Cashier's exclusive Handover Done authority.
+2792. Prevent Admin from performing Handover Done outside an authorized active Cashier session.
+2793. Prevent Management from performing Handover Done.
+2794. Prevent unauthorized Departments from performing Handover Done.
+2795. Preserve Other Department Digital Payment exclusions.
+2796. Preserve Other Department Type-wise Book replacement restrictions.
+2797. Preserve independent multi-Department operational sessions.
+2798. Prevent combining permissions from multiple assigned Departments.
+2799. Prevent Users from increasing their own permissions.
+
+ACTUAL OPERATION-LEVEL AUTHORIZATION
+
+2800. Enforce permissions beyond visible interface controls.
+2801. Hide unauthorized Main Tabs.
+2802. Hide unauthorized Sub Tabs.
+2803. Hide unauthorized operational buttons.
+2804. Disable unauthorized editing controls.
+2805. Validate permissions before executing protected functions.
+2806. Validate permissions before creating protected records.
+2807. Validate permissions before modifying protected records.
+2808. Validate permissions before deleting protected records.
+2809. Validate permissions before confirming financial transactions.
+2810. Validate permissions before confirming Inventory transactions.
+2811. Validate permissions before confirming Handover transactions.
+2812. Prevent direct navigation from bypassing permissions.
+2813. Prevent direct function execution from bypassing permissions.
+2814. Prevent modified requests from bypassing permissions.
+2815. Prevent outdated screens from bypassing permissions.
+2816. Prevent unauthorized operations through Search results.
+2817. Prevent unauthorized operations through Reports.
+2818. Prevent unauthorized operations through History.
+2819. Apply authoritative server-side validation wherever a backend exists.
+2820. Do not describe browser-only permission checks as secure server-side enforcement.
+
+DEPARTMENT AND USER CONFIGURATION HISTORY
+
+2821. Record applicable Department creation events.
+2822. Record applicable Department activation events.
+2823. Record applicable Department configuration changes.
+2824. Record applicable Department name changes.
+2825. Record applicable Department archive events.
+2826. Record applicable Department reactivation events.
+2827. Record applicable authorized Department deletion events.
+2828. Record applicable User creation events.
+2829. Record applicable User activation and deactivation events.
+2830. Record applicable Department assignment additions.
+2831. Record applicable Department assignment removals.
+2832. Record applicable Role changes.
+2833. Record applicable Permission changes.
+2834. Record applicable Profile Department reassignment events.
+2835. Record the actual authorized operator.
+2836. Record the actual event date and time.
+2837. Preserve applicable previous and updated configuration values.
+2838. Preserve applicable reasons for protected administrative changes.
+2839. Prevent unauthorized modification of administrative History.
+
+USER ACTIVITY HISTORY
+
+2840. Preserve applicable Login History.
+2841. Preserve applicable Logout History.
+2842. Record successful Department Selection events.
+2843. Record successful Department Switching events.
+2844. Record the previously active Department.
+2845. Record the newly active Department.
+2846. Record the actual User identity.
+2847. Record the applicable Profile identity.
+2848. Record the applicable event date and time.
+2849. Preserve applicable authorization failure records without exposing credentials.
+2850. Restrict User Activity History access to authorized Users.
+2851. Preserve User Activity History after Department reassignment.
+2852. Preserve User Activity History after User deactivation.
+2853. Do not expose protected authentication information in audit records.
+
+TRANSACTION HISTORY AND ATTRIBUTION
+
+2854. Preserve original transaction identities.
+2855. Preserve original transaction ownership.
+2856. Preserve the actual transaction operator.
+2857. Preserve the applicable Profile identity.
+2858. Preserve the active operational Department at transaction creation.
+2859. Preserve the applicable transaction recipient Department.
+2860. Preserve applicable historical Department names and IDs.
+2861. Preserve applicable historical business rule versions.
+2862. Preserve original Book Issue and Return references.
+2863. Preserve original Period snapshots.
+2864. Preserve original Commission and Allowance calculations.
+2865. Preserve original Category calculation context.
+2866. Preserve original Customer ownership and collection attribution.
+2867. Preserve original Handover completion attribution.
+2868. Do not rewrite completed historical transactions during Department Switching.
+2869. Do not rewrite completed historical transactions during Department reassignment.
+2870. Preserve authorized correction History without silently overwriting original records.
+
+FINANCIAL AND INVENTORY DATA INTEGRITY
+
+2871. Preserve all existing valid financial records.
+2872. Preserve all existing valid Inventory records.
+2873. Preserve applicable People and Profile relationships.
+2874. Preserve applicable Book Type and Serial Number relationships.
+2875. Preserve applicable Physical Book Issue and Return relationships.
+2876. Preserve applicable Digital Book and Leaf Number relationships.
+2877. Preserve applicable Box and Customer relationships.
+2878. Preserve applicable outstanding Book quantities.
+2879. Preserve applicable Type-wise replacement eligibility.
+2880. Preserve applicable Cash and Bank balances.
+2881. Preserve applicable Balance and Advance amounts.
+2882. Preserve applicable Payment and Voucher relationships.
+2883. Preserve applicable Handover relationships.
+2884. Prevent duplicate financial entries.
+2885. Prevent duplicate Inventory entries.
+2886. Prevent duplicate Customer records.
+2887. Prevent duplicate Book Return processing.
+2888. Prevent duplicate replacement credit generation.
+2889. Prevent duplicate Handover completion.
+2890. Process interconnected financial and Inventory updates atomically wherever supported.
+2891. Preserve the original valid state when a protected transaction fails.
+
+DATA MIGRATION AND EXISTING RECORDS
+
+2892. Review the actual existing data structure before implementing schema changes.
+2893. Identify affected record relationships.
+2894. Preserve existing valid records during data migration.
+2895. Preserve stable record identities during migration.
+2896. Preserve applicable historical Department assignments.
+2897. Preserve applicable historical financial information.
+2898. Preserve applicable historical Inventory information.
+2899. Do not silently delete records to resolve migration conflicts.
+2900. Do not fabricate missing historical values.
+2901. Identify unresolved migration conflicts for authorized review.
+2902. Support safe migration from existing single-Department User assignments to multiple Department assignments.
+2903. Preserve existing User and Profile identities during migration.
+2904. Preserve existing valid Department configurations unless explicitly instructed otherwise.
+2905. Create a recoverable backup before applying destructive or structural migration changes.
+
+BACKUP, RESTORE AND RECOVERY
+
+2906. Preserve existing valid Backup functionality.
+2907. Preserve existing valid Restore functionality.
+2908. Include applicable User and Department configurations in authorized backups.
+2909. Include applicable Role and Permission configurations in authorized backups.
+2910. Include applicable financial and Inventory records.
+2911. Include applicable History and audit records.
+2912. Include applicable pending synchronization records.
+2913. Preserve stable record identities during restoration.
+2914. Validate backup compatibility before restoration.
+2915. Detect invalid or incomplete backup files.
+2916. Prevent unauthorized Backup and Restore operations.
+2917. Protect sensitive backup contents.
+2918. Prevent restoration from silently creating duplicate transactions.
+2919. Prevent restoration from bypassing current authorization requirements.
+2920. Preserve a recoverable state before replacing existing data.
+2921. Verify restored financial balances and Inventory relationships.
+2922. Report unsuccessful restoration accurately.
+
+OFFLINE FUNCTIONALITY
+
+2923. Preserve existing valid offline functionality.
+2924. Restrict offline operations to explicitly supported and authorized workflows.
+2925. Do not allow offline operation to bypass Department restrictions.
+2926. Preserve the original User and active Department attribution of offline transactions.
+2927. Assign stable unique operation identities to pending offline transactions.
+2928. Preserve pending offline records in durable local storage where supported.
+2929. Preserve pending offline records during ordinary Logout.
+2930. Prevent another User from accessing unauthorized pending offline records.
+2931. Preserve pending offline records during Department Switching.
+2932. Distinguish locally saved records from server-confirmed records.
+2933. Display applicable pending synchronization status.
+2934. Do not represent unsynchronized records as successfully server-confirmed transactions.
+2935. Revalidate applicable authorization and transaction integrity before server acceptance.
+
+SYNCHRONIZATION AND CONFLICT HANDLING
+
+2936. Preserve existing valid synchronization functionality.
+2937. Synchronize pending transactions using their original unique operation identities.
+2938. Preserve original User, Profile and Department attribution.
+2939. Prevent duplicate processing during synchronization retries.
+2940. Preserve pending records until successful server acknowledgment.
+2941. Retry failed synchronization without duplicating confirmed transactions.
+2942. Detect applicable conflicting record versions.
+2943. Prevent silent overwriting of conflicting financial or Inventory records.
+2944. Require authorized resolution of conflicts that cannot be safely reconciled.
+2945. Preserve applicable synchronization and conflict resolution History.
+2946. Prevent simultaneous operations from consuming the same available stock or replacement credit.
+2947. Prevent simultaneous Handover completion from producing duplicate financial updates.
+2948. Do not promise synchronization while the browser is closed unless the actual implementation supports it.
+2949. Clearly identify unsupported server, offline or synchronization capabilities.
+
+FINAL SECURITY AND DATA SAFETY VALIDATION
+
+2950. Verify authentication and session restrictions.
+2951. Verify independent Department Applicability, User Access Permissions and Business Rules.
+2952. Verify protected operation-level authorization.
+2953. Verify exclusive Cashier Handover Done enforcement.
+2954. Verify historical transaction attribution and Department Switching security.
+2955. Verify financial and Inventory integrity during failed and repeated transactions.
+2956. Verify data migration, Backup, Restore and Recovery using isolated test data.
+2957. Verify applicable offline operations and synchronization conflict handling.
+2958. Record unavailable backend, browser or multi-user tests as BLOCKED or PENDING with reasons.
+2959. Include every applicable security and data safety requirement in the cumulative Master Checklist.
+2960. Do not declare the software fully secure, synchronized or verified without actual supporting test evidence.
+
+END OF PART 14/15

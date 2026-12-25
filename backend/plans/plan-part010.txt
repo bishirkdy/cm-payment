@@ -1,0 +1,329 @@
+PART 10/15 — Other Departments: Default Access and Type-wise Physical Book Reissue Rules.
+
+
+CM CENTRE — CONSOLIDATED MASTER IMPLEMENTATION PROMPT
+
+PART 10/15 — OTHER DEPARTMENTS: DEFAULT ACCESS AND TYPE-WISE PHYSICAL BOOK REISSUE RULES
+
+OTHER DEPARTMENT DEFINITION
+
+1768. Apply the Other Department configuration to Departments other than Field Executive, PRO, Office, Management and Cashier.
+1769. Preserve Admin as an independent system role.
+1770. Support existing and future Other Departments.
+1771. Allow Admin to create new Departments manually.
+1772. Apply the Other Department default configuration when an applicable new Department is created.
+1773. Do not automatically create additional Departments.
+1774. Use stable Department IDs.
+1775. Preserve Department configuration when its display name changes.
+1776. Allow authorized Admin review of Department configurations.
+1777. Allow authorized customization subject to mandatory business restrictions.
+1778. Preserve Department configuration history.
+
+DEFAULT ACCESS PRINCIPLE
+
+1779. Apply the authorized Office Department access configuration to Other Departments.
+1780. Exclude Digital Payment access from the Other Department default configuration.
+1781. Preserve the separately specified Type-wise Physical Book replacement rules.
+1782. Do not automatically apply Field Executive or PRO business rules.
+1783. Do not automatically grant Management's complete Software View Access.
+1784. Do not automatically grant Cashier Handover permissions.
+1785. Apply Other Department permissions only when the applicable Department is active.
+1786. Preserve independent Department Applicability, User Access Permissions and Business Rules.
+
+MAIN NAVIGATION AND PROFILE ACCESS
+
+1787. Replace Contacts with Profile in the authorized main navigation.
+1788. Open the User's own Profile directly.
+1789. Do not display the general People list.
+1790. Do not display the general Profile list.
+1791. Do not grant unrestricted access to other Profiles.
+1792. Provide Personal Information.
+1793. Provide Work Information.
+1794. Provide Boxes.
+1795. Provide Collection.
+1796. Provide Bank.
+1797. Display applicable Personal Information.
+1798. Display Department information under Work Information.
+1799. Do not display Work Location management.
+1800. Do not display Add Location.
+1801. Preserve applicable Personal Information address details.
+1802. Do not display Salary Information.
+1803. Do not display Period configuration.
+1804. Do not display General Commission configuration.
+1805. Do not display Special Commission configuration.
+1806. Do not display Allowance configuration.
+1807. Do not display Partner Ledger.
+1808. Do not display Old Balance.
+1809. Do not display the special Field Executive and PRO Calendar.
+1810. Preserve protected historical information without granting unauthorized viewing.
+
+PROFILE OPERATIONAL RESTRICTIONS
+
+1811. Personal Information shall remain View Only.
+1812. Work Information shall remain View Only.
+1813. Department information shall remain View Only.
+1814. Collection shall remain View Only except explicitly authorized Box Collection operations.
+1815. Bank information shall remain View Only.
+1816. Boxes shall provide the authorized operational permissions specified in Part 05.
+1817. Prevent unauthorized Profile editing.
+1818. Prevent unauthorized Department changes.
+1819. Prevent unauthorized financial record modification.
+1820. Preserve authorized Admin control over protected Profile information.
+
+BOXES AND CUSTOMER OPERATIONS
+
+1821. Apply the complete common Boxes configuration specified in Part 05.
+1822. Allow authorized Box Order operations.
+1823. Allow authorized Customer Box Issue.
+1824. Allow authorized Customer Box Return.
+1825. Allow authorized Add Collection operations.
+1826. Allow Customer Box Issue from the Profile's authorized available stock.
+1827. Provide Issued Boxes View Access.
+1828. Provide Box History View Access.
+1829. Provide applicable Customers access.
+1830. Provide applicable Customer filters.
+1831. Display applicable Customer Box Account information.
+1832. Display applicable Customer Full Address information.
+1833. Provide Collection Tracking View Access.
+1834. Provide Collected by Others View Access.
+1835. Provide applicable Print functionality.
+1836. Provide applicable Download functionality.
+1837. Provide applicable Share functionality.
+1838. Allow authorized cross-profile Customer search.
+1839. Allow authorized cross-profile Customer Box Issue.
+1840. Allow authorized cross-profile Customer Box Return.
+1841. Allow authorized cross-profile Collection.
+1842. Preserve original Customer ownership.
+1843. Preserve original Customer creation information.
+1844. Record the actual operating Profile.
+1845. Record the actual User and active Department.
+1846. Preserve applicable inter-profile Box Return rules.
+1847. Preserve applicable Box stock movement rules.
+1848. Prevent duplicate Customer records.
+1849. Preserve authorized administrative Box Issue and Return operations.
+1850. Do not apply Physical Book complete-return restrictions to Boxes.
+1851. Do not apply Physical Book Type-wise replacement restrictions to Boxes.
+
+DIGITAL PAYMENT EXCLUSION
+
+1852. Exclude Transactions → Digital Payment from Other Department navigation.
+1853. Do not provide Digital Payment Payment access.
+1854. Do not provide Digital Payment Customers access.
+1855. Do not provide Digital Payment Collection access.
+1856. Do not provide Digital Payment Purpose access.
+1857. Do not provide Digital Payment Handover access.
+1858. Do not grant Digital Payment receipt creation authority.
+1859. Do not grant Digital Book receipt stock usage authority.
+1860. Do not automatically grant Digital Book Issue eligibility.
+1861. Prevent Digital Payment access through direct navigation.
+1862. Prevent Digital Payment operations through alternative function entry points.
+1863. Preserve ordinary Profile Collection functionality.
+1864. Preserve authorized Boxes Collection operations.
+1865. Do not confuse Boxes Collection with Digital Payment Collection.
+1866. Preserve Digital Payment functionality for authorized Departments.
+1867. Preserve historical Digital Payment records when a Profile moves to an Other Department.
+
+PHYSICAL BOOK ISSUE — GENERAL RULE
+
+1868. Allow authorized Admin users to issue Physical Books to eligible Other Department profiles.
+1869. Process applicable Physical Book Issue through Inventory → Book Issue.
+1870. Apply Type-wise Physical Book replacement eligibility.
+1871. Calculate replacement eligibility separately for each Profile.
+1872. Calculate replacement eligibility separately for each Book Type.
+1873. Do not require complete return of all previously issued physical books.
+1874. Allow eligible replacement Issue after partial Book Return.
+1875. Do not allow replacement quantities exceeding the applicable returned quantity credit.
+1876. Do not transfer replacement eligibility between different Book Types.
+1877. Preserve applicable stock validations.
+1878. Preserve applicable Book Number and Serial Number validations.
+1879. Preserve applicable Profile status validations.
+1880. Do not grant Other Department users administrative Book Issue authority.
+1881. Do not grant Other Department users administrative Book Return authority.
+
+INITIAL BOOK ISSUE
+
+1882. Allow an authorized initial Physical Book Issue for each eligible Book Type.
+1883. Allow Admin to determine the initial Issue quantity.
+1884. Validate the initial Issue quantity against available stock.
+1885. Record the initial Issue quantity separately for each Profile and Book Type.
+1886. Record the original initial Issue date.
+1887. Record the applicable Book Type ID.
+1888. Record the recipient Profile ID.
+1889. Record the actual authorized operator.
+1890. Preserve the initial Issue record.
+1891. Apply the Type-wise replacement rule after the initial Issue.
+1892. Do not treat every subsequent Issue as a new initial Issue.
+1893. Prevent repeated initial Issue processing for the same Profile and Book Type.
+1894. Do not reset initial Issue history when a Book Type is renamed.
+1895. Do not reset initial Issue history when a Profile's display name changes.
+
+TYPE-WISE REPLACEMENT ELIGIBILITY
+
+1896. Maintain a separate replacement quantity balance for each Profile and Book Type.
+1897. Increase the applicable replacement quantity balance after a successful eligible Book Return.
+1898. Increase replacement eligibility only by the actual eligible returned quantity.
+1899. Do not increase replacement eligibility for incomplete Return transactions.
+1900. Do not increase replacement eligibility for cancelled Return transactions.
+1901. Do not increase replacement eligibility for failed Return transactions.
+1902. Do not increase replacement eligibility more than once for the same Return.
+1903. Allow replacement Book Issue up to the available replacement quantity balance.
+1904. Deduct the successfully issued replacement quantity from the applicable balance.
+1905. Preserve unused replacement quantity credit.
+1906. Do not deduct replacement credit when an Issue fails.
+1907. Do not deduct replacement credit when an Issue is cancelled.
+1908. Prevent negative replacement quantity balances.
+1909. Prevent duplicate use of replacement quantity credit.
+1910. Maintain replacement eligibility independently of current physical stock availability.
+1911. Require sufficient physical stock before confirming an eligible replacement Issue.
+1912. Do not allow replacement eligibility alone to override stock validations.
+
+TYPE-WISE REPLACEMENT EXAMPLE
+
+1913. Consider an Other Department Profile receiving an initial Issue of five MB books.
+1914. Consider the same Profile receiving an initial Issue of five CB books.
+1915. If the Profile returns two CB books, allow replacement Issue of up to two CB books.
+1916. Do not allow those two CB Returns to create MB replacement eligibility.
+1917. If the Profile returns one MB book, allow replacement Issue of up to one MB book.
+1918. Maintain the MB and CB replacement balances independently.
+1919. If only one of the two eligible CB replacements is issued, preserve the remaining one CB replacement credit.
+1920. Do not require the remaining outstanding MB and CB books to be returned before an eligible replacement Issue.
+1921. Do not permit additional CB replacement beyond the available CB replacement balance.
+1922. Do not permit additional MB replacement beyond the available MB replacement balance.
+1923. Apply the same principle to every existing and future applicable Book Type.
+1924. Treat the MB and CB quantities as illustrative examples rather than fixed Issue limits.
+
+NEW BOOK TYPE INITIAL ISSUE
+
+1925. Allow authorized initial Issue of a genuinely new Book Type to an eligible Profile.
+1926. Do not require previous Return credit for a Book Type never previously issued to that Profile.
+1927. Allow Admin to determine the initial quantity for that new Book Type.
+1928. Validate available stock.
+1929. Validate the selected Book Type.
+1930. Record the new Book Type's initial Issue independently.
+1931. Apply Type-wise replacement rules to subsequent Issues of that Type.
+1932. Do not reset replacement balances of previously issued Book Types.
+1933. Do not reset initial Issue history of previously issued Book Types.
+1934. Do not treat a renamed Book Type as a new Book Type.
+1935. Identify Book Types using stable unique IDs.
+1936. Prevent duplicate Book Type creation from being used to bypass Issue restrictions.
+1937. Preserve existing Book Type history.
+
+BOOK ISSUE INTERFACE AND VALIDATION
+
+1938. Display the selected Profile's applicable Book Types.
+1939. Display the applicable initial Issue quantity for each Type.
+1940. Display applicable issued quantities.
+1941. Display applicable returned quantities.
+1942. Display applicable outstanding quantities.
+1943. Display available replacement eligibility for each Type.
+1944. Display available physical stock for each Type.
+1945. Distinguish initial Issue eligibility from replacement Issue eligibility.
+1946. Recalculate replacement eligibility after a successful Book Return.
+1947. Recalculate replacement eligibility after a successful Book Issue.
+1948. Validate the requested quantity independently for every selected Book Type.
+1949. Prevent cross-Type replacement credit usage.
+1950. Prevent cross-Profile replacement credit usage.
+1951. Display a clear reason when an Issue is blocked.
+1952. Identify the applicable Book Type when its replacement quantity is insufficient.
+1953. Preserve valid existing Issue table functionality.
+1954. Preserve applicable keyboard navigation.
+1955. Preserve applicable Book Number and Serial Number selection.
+1956. Do not create confirmed Issue records when validation fails.
+
+BOOK RETURN AND STOCK INTEGRITY
+
+1957. Allow authorized partial Physical Book Returns.
+1958. Identify the original applicable Book Issue record.
+1959. Identify the actual returned Book Type.
+1960. Identify the actual returned Book Number.
+1961. Identify the applicable Serial Number.
+1962. Record the actual Return Date.
+1963. Record the actual authorized operator.
+1964. Update applicable outstanding quantities.
+1965. Update applicable available physical stock.
+1966. Update the correct Type-wise replacement balance.
+1967. Preserve the original Issue record.
+1968. Preserve complete Return history.
+1969. Prevent duplicate Return processing.
+1970. Prevent returning books against an incorrect Issue record.
+1971. Process related stock and replacement balance updates atomically wherever supported.
+1972. Preserve existing valid records when a transaction fails.
+1973. Prevent concurrent Issue operations from consuming the same replacement credit.
+1974. Prevent synchronization retries from duplicating replacement credit.
+1975. Preserve applicable replacement balances during Backup and Restore.
+
+NON-FIELD BILL
+
+1976. Process applicable Other Department Bills through Transactions → Create Bill → Non-Field.
+1977. Include eligible Other Department profiles in Non-Field Profile selection.
+1978. Exclude Other Department profiles from Field Bill Profile selection.
+1979. Preserve authorized Admin control over Non-Field Bill processing.
+1980. Preserve existing applicable Non-Field Bill calculations.
+1981. Preserve applicable Book Return processing through Non-Field Bill.
+1982. Update Type-wise replacement eligibility only after successful Return completion.
+1983. Preserve existing applicable Pending Bill functionality.
+1984. Do not grant Other Department users administrative Bill creation authority.
+1985. Do not grant Other Department users administrative Bill editing authority.
+1986. Do not grant Other Department users administrative Bill deletion authority.
+1987. Prevent duplicate Bill and Return transactions.
+1988. Preserve applicable financial transaction history.
+
+FIELD-SPECIFIC RULE EXCLUSIONS
+
+1989. Do not provide Urgent Book Issue applicability to Other Departments.
+1990. Do not apply the Field Executive and PRO complete-return requirement.
+1991. Do not automatically apply Period One deadlines.
+1992. Do not automatically apply Period Two deadlines.
+1993. Do not automatically apply Field Executive and PRO Commission rules.
+1994. Do not automatically apply Field Executive and PRO overdue Allowance rules.
+1995. Do not automatically apply Field Executive and PRO Debt-related Allowance rules.
+1996. Do not automatically apply Field Executive and PRO Category calculations.
+1997. Do not automatically apply Field Executive and PRO X Category classifications.
+1998. Do not apply SLR eligibility to Other Departments.
+1999. Preserve existing valid historical transactions created under previous Department rules.
+2000. Do not retrospectively recalculate historical transactions when a Profile changes Department.
+
+PAYMENTS, VOUCHERS AND SEARCH
+
+2001. Do not grant Other Department users administrative Payments access.
+2002. Exclude Other Department profiles from the Field Executive and PRO-specific Payments Receive workflow.
+2003. Do not grant Other Department users administrative Vouchers access.
+2004. Preserve legitimate authorized Admin Voucher operations involving applicable Other Department profiles.
+2005. Do not grant Other Department users SLR operational access.
+2006. Do not grant Other Department users Field Category operational access.
+2007. Do not grant Other Department users restricted Field Transfer operational access.
+2008. Do not grant Other Department users Handover Done authority.
+2009. Provide the authorized Office-equivalent Physical Book Search.
+2010. Provide the authorized Office-equivalent Digital Book Search.
+2011. Provide the authorized Office-equivalent Leaf Number Search.
+2012. Provide applicable Location Search across all Departments.
+2013. Do not interpret Digital Book Search as Digital Payment operational permission.
+2014. Do not grant unrestricted private Profile access through Search.
+2015. Preserve applicable search filters and authorized results.
+
+DEFAULT CONFIGURATION AND FINAL VALIDATION
+
+2016. Apply the Other Department default template to applicable newly created Departments.
+2017. Preserve the Digital Payment exclusion in the default template.
+2018. Preserve the Type-wise Physical Book replacement rule in the default template.
+2019. Record authorized Department configuration changes.
+2020. Prevent unauthorized Users from modifying their own Department permissions.
+2021. Preserve the separate Office and Management Book Issue rules.
+2022. Preserve the separate Field Executive and PRO Book Issue rules.
+2023. Preserve Cashier-only Book Issue exclusions.
+2024. Do not apply Other Department Type-wise replacement rules globally.
+2025. Preserve applicable historical Book Issue and Return records.
+2026. Preserve applicable Profile and Department attribution.
+2027. Preserve existing valid Customer and financial records.
+2028. Verify independent replacement eligibility for multiple Book Types.
+2029. Verify partial Return and partial replacement Issue.
+2030. Verify unused replacement credit preservation.
+2031. Verify initial Issue of a genuinely new Book Type.
+2032. Verify that Book Type renaming cannot reset replacement restrictions.
+2033. Verify duplicate Return and Issue prevention.
+2034. Verify that failed transactions do not modify replacement balances.
+2035. Verify that Boxes remain independent of Physical Book replacement restrictions.
+2036. Verify that Other Department users cannot operate Digital Payment.
+2037. Include every applicable Other Department requirement in the cumulative Master Checklist.
+
+END OF PART 10/15

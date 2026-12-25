@@ -1,0 +1,269 @@
+CM CENTRE — CONSOLIDATED MASTER IMPLEMENTATION PROMPT
+
+PART 07/15 — OFFICE DEPARTMENT: DIGITAL PAYMENT, DIGITAL BOOKS, CUSTOMERS, COLLECTION AND PURPOSE
+
+DIGITAL PAYMENT ACCESS
+
+1059. Provide authorized Digital Payment access to Office users.
+1060. Locate Digital Payment under Transactions.
+1061. Preserve the existing Digital Payment module.
+1062. Preserve the existing Digital Payment navigation structure.
+1063. Provide Payment access.
+1064. Provide Customers access.
+1065. Provide Collection View Access.
+1066. Provide own Handover View Access.
+1067. Hide the Purpose management section from Office users.
+1068. Apply Office Digital Payment permissions only within the authorized operational scope.
+1069. Do not grant unrestricted administrative Transactions access.
+1070. Preserve Management's inherited Office operational permissions.
+1071. Preserve Cashier's separately specified Handover-only permissions.
+
+DIGITAL PAYMENT — PAYMENT
+
+1072. Allow Office users to operate the authorized Payment section.
+1073. Allow Office users to create applicable Digital Payment receipts.
+1074. Allow receipt creation using Digital Books issued to their own Profile.
+1075. Allow receipt creation using authorized available receipt stock.
+1076. Restrict receipt creation to the User's authorized Digital Book allocation.
+1077. Do not allow Office users to use Digital Books issued to another Profile.
+1078. Do not allow Office users to use another Profile's receipt stock.
+1079. Display applicable available Digital Books.
+1080. Display applicable available receipt numbers.
+1081. Display applicable available leaf numbers.
+1082. Preserve existing valid Payment entry fields.
+1083. Preserve existing valid Payment calculations.
+1084. Preserve applicable Cash Payment options.
+1085. Preserve applicable Bank Payment options.
+1086. Preserve existing applicable Payment validation rules.
+1087. Validate the selected Customer.
+1088. Validate the selected Digital Book.
+1089. Validate the applicable receipt number.
+1090. Validate the applicable leaf number.
+1091. Validate the available receipt stock.
+1092. Validate the entered Payment amount.
+1093. Validate the applicable Payment method.
+1094. Validate the actual operator's permissions.
+1095. Prevent duplicate receipt creation.
+1096. Prevent unauthorized receipt number usage.
+1097. Prevent unauthorized Digital Book usage.
+1098. Prevent unauthorized financial record modification.
+1099. Update applicable receipt stock after successful receipt creation.
+1100. Update applicable Customer Payment records.
+1101. Update applicable Collection records.
+1102. Update applicable Handover balances.
+1103. Preserve existing applicable financial integrations.
+1104. Preserve the complete Digital Payment transaction history.
+
+DIGITAL BOOK ADMINISTRATION
+
+1105. Preserve the existing Digital Book Inventory module.
+1106. Preserve authorized administrative Digital Book Issue operations.
+1107. Preserve authorized administrative Digital Book Return operations.
+1108. Allow applicable Digital Book Issue to Office profiles.
+1109. Allow applicable Digital Book Issue to Management profiles.
+1110. Exclude Cashier-only profiles from Digital Book Issue eligibility.
+1111. Do not automatically grant Digital Book Issue eligibility to Other Departments.
+1112. Preserve existing Digital Book Type configuration.
+1113. Preserve the First Book Number field.
+1114. Preserve the Book Account field.
+1115. Preserve the First Leaf field.
+1116. Preserve the Leaves per Book field.
+1117. Preserve existing applicable Digital Book generation functionality.
+1118. Maintain unique Digital Book identities.
+1119. Maintain unique applicable receipt and leaf identities.
+1120. Preserve the existing one-Digital-Book-per-Type-per-Profile restriction.
+1121. Require the applicable Digital Book Return before reissuing the same Type where required by the existing rule.
+1122. Maintain Digital Book Issue eligibility independently of Physical Book Issue eligibility.
+1123. Do not apply Field Executive and PRO complete physical Book Return rules to Digital Books.
+1124. Do not apply Other Department physical Book replacement rules to Digital Books.
+1125. Preserve existing valid Digital Book stock calculations.
+1126. Preserve existing Digital Book Issue and Return validations.
+1127. Prevent duplicate Digital Book allocation.
+1128. Prevent the same receipt stock from being assigned to multiple Profiles simultaneously.
+1129. Preserve the original Digital Book Issue record.
+1130. Preserve Digital Book Return history.
+1131. Do not grant Office users administrative Digital Book Issue authority.
+1132. Do not grant Office users administrative Digital Book Return authority.
+
+DIGITAL BOOK HISTORY AND OVERVIEW
+
+1133. Preserve the existing Digital Book History.
+1134. Preserve applicable Date information.
+1135. Preserve applicable Returned information.
+1136. Preserve applicable Balance information.
+1137. Preserve applicable Issued information.
+1138. Preserve the existing Digital Book Overview.
+1139. Maintain accurate Non-collected counts.
+1140. Maintain accurate Issued counts.
+1141. Maintain accurate Collected counts.
+1142. Preserve the Issued filter.
+1143. Preserve the Non-issued filter.
+1144. Preserve the Collected filter.
+1145. Preserve the All filter.
+1146. Restrict Digital Book Profile selection to eligible Profiles.
+1147. Preserve applicable Office and Management Profile eligibility.
+1148. Maintain accurate available Digital Book balances.
+1149. Maintain accurate available receipt balances.
+1150. Preserve all historical Digital Book records.
+
+DIGITAL PAYMENT — CUSTOMERS
+
+1151. Provide Customers access within Digital Payment.
+1152. Allow Office users to view all applicable Digital Payment Customers.
+1153. Do not restrict Digital Payment Customers exclusively to Customers created by the current Office Profile.
+1154. Allow authorized search across applicable Customer records.
+1155. Support existing Customer Name search.
+1156. Support existing Mobile Number search.
+1157. Preserve other existing applicable Customer search fields.
+1158. Display matching Customer suggestions.
+1159. Allow selection of an existing Customer for authorized Payment operations.
+1160. Preserve the selected Customer's unique identity.
+1161. Preserve original Customer ownership.
+1162. Preserve original Customer creation information.
+1163. Record the actual operator separately from the Customer owner.
+1164. Do not create duplicate Customer records merely because another Office User receives a Payment.
+1165. Preserve existing authorized Customer creation functionality where applicable.
+1166. Prevent unrestricted Customer editing.
+1167. Prevent unauthorized Customer deletion.
+1168. Prevent unauthorized Customer ownership changes.
+1169. Preserve the existing Customer transaction history.
+1170. Distinguish Digital Payment Customers from Profile-level Customer list permissions.
+1171. Preserve the common Boxes Customer rules specified in Part 05.
+1172. Do not grant unrestricted access to another Profile through Digital Payment Customers.
+
+DIGITAL PAYMENT — COLLECTION
+
+1173. Provide Collection View Access within Digital Payment.
+1174. Allow Office users to view all applicable Digital Payment Customer Collections.
+1175. Do not restrict Digital Payment Collection viewing exclusively to Collections performed by the current Office Profile.
+1176. Preserve existing Collection information.
+1177. Preserve applicable Customer information.
+1178. Preserve applicable receipt information.
+1179. Preserve applicable Collection amounts.
+1180. Preserve applicable Collection dates.
+1181. Preserve applicable collecting Profile information.
+1182. Preserve applicable Payment method information.
+1183. Preserve existing Collection search functionality.
+1184. Preserve existing Collection filters.
+1185. Preserve applicable authorized export functionality.
+1186. Keep Digital Payment Collection View Access separate from Payment operational access.
+1187. Do not grant unauthorized Collection editing.
+1188. Do not grant unauthorized Collection deletion.
+1189. Do not grant unauthorized financial adjustments.
+1190. Do not confuse Digital Payment Collection access with the Office Profile's own Collection section.
+1191. Preserve the Office Profile Collection section as View Only.
+1192. Maintain consistent information between Payment records and Collection records.
+1193. Do not create duplicate financial entries when displaying Collections in multiple sections.
+
+PURPOSE CONFIGURATION
+
+1194. Preserve the existing Digital Payment Purpose configuration.
+1195. Preserve existing configured Purpose records.
+1196. Preserve authorized administrative Purpose management.
+1197. Hide the Purpose management tab from Office users.
+1198. Do not allow Office users to create unauthorized Purpose configurations.
+1199. Do not allow Office users to edit configured Purpose records.
+1200. Do not allow Office users to delete configured Purpose records.
+1201. Display applicable configured Purpose options during authorized receipt creation.
+1202. Allow Office users to select applicable configured Purpose options.
+1203. Preserve applicable Purpose-related receipt fields.
+1204. Preserve applicable Purpose notes.
+1205. Include the selected Purpose information in the applicable receipt.
+1206. Include applicable Purpose notes when sharing the Customer receipt through the existing WhatsApp sharing workflow.
+1207. Preserve the existing supported receipt-sharing format.
+1208. Preserve historical Purpose information in completed receipts.
+1209. Do not retrospectively change completed receipt Purpose information when configurations change.
+1210. Preserve Management's Purpose management View Access.
+1211. Do not grant Management additional Purpose management operations beyond its authorized permissions.
+1212. Distinguish using a configured Purpose from managing Purpose configurations.
+
+DIGITAL PAYMENT — HANDOVER
+
+1213. Provide Office users with their own Digital Payment Handover View Access.
+1214. Display the applicable Office Profile's Handover information.
+1215. Display applicable Cash balances.
+1216. Display applicable Bank balances.
+1217. Display applicable Handover status.
+1218. Preserve applicable Handover History.
+1219. Restrict Office Handover viewing to its authorized scope.
+1220. Do not grant Office users Handover Done permission.
+1221. Do not allow Office users to confirm Handover completion.
+1222. Do not allow Office users to reset Handover balances manually.
+1223. Do not allow Office users to modify confirmed Handover records.
+1224. Preserve Cashier's exclusive Handover Done authority.
+1225. Preserve Management's additional Handover View Access.
+1226. Preserve Admin Handover View Access.
+1227. Apply the detailed Handover rules specified in Part 09.
+
+RECEIPT PRINTING AND SHARING
+
+1228. Preserve existing authorized receipt viewing.
+1229. Preserve applicable receipt Print functionality.
+1230. Preserve applicable receipt Download functionality.
+1231. Preserve applicable receipt Share functionality.
+1232. Preserve applicable PDF receipt generation.
+1233. Include the correct Customer information in receipts.
+1234. Include the correct receipt number.
+1235. Include the correct Payment amount.
+1236. Include the correct Payment date.
+1237. Include applicable Purpose information.
+1238. Include applicable Purpose notes.
+1239. Preserve actual transaction operator attribution.
+1240. Preserve the existing supported WhatsApp sharing workflow.
+1241. Use actual supported device-sharing functionality.
+1242. Provide the existing applicable download-and-attach fallback when direct file sharing is unavailable.
+1243. Do not claim that a receipt was successfully delivered without confirmation.
+1244. Do not generate duplicate Payment transactions when printing or sharing a receipt.
+
+DEPARTMENT ACCESS RESTRICTIONS
+
+1245. Provide the specified Digital Payment operational permissions to Office.
+1246. Provide the same authorized Office operational permissions to Management.
+1247. Do not expand Management receipt stock usage beyond its authorized allocation.
+1248. Exclude Field Executive users from unauthorized Digital Payment operations.
+1249. Exclude PRO users from unauthorized Digital Payment operations.
+1250. Exclude Other Departments from Digital Payment access.
+1251. Restrict Cashier Digital Payment access exclusively to Handover.
+1252. Do not grant Cashier access to Payment creation.
+1253. Do not grant Cashier access to Digital Payment Customers outside necessary Handover information.
+1254. Do not grant Cashier access to unrelated Collection operations.
+1255. Do not grant Cashier Purpose management access.
+1256. Do not grant Cashier Digital Book stock usage.
+1257. Apply only the currently active Department's operational permissions.
+1258. Prevent unauthorized Digital Payment operations through Department Switching.
+1259. Preserve authorized administrative Digital Payment functions.
+1260. Preserve the exclusive Cashier Handover Done restriction even for Admin.
+
+DATA INTEGRITY AND VALIDATION
+
+1261. Record the actual User ID for every Digital Payment transaction.
+1262. Record the actual operating Profile ID.
+1263. Record the active operational Department.
+1264. Record the applicable Digital Book ID.
+1265. Record the applicable receipt identity.
+1266. Record the applicable Customer ID.
+1267. Record the transaction date and time.
+1268. Preserve the original Customer ownership.
+1269. Preserve original transaction attribution after Department Switching.
+1270. Prevent duplicate receipt stock deductions.
+1271. Prevent duplicate financial entries.
+1272. Prevent duplicate Collection entries.
+1273. Prevent duplicate Handover balance updates.
+1274. Preserve valid receipt stock when a transaction fails.
+1275. Preserve valid financial balances when a transaction fails.
+1276. Process related financial and stock updates consistently and atomically wherever supported.
+1277. Preserve existing valid offline Digital Payment functionality.
+1278. Preserve original transaction attribution during synchronization.
+1279. Prevent duplicate transactions during synchronization retries.
+1280. Preserve Digital Book and receipt records during Backup and Restore.
+1281. Preserve completed Digital Payment transaction history.
+1282. Preserve existing applicable Digital Payment Reports.
+1283. Maintain consistent financial information across Payment, Collection, Handover and Reports.
+1284. Enforce permissions at the actual operation level.
+1285. Prevent unauthorized access through direct navigation.
+1286. Prevent unauthorized access through previously opened screens.
+1287. Include every applicable Digital Payment requirement in the cumulative Master Checklist.
+
+END OF PART 07/15
+
+Next: PART 08/15 — Management Department: Complete Software View Access and Office Operational Permissions.

@@ -1,0 +1,263 @@
+PART 13/15 — Multi-Department User Accounts, Login, Department Selection and Switch Department.
+
+CM CENTRE — CONSOLIDATED MASTER IMPLEMENTATION PROMPT
+
+PART 13/15 — MULTI-DEPARTMENT USER ACCOUNTS, LOGIN, DEPARTMENT SELECTION AND SWITCH DEPARTMENT
+
+MULTI-DEPARTMENT USER ACCOUNT STRUCTURE
+
+2527. Allow one User Account to have multiple Department assignments.
+2528. Allow authorized Admin users to assign one Department to a User.
+2529. Allow authorized Admin users to assign multiple Departments to a User.
+2530. Support all existing authorized Departments.
+2531. Support future authorized Departments.
+2532. Allow applicable combinations of Field Executive, PRO, Office, Management, Cashier and Other Departments.
+2533. Maintain one unique User Account identity.
+2534. Maintain one login identity for the same User.
+2535. Preserve the associated Profile identity.
+2536. Do not create separate User Accounts merely because multiple Departments are assigned.
+2537. Do not create duplicate People records.
+2538. Do not create duplicate Profile records.
+2539. Maintain independent User-to-Department assignment relationships.
+2540. Identify each assigned Department using its stable Department ID.
+2541. Preserve Department assignments when a Department is renamed.
+2542. Preserve User assignments when the User's display name changes.
+2543. Preserve historical Department assignment records.
+2544. Distinguish User Department assignments from historical transaction Department information.
+
+ADMINISTRATION — USERS
+
+2545. Update Administration → Users to support multiple Department assignments.
+2546. Replace any applicable single-Department assignment restriction with authorized multi-Department selection.
+2547. Display all applicable active Departments.
+2548. Display the actual configured Department names.
+2549. Allow Admin to select one Department.
+2550. Allow Admin to select multiple Departments.
+2551. Display the User's currently assigned Departments.
+2552. Allow Admin to add another authorized Department.
+2553. Allow Admin to remove an existing Department assignment.
+2554. Preserve unrelated User Account information during assignment changes.
+2555. Preserve existing User credentials during assignment changes.
+2556. Preserve the associated Profile relationship.
+2557. Preserve applicable Department-specific Roles.
+2558. Preserve applicable Department-specific permissions.
+2559. Validate the selected Department assignments before saving.
+2560. Prevent duplicate Department assignments.
+2561. Prevent assignment to nonexistent Departments.
+2562. Prevent unauthorized assignment to inactive Departments.
+2563. Prevent unauthorized assignment to archived Departments.
+2564. Display a clear confirmation after successful assignment changes.
+2565. Record assignment changes in the applicable administrative History.
+
+LOGIN — SINGLE DEPARTMENT
+
+2566. Authenticate the User using the existing authorized login mechanism.
+2567. Retrieve the User's currently authorized Department assignments.
+2568. Identify the active and available Department assignments.
+2569. If exactly one authorized active Department is available, select it automatically.
+2570. Open the software directly under that Department.
+2571. Do not display an unnecessary Department Selection screen.
+2572. Load the selected Department's applicable navigation.
+2573. Load the selected Department's applicable permissions.
+2574. Load the selected Department's applicable data access scope.
+2575. Display the currently active Department clearly.
+2576. Preserve the authenticated User identity.
+
+LOGIN — MULTIPLE DEPARTMENTS
+
+2577. If multiple authorized active Departments are available, display a Department Selection screen after successful authentication.
+2578. Display only Departments assigned to the authenticated User.
+2579. Display only currently active and authorized Departments.
+2580. Do not display unrelated Departments.
+2581. Do not display archived Departments.
+2582. Do not display inactive Departments.
+2583. Do not display revoked Department assignments.
+2584. Display actual configured Department names.
+2585. Provide a clear Department Selection heading.
+2586. Allow the User to select one authorized Department.
+2587. Do not activate multiple Departments simultaneously.
+2588. Validate the selected Department before opening the software.
+2589. Establish the selected Department as the active operational Department.
+2590. Load the applicable Department interface.
+2591. Load the applicable Department permissions.
+2592. Load the applicable Department data scope.
+2593. Preserve the same authenticated User Account.
+2594. Preserve the same associated Profile identity.
+2595. Do not require separate login credentials for each assigned Department.
+
+NO AVAILABLE DEPARTMENT
+
+2596. Detect when a Department-based User has no authorized active Department assignment.
+2597. Prevent unauthorized operational access in that situation.
+2598. Display a clear message explaining that no authorized active Department is available.
+2599. Allow the User to log out.
+2600. Allow authorized Admin users to correct the assignment.
+2601. Do not automatically assign an unrelated Department.
+2602. Do not automatically grant Office permissions.
+2603. Do not automatically grant Management permissions.
+2604. Do not automatically grant Cashier permissions.
+2605. Preserve the independent authorized Admin login mechanism.
+
+ACTIVE DEPARTMENT PERMISSION PRINCIPLE
+
+2606. Maintain exactly one active operational Department for each Department-based session.
+2607. Apply only the active Department's authorized permissions.
+2608. Do not combine permissions from multiple assigned Departments.
+2609. Do not grant inactive Department permissions.
+2610. Apply the active Department's Main Tab configuration.
+2611. Apply the active Department's Sub Tab configuration.
+2612. Apply the active Department's authorized operational functions.
+2613. Apply the active Department's authorized View Access.
+2614. Apply the active Department's applicable data access scope.
+2615. Apply the active Department's applicable operational restrictions.
+2616. Preserve independent Profile-specific business rules.
+2617. Do not replace historical transaction rules with the operator's active Department rules.
+2618. Do not allow Department Selection to bypass transaction recipient eligibility.
+2619. Preserve mandatory Department-specific business restrictions.
+2620. Preserve exclusive Cashier Handover Done authority.
+
+MANAGEMENT AND CASHIER EXAMPLE
+
+2621. Allow one User Account to be assigned both Management and Cashier.
+2622. Display Management and Cashier as separate authorized Department choices.
+2623. When Management is selected, provide complete applicable Software View Access.
+2624. When Management is selected, provide inherited Office operational permissions.
+2625. When Management is selected, provide applicable Handover View Access.
+2626. When Management is selected, do not provide Handover Done authority.
+2627. When Cashier is selected, provide Digital Payment Handover access.
+2628. When Cashier is selected, provide Admin Handover access.
+2629. When Cashier is selected, provide authorized Handover Done authority.
+2630. When Cashier is selected, remove Management's complete Software View Access.
+2631. When Cashier is selected, remove Management's inherited Office operational permissions.
+2632. When Cashier is selected, hide unrelated modules.
+2633. Do not provide Management and Cashier permissions simultaneously.
+2634. Preserve the same User identity under both Department sessions.
+2635. Preserve independent Department attribution for every operation.
+
+OTHER MULTI-DEPARTMENT COMBINATIONS
+
+2636. Apply the same active Department principle to all authorized Department combinations.
+2637. Support Field Executive and Office assignments to the same User.
+2638. Support PRO and Office assignments to the same User.
+2639. Support Management and Office assignments to the same User.
+2640. Support Cashier and Office assignments to the same User.
+2641. Support applicable Other Department combinations.
+2642. Support more than two authorized Department assignments.
+2643. Do not impose an artificial two-Department assignment limit.
+2644. Apply each Department's own authorized navigation.
+2645. Apply each Department's own operational permissions.
+2646. Apply each Department's own data access scope.
+2647. Preserve applicable Department-specific business restrictions.
+
+SWITCH DEPARTMENT FUNCTIONALITY
+
+2648. Provide a Switch Department option for Users with multiple authorized active Departments.
+2649. Place Switch Department within the applicable account controls.
+2650. Display the currently active Department.
+2651. Display the User's other authorized active Departments.
+2652. Allow selection of another authorized Department.
+2653. Allow Department Switching without requiring Logout.
+2654. Do not require the User to enter login credentials again during a valid authenticated session.
+2655. Revalidate the authenticated session before switching.
+2656. Revalidate the requested Department assignment.
+2657. Reject switching to an unauthorized Department.
+2658. Reject switching to an inactive Department.
+2659. Reject switching to an archived Department.
+2660. Reject switching to a revoked Department assignment.
+2661. Deactivate the previous operational Department when switching succeeds.
+2662. Activate the newly selected operational Department.
+2663. Refresh the applicable Main Tabs.
+2664. Refresh the applicable Sub Tabs.
+2665. Refresh applicable operational controls.
+2666. Refresh applicable data access scope.
+2667. Refresh applicable Search permissions.
+2668. Refresh applicable Report permissions.
+2669. Refresh applicable Profile access.
+2670. Open an authorized screen under the newly selected Department.
+2671. Hide Switch Department when only one authorized active Department is available.
+
+PREVIOUS SCREENS AND UNSAVED WORK
+
+2672. Detect applicable unsaved work before Department Switching.
+2673. Warn the User before abandoning unsaved work.
+2674. Preserve authorized existing Pending transaction functionality.
+2675. Do not silently discard unsaved transaction information.
+2676. Do not silently confirm unfinished transactions.
+2677. Do not create duplicate Pending transactions during switching.
+2678. Preserve successfully saved records.
+2679. Preserve original transaction ownership.
+2680. Close or disable screens that are unauthorized under the newly selected Department.
+2681. Remove unauthorized operational controls from previously opened screens.
+2682. Prevent previously opened dialogs from retaining unauthorized operational authority.
+2683. Prevent old browser tabs from bypassing current session authorization.
+2684. Prevent browser Back navigation from restoring unauthorized operational authority.
+2685. Revalidate permissions before every protected operation.
+2686. Preserve original Department attribution for existing Pending transactions.
+
+DEPARTMENT ASSIGNMENT CHANGES
+
+2687. Apply authorized Department assignment changes to the affected User Account.
+2688. Make newly authorized active Department assignments available after appropriate session refresh.
+2689. Remove revoked Department assignments from available Department choices.
+2690. Prevent further unauthorized operations when an active Department assignment is revoked.
+2691. Require selection of another authorized Department where available.
+2692. Prevent Department-based operational access if no authorized active assignment remains.
+2693. Preserve historical transactions associated with removed assignments.
+2694. Preserve historical User and Profile identities.
+2695. Preserve historical Department names and IDs where recorded.
+2696. Do not delete historical records when a Department assignment is removed.
+2697. Prevent Users from assigning themselves additional Departments.
+2698. Prevent Users from increasing their own Department permissions.
+
+OPERATOR PERMISSIONS AND PROFILE BUSINESS RULES
+
+2699. Maintain a clear distinction between the operator's active Department and the transaction recipient's applicable Department.
+2700. Determine operational authority from the authenticated User's active Department permissions.
+2701. Determine transaction recipient eligibility from the applicable Profile and Department configuration.
+2702. Preserve original Physical Book Issue rules.
+2703. Preserve original Period snapshots.
+2704. Preserve original Commission and Allowance rules.
+2705. Preserve original Category calculation context.
+2706. Preserve original Digital Book allocation ownership.
+2707. Preserve original Customer ownership.
+2708. Preserve original financial transaction information.
+2709. Do not reset Book replacement eligibility through Department Switching.
+2710. Do not reset outstanding Book obligations through Department Switching.
+2711. Do not transfer unauthorized stock between Department sessions.
+2712. Do not bypass Handover restrictions through Department Switching.
+
+USER ACTIVITY AND TRANSACTION ATTRIBUTION
+
+2713. Record the actual User ID for every applicable protected operation.
+2714. Record the actual Profile ID where applicable.
+2715. Record the active operational Department ID.
+2716. Record the applicable Department name.
+2717. Record the applicable permission context.
+2718. Record the actual operation date and time.
+2719. Preserve original transaction attribution after Department Switching.
+2720. Record Department assignment additions and removals in administrative History.
+2721. Record successful Department Switching in User Activity History.
+2722. Record the previous Department and newly selected Department.
+2723. Record the actual User performing the switch.
+2724. Preserve applicable audit records during synchronization.
+2725. Preserve original attribution for authorized offline and Pending operations.
+2726. Do not expose passwords or authentication secrets in History.
+
+MULTI-DEPARTMENT SECURITY AND FINAL VALIDATION
+
+2727. Enforce Department authorization at the actual operation level.
+2728. Validate authenticated Department assignments before protected requests.
+2729. Prevent modified requests from activating unauthorized Departments.
+2730. Prevent unauthorized permission combinations.
+2731. Preserve the independent Admin role subject to exclusive Cashier Handover Done restrictions.
+2732. Verify single-Department login.
+2733. Verify multi-Department login and Department Selection.
+2734. Verify switching between Management and Cashier.
+2735. Verify switching between other authorized Department combinations.
+2736. Verify immediate removal of unauthorized operational permissions.
+2737. Verify Department assignment revocation and unavailable Department handling.
+2738. Verify historical transaction preservation and original Department attribution.
+2739. Include all applicable Multi-Department requirements in the cumulative Master Checklist.
+2740. Mark implementation and verification results accurately without claiming unperformed server or browser tests.
+
+END OF PART 13/15

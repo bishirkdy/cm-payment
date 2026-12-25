@@ -1,0 +1,1748 @@
+[
+  {
+    "id": "CM-P06-865",
+    "part": 6,
+    "step": 865,
+    "section": "OFFICE DEPARTMENT CONFIGURATION",
+    "requirement": "Apply the following permissions and business rules to the Office Department.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-866",
+    "part": 6,
+    "step": 866,
+    "section": "OFFICE DEPARTMENT CONFIGURATION",
+    "requirement": "Preserve Office as an independent Department configuration.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-867",
+    "part": 6,
+    "step": 867,
+    "section": "OFFICE DEPARTMENT CONFIGURATION",
+    "requirement": "Apply Office operational permissions when Office is the active operational Department.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-868",
+    "part": 6,
+    "step": 868,
+    "section": "OFFICE DEPARTMENT CONFIGURATION",
+    "requirement": "Preserve the distinction between Office User permissions and Office Profile business rules.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-869",
+    "part": 6,
+    "step": 869,
+    "section": "OFFICE DEPARTMENT CONFIGURATION",
+    "requirement": "Do not automatically apply Field Executive or PRO restrictions to Office profiles.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-870",
+    "part": 6,
+    "step": 870,
+    "section": "MAIN NAVIGATION",
+    "requirement": "Replace Contacts with Profile in the Office User's authorized navigation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-871",
+    "part": 6,
+    "step": 871,
+    "section": "MAIN NAVIGATION",
+    "requirement": "Open the User's own Profile directly when Profile is selected.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-872",
+    "part": 6,
+    "step": 872,
+    "section": "MAIN NAVIGATION",
+    "requirement": "Do not display the general People list.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-873",
+    "part": 6,
+    "step": 873,
+    "section": "MAIN NAVIGATION",
+    "requirement": "Do not display the general Profile list.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-874",
+    "part": 6,
+    "step": 874,
+    "section": "MAIN NAVIGATION",
+    "requirement": "Do not grant unrestricted access to other Profiles.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-875",
+    "part": 6,
+    "step": 875,
+    "section": "MAIN NAVIGATION",
+    "requirement": "Provide the authorized Transactions → Digital Payment functionality.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-876",
+    "part": 6,
+    "step": 876,
+    "section": "MAIN NAVIGATION",
+    "requirement": "Provide the authorized Search functionality.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-877",
+    "part": 6,
+    "step": 877,
+    "section": "MAIN NAVIGATION",
+    "requirement": "Hide unrelated administrative modules.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-878",
+    "part": 6,
+    "step": 878,
+    "section": "MAIN NAVIGATION",
+    "requirement": "Preserve essential account controls.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-879",
+    "part": 6,
+    "step": 879,
+    "section": "MAIN NAVIGATION",
+    "requirement": "Provide Switch Department where the User has multiple authorized Department assignments.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-880",
+    "part": 6,
+    "step": 880,
+    "section": "MAIN NAVIGATION",
+    "requirement": "Apply the detailed Digital Payment requirements specified in Part 07.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-881",
+    "part": 6,
+    "step": 881,
+    "section": "OFFICE PROFILE SECTIONS",
+    "requirement": "Provide Personal Information.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-882",
+    "part": 6,
+    "step": 882,
+    "section": "OFFICE PROFILE SECTIONS",
+    "requirement": "Provide Work Information.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-883",
+    "part": 6,
+    "step": 883,
+    "section": "OFFICE PROFILE SECTIONS",
+    "requirement": "Provide Boxes.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-884",
+    "part": 6,
+    "step": 884,
+    "section": "OFFICE PROFILE SECTIONS",
+    "requirement": "Provide Collection.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-885",
+    "part": 6,
+    "step": 885,
+    "section": "OFFICE PROFILE SECTIONS",
+    "requirement": "Provide Bank.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-886",
+    "part": 6,
+    "step": 886,
+    "section": "OFFICE PROFILE SECTIONS",
+    "requirement": "Preserve the existing applicable Profile section design.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-887",
+    "part": 6,
+    "step": 887,
+    "section": "OFFICE PROFILE SECTIONS",
+    "requirement": "Display complete applicable Personal Information.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-888",
+    "part": 6,
+    "step": 888,
+    "section": "OFFICE PROFILE SECTIONS",
+    "requirement": "Display Department information under Work Information.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-889",
+    "part": 6,
+    "step": 889,
+    "section": "OFFICE PROFILE SECTIONS",
+    "requirement": "Restrict Office Work Information to the specified Department information.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-890",
+    "part": 6,
+    "step": 890,
+    "section": "OFFICE PROFILE SECTIONS",
+    "requirement": "Do not display the Work Information Location section.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-891",
+    "part": 6,
+    "step": 891,
+    "section": "OFFICE PROFILE SECTIONS",
+    "requirement": "Do not display Add Location.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-892",
+    "part": 6,
+    "step": 892,
+    "section": "OFFICE PROFILE SECTIONS",
+    "requirement": "Do not display Work Location.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-893",
+    "part": 6,
+    "step": 893,
+    "section": "OFFICE PROFILE SECTIONS",
+    "requirement": "Preserve Personal Information address details.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-894",
+    "part": 6,
+    "step": 894,
+    "section": "OFFICE PROFILE SECTIONS",
+    "requirement": "Do not confuse Personal Information addresses with restricted Work Location functionality.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-895",
+    "part": 6,
+    "step": 895,
+    "section": "RESTRICTED PROFILE SECTIONS",
+    "requirement": "Do not display Salary Information to Office users.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-896",
+    "part": 6,
+    "step": 896,
+    "section": "RESTRICTED PROFILE SECTIONS",
+    "requirement": "Do not display Period configuration.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-897",
+    "part": 6,
+    "step": 897,
+    "section": "RESTRICTED PROFILE SECTIONS",
+    "requirement": "Do not display General Commission configuration.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-898",
+    "part": 6,
+    "step": 898,
+    "section": "RESTRICTED PROFILE SECTIONS",
+    "requirement": "Do not display Special Commission configuration.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-899",
+    "part": 6,
+    "step": 899,
+    "section": "RESTRICTED PROFILE SECTIONS",
+    "requirement": "Do not display Allowance configuration.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-900",
+    "part": 6,
+    "step": 900,
+    "section": "RESTRICTED PROFILE SECTIONS",
+    "requirement": "Do not display Partner Ledger.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-901",
+    "part": 6,
+    "step": 901,
+    "section": "RESTRICTED PROFILE SECTIONS",
+    "requirement": "Do not display Old Balance.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-902",
+    "part": 6,
+    "step": 902,
+    "section": "RESTRICTED PROFILE SECTIONS",
+    "requirement": "Do not display the special Field Executive and PRO Calendar.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-903",
+    "part": 6,
+    "step": 903,
+    "section": "RESTRICTED PROFILE SECTIONS",
+    "requirement": "Do not grant unrelated Profile operational permissions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-904",
+    "part": 6,
+    "step": 904,
+    "section": "RESTRICTED PROFILE SECTIONS",
+    "requirement": "Preserve existing historical information belonging to restricted sections.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-905",
+    "part": 6,
+    "step": 905,
+    "section": "RESTRICTED PROFILE SECTIONS",
+    "requirement": "Do not delete historical records merely because Office users cannot view them.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-906",
+    "part": 6,
+    "step": 906,
+    "section": "RESTRICTED PROFILE SECTIONS",
+    "requirement": "Preserve authorized Admin access to applicable historical records.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-907",
+    "part": 6,
+    "step": 907,
+    "section": "RESTRICTED PROFILE SECTIONS",
+    "requirement": "Preserve Management's separately specified complete View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-908",
+    "part": 6,
+    "step": 908,
+    "section": "PROFILE VIEW AND EDITING PERMISSIONS",
+    "requirement": "Personal Information shall remain View Only.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-909",
+    "part": 6,
+    "step": 909,
+    "section": "PROFILE VIEW AND EDITING PERMISSIONS",
+    "requirement": "Work Information shall remain View Only.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-910",
+    "part": 6,
+    "step": 910,
+    "section": "PROFILE VIEW AND EDITING PERMISSIONS",
+    "requirement": "Department information shall remain View Only.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-911",
+    "part": 6,
+    "step": 911,
+    "section": "PROFILE VIEW AND EDITING PERMISSIONS",
+    "requirement": "Collection shall remain View Only.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-912",
+    "part": 6,
+    "step": 912,
+    "section": "PROFILE VIEW AND EDITING PERMISSIONS",
+    "requirement": "Bank information shall remain View Only.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-913",
+    "part": 6,
+    "step": 913,
+    "section": "PROFILE VIEW AND EDITING PERMISSIONS",
+    "requirement": "Boxes shall provide the authorized operational permissions specified in Part 05.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-914",
+    "part": 6,
+    "step": 914,
+    "section": "PROFILE VIEW AND EDITING PERMISSIONS",
+    "requirement": "Prevent unauthorized Personal Information editing.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-915",
+    "part": 6,
+    "step": 915,
+    "section": "PROFILE VIEW AND EDITING PERMISSIONS",
+    "requirement": "Prevent unauthorized Department changes.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-916",
+    "part": 6,
+    "step": 916,
+    "section": "PROFILE VIEW AND EDITING PERMISSIONS",
+    "requirement": "Prevent unauthorized Bank information editing.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-917",
+    "part": 6,
+    "step": 917,
+    "section": "PROFILE VIEW AND EDITING PERMISSIONS",
+    "requirement": "Prevent unauthorized financial record modification.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-918",
+    "part": 6,
+    "step": 918,
+    "section": "PROFILE VIEW AND EDITING PERMISSIONS",
+    "requirement": "Prevent unauthorized Profile deletion.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-919",
+    "part": 6,
+    "step": 919,
+    "section": "PROFILE VIEW AND EDITING PERMISSIONS",
+    "requirement": "Prevent unauthorized Profile archival or restoration.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-920",
+    "part": 6,
+    "step": 920,
+    "section": "PROFILE VIEW AND EDITING PERMISSIONS",
+    "requirement": "Preserve authorized Admin control over protected Profile information.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-921",
+    "part": 6,
+    "step": 921,
+    "section": "PROFILE VIEW AND EDITING PERMISSIONS",
+    "requirement": "Preserve existing applicable Bank Verification information.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-922",
+    "part": 6,
+    "step": 922,
+    "section": "PROFILE VIEW AND EDITING PERMISSIONS",
+    "requirement": "Do not grant unauthorized Bank Verification operations merely because Bank information is visible.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-923",
+    "part": 6,
+    "step": 923,
+    "section": "OFFICE BOXES PERMISSIONS",
+    "requirement": "Apply the complete common Boxes configuration specified in Part 05.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-924",
+    "part": 6,
+    "step": 924,
+    "section": "OFFICE BOXES PERMISSIONS",
+    "requirement": "Allow authorized Box Order operations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-925",
+    "part": 6,
+    "step": 925,
+    "section": "OFFICE BOXES PERMISSIONS",
+    "requirement": "Allow authorized Customer Box Issue.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-926",
+    "part": 6,
+    "step": 926,
+    "section": "OFFICE BOXES PERMISSIONS",
+    "requirement": "Allow authorized Customer Box Return.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-927",
+    "part": 6,
+    "step": 927,
+    "section": "OFFICE BOXES PERMISSIONS",
+    "requirement": "Allow authorized Add Collection.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-928",
+    "part": 6,
+    "step": 928,
+    "section": "OFFICE BOXES PERMISSIONS",
+    "requirement": "Allow Customer Box Issue from the Office Profile's authorized available stock.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-929",
+    "part": 6,
+    "step": 929,
+    "section": "OFFICE BOXES PERMISSIONS",
+    "requirement": "Provide Issued Boxes View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-930",
+    "part": 6,
+    "step": 930,
+    "section": "OFFICE BOXES PERMISSIONS",
+    "requirement": "Provide Box History View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-931",
+    "part": 6,
+    "step": 931,
+    "section": "OFFICE BOXES PERMISSIONS",
+    "requirement": "Provide Customers access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-932",
+    "part": 6,
+    "step": 932,
+    "section": "OFFICE BOXES PERMISSIONS",
+    "requirement": "Provide applicable Customer filters.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-933",
+    "part": 6,
+    "step": 933,
+    "section": "OFFICE BOXES PERMISSIONS",
+    "requirement": "Provide Customer Box Account information.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-934",
+    "part": 6,
+    "step": 934,
+    "section": "OFFICE BOXES PERMISSIONS",
+    "requirement": "Provide Customer Full Address information.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-935",
+    "part": 6,
+    "step": 935,
+    "section": "OFFICE BOXES PERMISSIONS",
+    "requirement": "Provide Collection Tracking View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-936",
+    "part": 6,
+    "step": 936,
+    "section": "OFFICE BOXES PERMISSIONS",
+    "requirement": "Provide Collected by Others View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-937",
+    "part": 6,
+    "step": 937,
+    "section": "OFFICE BOXES PERMISSIONS",
+    "requirement": "Provide applicable Print functionality.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-938",
+    "part": 6,
+    "step": 938,
+    "section": "OFFICE BOXES PERMISSIONS",
+    "requirement": "Provide applicable Download functionality.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-939",
+    "part": 6,
+    "step": 939,
+    "section": "OFFICE BOXES PERMISSIONS",
+    "requirement": "Provide applicable Share functionality.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-940",
+    "part": 6,
+    "step": 940,
+    "section": "OFFICE BOXES PERMISSIONS",
+    "requirement": "Allow authorized cross-profile Customer search.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-941",
+    "part": 6,
+    "step": 941,
+    "section": "OFFICE BOXES PERMISSIONS",
+    "requirement": "Allow authorized cross-profile Customer Box Issue.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-942",
+    "part": 6,
+    "step": 942,
+    "section": "OFFICE BOXES PERMISSIONS",
+    "requirement": "Allow authorized cross-profile Customer Box Return.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-943",
+    "part": 6,
+    "step": 943,
+    "section": "OFFICE BOXES PERMISSIONS",
+    "requirement": "Allow authorized cross-profile Collection.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-944",
+    "part": 6,
+    "step": 944,
+    "section": "OFFICE BOXES PERMISSIONS",
+    "requirement": "Preserve original Customer ownership.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-945",
+    "part": 6,
+    "step": 945,
+    "section": "OFFICE BOXES PERMISSIONS",
+    "requirement": "Preserve the original Customer creator.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-946",
+    "part": 6,
+    "step": 946,
+    "section": "OFFICE BOXES PERMISSIONS",
+    "requirement": "Record the actual operating Profile.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-947",
+    "part": 6,
+    "step": 947,
+    "section": "OFFICE BOXES PERMISSIONS",
+    "requirement": "Record the actual User and active Department.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-948",
+    "part": 6,
+    "step": 948,
+    "section": "OFFICE BOXES PERMISSIONS",
+    "requirement": "Preserve applicable inter-profile Box Return and stock movement rules.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-949",
+    "part": 6,
+    "step": 949,
+    "section": "OFFICE BOXES PERMISSIONS",
+    "requirement": "Do not create duplicate Customer records.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-950",
+    "part": 6,
+    "step": 950,
+    "section": "OFFICE BOXES PERMISSIONS",
+    "requirement": "Do not apply Physical Book complete-return restrictions to Boxes.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-951",
+    "part": 6,
+    "step": 951,
+    "section": "OFFICE BOXES PERMISSIONS",
+    "requirement": "Do not apply Physical Book Type-wise replacement restrictions to Boxes.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-952",
+    "part": 6,
+    "step": 952,
+    "section": "OFFICE PHYSICAL BOOK ISSUE",
+    "requirement": "Allow authorized Admin users to issue Physical Books to Office profiles.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-953",
+    "part": 6,
+    "step": 953,
+    "section": "OFFICE PHYSICAL BOOK ISSUE",
+    "requirement": "Process Office Physical Book Issue through Inventory → Book Issue.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-954",
+    "part": 6,
+    "step": 954,
+    "section": "OFFICE PHYSICAL BOOK ISSUE",
+    "requirement": "Preserve the existing valid Office normal Book Issue workflow.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-955",
+    "part": 6,
+    "step": 955,
+    "section": "OFFICE PHYSICAL BOOK ISSUE",
+    "requirement": "Preserve existing applicable stock validations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-956",
+    "part": 6,
+    "step": 956,
+    "section": "OFFICE PHYSICAL BOOK ISSUE",
+    "requirement": "Preserve existing applicable Book Type validations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-957",
+    "part": 6,
+    "step": 957,
+    "section": "OFFICE PHYSICAL BOOK ISSUE",
+    "requirement": "Preserve existing applicable Book Number validations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-958",
+    "part": 6,
+    "step": 958,
+    "section": "OFFICE PHYSICAL BOOK ISSUE",
+    "requirement": "Preserve existing applicable Serial Number validations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-959",
+    "part": 6,
+    "step": 959,
+    "section": "OFFICE PHYSICAL BOOK ISSUE",
+    "requirement": "Preserve existing applicable Profile status validations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-960",
+    "part": 6,
+    "step": 960,
+    "section": "OFFICE PHYSICAL BOOK ISSUE",
+    "requirement": "Do not grant Office users administrative Physical Book Issue authority.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-961",
+    "part": 6,
+    "step": 961,
+    "section": "OFFICE PHYSICAL BOOK ISSUE",
+    "requirement": "Do not grant Office users administrative Physical Book Return authority.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-962",
+    "part": 6,
+    "step": 962,
+    "section": "OFFICE PHYSICAL BOOK ISSUE",
+    "requirement": "Do not apply the Field Executive and PRO complete-return requirement to Office profiles.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-963",
+    "part": 6,
+    "step": 963,
+    "section": "OFFICE PHYSICAL BOOK ISSUE",
+    "requirement": "Do not automatically block Office normal Book Issue merely because previous physical books remain outstanding.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-964",
+    "part": 6,
+    "step": 964,
+    "section": "OFFICE PHYSICAL BOOK ISSUE",
+    "requirement": "Evaluate Office Book Issue eligibility using its applicable existing business rules.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-965",
+    "part": 6,
+    "step": 965,
+    "section": "OFFICE PHYSICAL BOOK ISSUE",
+    "requirement": "Do not provide Urgent Book Issue applicability to Office profiles.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-966",
+    "part": 6,
+    "step": 966,
+    "section": "OFFICE PHYSICAL BOOK ISSUE",
+    "requirement": "Do not display Office profiles as eligible recipients for the Field Executive and PRO Urgent Issue workflow.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-967",
+    "part": 6,
+    "step": 967,
+    "section": "OFFICE PHYSICAL BOOK ISSUE",
+    "requirement": "Do not apply the Other Department Type-wise replacement restriction to Office profiles.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-968",
+    "part": 6,
+    "step": 968,
+    "section": "OFFICE PHYSICAL BOOK ISSUE",
+    "requirement": "Preserve the distinction between Office Book Issue rules and Other Department Book Issue rules.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-969",
+    "part": 6,
+    "step": 969,
+    "section": "OFFICE PHYSICAL BOOK ISSUE",
+    "requirement": "Preserve original Book Issue records.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-970",
+    "part": 6,
+    "step": 970,
+    "section": "OFFICE PHYSICAL BOOK ISSUE",
+    "requirement": "Preserve original Book Return records.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-971",
+    "part": 6,
+    "step": 971,
+    "section": "OFFICE PHYSICAL BOOK ISSUE",
+    "requirement": "Maintain correct Office Profile Book stock.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-972",
+    "part": 6,
+    "step": 972,
+    "section": "OFFICE PHYSICAL BOOK ISSUE",
+    "requirement": "Maintain correct administrative Book stock.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-973",
+    "part": 6,
+    "step": 973,
+    "section": "OFFICE PHYSICAL BOOK ISSUE",
+    "requirement": "Prevent duplicate Book Issue.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-974",
+    "part": 6,
+    "step": 974,
+    "section": "OFFICE PHYSICAL BOOK ISSUE",
+    "requirement": "Prevent duplicate Book Return.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-975",
+    "part": 6,
+    "step": 975,
+    "section": "OFFICE PHYSICAL BOOK ISSUE",
+    "requirement": "Preserve historical Book transactions after Department changes.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-976",
+    "part": 6,
+    "step": 976,
+    "section": "OFFICE NON-FIELD BILL",
+    "requirement": "Process applicable Office Profile Bills through Transactions → Create Bill → Non-Field.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-977",
+    "part": 6,
+    "step": 977,
+    "section": "OFFICE NON-FIELD BILL",
+    "requirement": "Include eligible Office profiles in Non-Field Profile selection.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-978",
+    "part": 6,
+    "step": 978,
+    "section": "OFFICE NON-FIELD BILL",
+    "requirement": "Exclude Office profiles from Field Bill Profile selection.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-979",
+    "part": 6,
+    "step": 979,
+    "section": "OFFICE NON-FIELD BILL",
+    "requirement": "Allow authorized Admin users to create applicable Office Non-Field Bills.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-980",
+    "part": 6,
+    "step": 980,
+    "section": "OFFICE NON-FIELD BILL",
+    "requirement": "Allow authorized Admin users to perform applicable Non-Field Bill operations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-981",
+    "part": 6,
+    "step": 981,
+    "section": "OFFICE NON-FIELD BILL",
+    "requirement": "Preserve existing valid Non-Field Bill functionality.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-982",
+    "part": 6,
+    "step": 982,
+    "section": "OFFICE NON-FIELD BILL",
+    "requirement": "Preserve existing applicable Office Bill calculations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-983",
+    "part": 6,
+    "step": 983,
+    "section": "OFFICE NON-FIELD BILL",
+    "requirement": "Preserve existing applicable Book Return processing through Non-Field Bill.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-984",
+    "part": 6,
+    "step": 984,
+    "section": "OFFICE NON-FIELD BILL",
+    "requirement": "Do not grant Office users administrative Non-Field Bill creation authority.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-985",
+    "part": 6,
+    "step": 985,
+    "section": "OFFICE NON-FIELD BILL",
+    "requirement": "Do not grant Office users administrative Non-Field Bill editing authority.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-986",
+    "part": 6,
+    "step": 986,
+    "section": "OFFICE NON-FIELD BILL",
+    "requirement": "Do not grant Office users administrative Non-Field Bill deletion authority.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-987",
+    "part": 6,
+    "step": 987,
+    "section": "OFFICE NON-FIELD BILL",
+    "requirement": "Do not confuse Digital Payment receipt creation with administrative Non-Field Bill creation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-988",
+    "part": 6,
+    "step": 988,
+    "section": "OFFICE NON-FIELD BILL",
+    "requirement": "Preserve Office users' authorized Digital Payment operations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-989",
+    "part": 6,
+    "step": 989,
+    "section": "OFFICE NON-FIELD BILL",
+    "requirement": "Maintain independent Physical Book and Digital Book workflows.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-990",
+    "part": 6,
+    "step": 990,
+    "section": "OFFICE NON-FIELD BILL",
+    "requirement": "Preserve existing valid Non-Field Bill History.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-991",
+    "part": 6,
+    "step": 991,
+    "section": "OFFICE NON-FIELD BILL",
+    "requirement": "Preserve existing applicable Pending Bill functionality.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-992",
+    "part": 6,
+    "step": 992,
+    "section": "OFFICE NON-FIELD BILL",
+    "requirement": "Preserve existing applicable financial validations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-993",
+    "part": 6,
+    "step": 993,
+    "section": "OFFICE NON-FIELD BILL",
+    "requirement": "Prevent duplicate Non-Field Bill transactions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-994",
+    "part": 6,
+    "step": 994,
+    "section": "OFFICE NON-FIELD BILL",
+    "requirement": "Prevent duplicate Book Return entries.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-995",
+    "part": 6,
+    "step": 995,
+    "section": "OFFICE NON-FIELD BILL",
+    "requirement": "Maintain consistent applicable financial and inventory updates.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-996",
+    "part": 6,
+    "step": 996,
+    "section": "FIELD-SPECIFIC RULE EXCLUSIONS",
+    "requirement": "Do not automatically apply Period One rules to Office profiles.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-997",
+    "part": 6,
+    "step": 997,
+    "section": "FIELD-SPECIFIC RULE EXCLUSIONS",
+    "requirement": "Do not automatically apply Period Two rules to Office profiles.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-998",
+    "part": 6,
+    "step": 998,
+    "section": "FIELD-SPECIFIC RULE EXCLUSIONS",
+    "requirement": "Do not automatically apply Field Executive and PRO Group-based Commission rules.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-999",
+    "part": 6,
+    "step": 999,
+    "section": "FIELD-SPECIFIC RULE EXCLUSIONS",
+    "requirement": "Do not automatically apply Field Executive and PRO Special Commission rules.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-1000",
+    "part": 6,
+    "step": 1000,
+    "section": "FIELD-SPECIFIC RULE EXCLUSIONS",
+    "requirement": "Do not automatically apply Field Executive and PRO overdue Allowance rules.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-1001",
+    "part": 6,
+    "step": 1001,
+    "section": "FIELD-SPECIFIC RULE EXCLUSIONS",
+    "requirement": "Do not automatically apply Field Executive and PRO Debt-related Allowance deductions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-1002",
+    "part": 6,
+    "step": 1002,
+    "section": "FIELD-SPECIFIC RULE EXCLUSIONS",
+    "requirement": "Do not automatically apply Field Executive and PRO Category calculations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-1003",
+    "part": 6,
+    "step": 1003,
+    "section": "FIELD-SPECIFIC RULE EXCLUSIONS",
+    "requirement": "Do not automatically apply Field Executive and PRO X Category classifications.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-1004",
+    "part": 6,
+    "step": 1004,
+    "section": "FIELD-SPECIFIC RULE EXCLUSIONS",
+    "requirement": "Do not automatically apply Field Executive and PRO Calendar deadlines.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-1005",
+    "part": 6,
+    "step": 1005,
+    "section": "FIELD-SPECIFIC RULE EXCLUSIONS",
+    "requirement": "Do not apply SLR eligibility to Office profiles.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-1006",
+    "part": 6,
+    "step": 1006,
+    "section": "FIELD-SPECIFIC RULE EXCLUSIONS",
+    "requirement": "Preserve existing valid Office-specific business rules.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-1007",
+    "part": 6,
+    "step": 1007,
+    "section": "FIELD-SPECIFIC RULE EXCLUSIONS",
+    "requirement": "Preserve historical Field Executive or PRO transactions when a Profile subsequently moves to Office.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-1008",
+    "part": 6,
+    "step": 1008,
+    "section": "FIELD-SPECIFIC RULE EXCLUSIONS",
+    "requirement": "Do not retrospectively recalculate previous transactions using Office rules.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-1009",
+    "part": 6,
+    "step": 1009,
+    "section": "PAYMENTS, VOUCHERS AND OTHER ADMINISTRATIVE MODULES",
+    "requirement": "Do not grant Office users access to the separate administrative Payments module.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-1010",
+    "part": 6,
+    "step": 1010,
+    "section": "PAYMENTS, VOUCHERS AND OTHER ADMINISTRATIVE MODULES",
+    "requirement": "Exclude Office profiles from the Field Executive and PRO-specific Payments Receive workflow.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-1011",
+    "part": 6,
+    "step": 1011,
+    "section": "PAYMENTS, VOUCHERS AND OTHER ADMINISTRATIVE MODULES",
+    "requirement": "Do not grant Office users administrative Vouchers operational access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-1012",
+    "part": 6,
+    "step": 1012,
+    "section": "PAYMENTS, VOUCHERS AND OTHER ADMINISTRATIVE MODULES",
+    "requirement": "Preserve authorized Admin People and Profile selection within Vouchers.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-1013",
+    "part": 6,
+    "step": 1013,
+    "section": "PAYMENTS, VOUCHERS AND OTHER ADMINISTRATIVE MODULES",
+    "requirement": "Do not remove legitimate Office Profile Voucher eligibility merely because Office users cannot operate Vouchers.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-1014",
+    "part": 6,
+    "step": 1014,
+    "section": "PAYMENTS, VOUCHERS AND OTHER ADMINISTRATIVE MODULES",
+    "requirement": "Do not grant Office users SLR operational access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-1015",
+    "part": 6,
+    "step": 1015,
+    "section": "PAYMENTS, VOUCHERS AND OTHER ADMINISTRATIVE MODULES",
+    "requirement": "Do not grant Office users Field Category operational access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-1016",
+    "part": 6,
+    "step": 1016,
+    "section": "PAYMENTS, VOUCHERS AND OTHER ADMINISTRATIVE MODULES",
+    "requirement": "Do not grant Office users restricted Field Transfer operational access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-1017",
+    "part": 6,
+    "step": 1017,
+    "section": "PAYMENTS, VOUCHERS AND OTHER ADMINISTRATIVE MODULES",
+    "requirement": "Do not grant Office users administrative Cashbook operational access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-1018",
+    "part": 6,
+    "step": 1018,
+    "section": "PAYMENTS, VOUCHERS AND OTHER ADMINISTRATIVE MODULES",
+    "requirement": "Do not grant Office users administrative Handover operational access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-1019",
+    "part": 6,
+    "step": 1019,
+    "section": "PAYMENTS, VOUCHERS AND OTHER ADMINISTRATIVE MODULES",
+    "requirement": "Preserve Office users' own Digital Payment Handover View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-1020",
+    "part": 6,
+    "step": 1020,
+    "section": "PAYMENTS, VOUCHERS AND OTHER ADMINISTRATIVE MODULES",
+    "requirement": "Do not provide Office users with Handover Done permission.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-1021",
+    "part": 6,
+    "step": 1021,
+    "section": "PAYMENTS, VOUCHERS AND OTHER ADMINISTRATIVE MODULES",
+    "requirement": "Preserve the exclusive Cashier Handover Done rule.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-1022",
+    "part": 6,
+    "step": 1022,
+    "section": "OFFICE SEARCH PERMISSIONS",
+    "requirement": "Provide authorized Physical Book Search.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-1023",
+    "part": 6,
+    "step": 1023,
+    "section": "OFFICE SEARCH PERMISSIONS",
+    "requirement": "Provide authorized Digital Book Search.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-1024",
+    "part": 6,
+    "step": 1024,
+    "section": "OFFICE SEARCH PERMISSIONS",
+    "requirement": "Provide authorized Leaf Number Search.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-1025",
+    "part": 6,
+    "step": 1025,
+    "section": "OFFICE SEARCH PERMISSIONS",
+    "requirement": "Allow applicable searches across all Departments.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-1026",
+    "part": 6,
+    "step": 1026,
+    "section": "OFFICE SEARCH PERMISSIONS",
+    "requirement": "Provide authorized Location Search.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-1027",
+    "part": 6,
+    "step": 1027,
+    "section": "OFFICE SEARCH PERMISSIONS",
+    "requirement": "Allow applicable Location Search across all Departments.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-1028",
+    "part": 6,
+    "step": 1028,
+    "section": "OFFICE SEARCH PERMISSIONS",
+    "requirement": "Display authorized search results.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-1029",
+    "part": 6,
+    "step": 1029,
+    "section": "OFFICE SEARCH PERMISSIONS",
+    "requirement": "Preserve applicable search filters.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-1030",
+    "part": 6,
+    "step": 1030,
+    "section": "OFFICE SEARCH PERMISSIONS",
+    "requirement": "Do not grant unrestricted access to another Profile's private information through Search.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-1031",
+    "part": 6,
+    "step": 1031,
+    "section": "OFFICE SEARCH PERMISSIONS",
+    "requirement": "Do not grant administrative Book Issue authority through Search.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-1032",
+    "part": 6,
+    "step": 1032,
+    "section": "OFFICE SEARCH PERMISSIONS",
+    "requirement": "Do not grant administrative Book Return authority through Search.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-1033",
+    "part": 6,
+    "step": 1033,
+    "section": "OFFICE SEARCH PERMISSIONS",
+    "requirement": "Do not grant unauthorized financial editing through Search.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-1034",
+    "part": 6,
+    "step": 1034,
+    "section": "OFFICE SEARCH PERMISSIONS",
+    "requirement": "Do not grant unauthorized Customer editing through Search.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-1035",
+    "part": 6,
+    "step": 1035,
+    "section": "OFFICE SEARCH PERMISSIONS",
+    "requirement": "Apply existing authorized navigation restrictions when opening search results.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-1036",
+    "part": 6,
+    "step": 1036,
+    "section": "OFFICE ACCESS SUMMARY",
+    "requirement": "Office Profile access shall be limited to the specifically authorized Profile sections.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-1037",
+    "part": 6,
+    "step": 1037,
+    "section": "OFFICE ACCESS SUMMARY",
+    "requirement": "Office Profile information shall remain View Only except permitted Boxes operations.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-1038",
+    "part": 6,
+    "step": 1038,
+    "section": "OFFICE ACCESS SUMMARY",
+    "requirement": "Office shall receive the complete authorized common Boxes operational configuration.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-1039",
+    "part": 6,
+    "step": 1039,
+    "section": "OFFICE ACCESS SUMMARY",
+    "requirement": "Office shall receive the specifically authorized Digital Payment operational configuration.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-1040",
+    "part": 6,
+    "step": 1040,
+    "section": "OFFICE ACCESS SUMMARY",
+    "requirement": "Office shall receive the specified Search permissions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-1041",
+    "part": 6,
+    "step": 1041,
+    "section": "OFFICE ACCESS SUMMARY",
+    "requirement": "Office Physical Book Issue shall remain under authorized Admin control.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-1042",
+    "part": 6,
+    "step": 1042,
+    "section": "OFFICE ACCESS SUMMARY",
+    "requirement": "Office Non-Field Bill processing shall remain under authorized Admin control.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-1043",
+    "part": 6,
+    "step": 1043,
+    "section": "OFFICE ACCESS SUMMARY",
+    "requirement": "Office shall not receive Field Executive or PRO-specific operational permissions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-1044",
+    "part": 6,
+    "step": 1044,
+    "section": "OFFICE ACCESS SUMMARY",
+    "requirement": "Office shall not receive Management's complete Software View Access.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-1045",
+    "part": 6,
+    "step": 1045,
+    "section": "OFFICE ACCESS SUMMARY",
+    "requirement": "Office shall not receive Cashier-only Handover Done authority.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-1046",
+    "part": 6,
+    "step": 1046,
+    "section": "DATA INTEGRITY AND VALIDATION",
+    "requirement": "Enforce Office permissions at the actual operation level.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-1047",
+    "part": 6,
+    "step": 1047,
+    "section": "DATA INTEGRITY AND VALIDATION",
+    "requirement": "Prevent unauthorized access through direct navigation.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-1048",
+    "part": 6,
+    "step": 1048,
+    "section": "DATA INTEGRITY AND VALIDATION",
+    "requirement": "Prevent unauthorized access through alternative operation entry points.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-1049",
+    "part": 6,
+    "step": 1049,
+    "section": "DATA INTEGRITY AND VALIDATION",
+    "requirement": "Prevent unauthorized access through previously opened screens.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-1050",
+    "part": 6,
+    "step": 1050,
+    "section": "DATA INTEGRITY AND VALIDATION",
+    "requirement": "Preserve original transaction ownership.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-1051",
+    "part": 6,
+    "step": 1051,
+    "section": "DATA INTEGRITY AND VALIDATION",
+    "requirement": "Preserve actual User and Department attribution.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-1052",
+    "part": 6,
+    "step": 1052,
+    "section": "DATA INTEGRITY AND VALIDATION",
+    "requirement": "Preserve all existing valid Office Profile records.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-1053",
+    "part": 6,
+    "step": 1053,
+    "section": "DATA INTEGRITY AND VALIDATION",
+    "requirement": "Preserve all existing valid Office Book transactions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-1054",
+    "part": 6,
+    "step": 1054,
+    "section": "DATA INTEGRITY AND VALIDATION",
+    "requirement": "Preserve all existing valid Office financial transactions.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-1055",
+    "part": 6,
+    "step": 1055,
+    "section": "DATA INTEGRITY AND VALIDATION",
+    "requirement": "Preserve historical records during Department changes.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-1056",
+    "part": 6,
+    "step": 1056,
+    "section": "DATA INTEGRITY AND VALIDATION",
+    "requirement": "Preserve applicable Backup and Restore functionality.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-1057",
+    "part": 6,
+    "step": 1057,
+    "section": "DATA INTEGRITY AND VALIDATION",
+    "requirement": "Preserve applicable synchronization functionality.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  },
+  {
+    "id": "CM-P06-1058",
+    "part": 6,
+    "step": 1058,
+    "section": "DATA INTEGRITY AND VALIDATION",
+    "requirement": "Include every applicable Office Department requirement in the cumulative Master Checklist.",
+    "verificationStatus": "NOT_RUN",
+    "evidence": null
+  }
+]
